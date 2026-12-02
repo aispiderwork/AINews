@@ -1,19 +1,103 @@
 {
-  "update_time": "2026-12-02T10:29:01.016476+00:00",
+  "update_time": "2026-12-02T22:09:49.644135+00:00",
   "platform_unavailable": [],
   "news": {
     "hackernews": [
+      {
+        "title": "Anthropic and OpenAI should release their secret internal models",
+        "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+        "platform_url": "https://news.ycombinator.com/item?id=50735572",
+        "discussion_url": "https://news.ycombinator.com/item?id=50735572",
+        "score": 266,
+        "comments_count": 106,
+        "publish_time": "2026-12-02T20:28:54+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 218.0,
+        "id": "f27218aabd4e"
+      },
+      {
+        "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+        "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+        "platform_url": "https://news.ycombinator.com/item?id=50729675",
+        "discussion_url": "https://news.ycombinator.com/item?id=50729675",
+        "score": 181,
+        "comments_count": 177,
+        "publish_time": "2026-12-02T14:48:05+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 179.79999999999998,
+        "id": "4409f40bf4b1"
+      },
+      {
+        "title": "Objections to \"AI\"",
+        "url": "https://eugenrochko.com/robots",
+        "platform_url": "https://news.ycombinator.com/item?id=50729515",
+        "discussion_url": "https://news.ycombinator.com/item?id=50729515",
+        "score": 457,
+        "comments_count": 666,
+        "publish_time": "2026-12-02T14:34:39+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 519.6999999999999,
+        "id": "cde596284a72"
+      },
+      {
+        "title": "The bitter lesson ate your AI factory",
+        "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+        "platform_url": "https://news.ycombinator.com/item?id=50727922",
+        "discussion_url": "https://news.ycombinator.com/item?id=50727922",
+        "score": 331,
+        "comments_count": 264,
+        "publish_time": "2026-12-02T11:52:13+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 310.9,
+        "id": "55f729bafcf2"
+      },
+      {
+        "title": "Repository Is Maintained by the New Official Heretic Community",
+        "url": "https://github.com/Vinay-Umrethe/heretic",
+        "platform_url": "https://news.ycombinator.com/item?id=50724245",
+        "discussion_url": "https://news.ycombinator.com/item?id=50724245",
+        "score": 204,
+        "comments_count": 30,
+        "publish_time": "2026-12-02T02:30:49+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 151.79999999999998,
+        "id": "824d690972dd"
+      },
+      {
+        "title": "Code-driven AI illustrations are more useful than images from image models",
+        "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+        "platform_url": "https://news.ycombinator.com/item?id=50724017",
+        "discussion_url": "https://news.ycombinator.com/item?id=50724017",
+        "score": 441,
+        "comments_count": 196,
+        "publish_time": "2026-12-02T01:56:11+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 367.5,
+        "id": "d709adc298f6"
+      },
       {
         "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
         "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
         "platform_url": "https://news.ycombinator.com/item?id=50723511",
         "discussion_url": "https://news.ycombinator.com/item?id=50723511",
-        "score": 266,
-        "comments_count": 200,
+        "score": 325,
+        "comments_count": 249,
         "publish_time": "2026-12-02T00:52:21+00:00",
         "platform": "hackernews",
-        "hn_hot_score": 246.2,
+        "hn_hot_score": 302.2,
         "id": "20decde94add"
+      },
+      {
+        "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+        "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+        "platform_url": "https://news.ycombinator.com/item?id=50718594",
+        "discussion_url": "https://news.ycombinator.com/item?id=50718594",
+        "score": 263,
+        "comments_count": 216,
+        "publish_time": "2026-12-01T18:05:55+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 248.89999999999998,
+        "id": "d76267d01f2b"
       },
       {
         "title": "Backblaze sending the names of files on B2 to an ad tracker again",
@@ -32,96 +116,12 @@
         "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
         "platform_url": "https://news.ycombinator.com/item?id=50717648",
         "discussion_url": "https://news.ycombinator.com/item?id=50717648",
-        "score": 692,
-        "comments_count": 178,
+        "score": 739,
+        "comments_count": 191,
         "publish_time": "2026-12-01T17:09:12+00:00",
         "platform": "hackernews",
-        "hn_hot_score": 537.8,
+        "hn_hot_score": 574.5999999999999,
         "id": "a82a2d712a73"
-      },
-      {
-        "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-        "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-        "platform_url": "https://news.ycombinator.com/item?id=50717029",
-        "discussion_url": "https://news.ycombinator.com/item?id=50717029",
-        "score": 405,
-        "comments_count": 175,
-        "publish_time": "2026-12-01T16:27:59+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 336.0,
-        "id": "b8c27437e705"
-      },
-      {
-        "title": "Anthropic suspended us in the busiest week of the year",
-        "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-        "platform_url": "https://news.ycombinator.com/item?id=50716345",
-        "discussion_url": "https://news.ycombinator.com/item?id=50716345",
-        "score": 473,
-        "comments_count": 351,
-        "publish_time": "2026-12-01T15:41:50+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 436.4,
-        "id": "78b13788a2c2"
-      },
-      {
-        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-        "url": "https://cirg.org/statements/1/?dedupe",
-        "platform_url": "https://news.ycombinator.com/item?id=50707834",
-        "discussion_url": "https://news.ycombinator.com/item?id=50707834",
-        "score": 277,
-        "comments_count": 178,
-        "publish_time": "2026-11-30T22:55:32+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 247.29999999999998,
-        "id": "3413e5fba50f"
-      },
-      {
-        "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-        "url": "https://cirg.org/statements/1/",
-        "platform_url": "https://news.ycombinator.com/item?id=50707834",
-        "discussion_url": "https://news.ycombinator.com/item?id=50707834",
-        "score": 804,
-        "comments_count": 437,
-        "publish_time": "2026-11-30T22:55:32+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 693.9,
-        "id": "03d611a14659"
-      },
-      {
-        "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-        "url": "https://bel.belfortlabs.com/",
-        "platform_url": "https://news.ycombinator.com/item?id=50707490",
-        "discussion_url": "https://news.ycombinator.com/item?id=50707490",
-        "score": 244,
-        "comments_count": 93,
-        "publish_time": "2026-11-30T22:27:19+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 198.7,
-        "id": "38ecea579f93"
-      },
-      {
-        "title": "CrowdGPT – A Collaboratively Trained AI",
-        "url": "https://www.crowdgpt.net/",
-        "platform_url": "https://news.ycombinator.com/item?id=50705136",
-        "discussion_url": "https://news.ycombinator.com/item?id=50705136",
-        "score": 592,
-        "comments_count": 239,
-        "publish_time": "2026-11-30T19:48:01+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 486.09999999999997,
-        "id": "df059082f60f"
-      },
-      {
-        "title": "People must remain in control of the future",
-        "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-        "platform_url": "https://news.ycombinator.com/item?id=50704063",
-        "discussion_url": "https://news.ycombinator.com/item?id=50704063",
-        "score": 300,
-        "comments_count": 452,
-        "publish_time": "2026-11-30T18:49:06+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 345.6,
-        "id": "87f53331d863"
       }
     ],
     "bestblogs": [
@@ -493,8 +493,8 @@
         ],
         "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch;",
         "platform": "huggingface",
-        "score": 89,
-        "comments_count": 2,
+        "score": 139,
+        "comments_count": 3,
         "id": "7f4137286968"
       },
       {
@@ -508,7 +508,7 @@
         ],
         "summary": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open framework that builds medical agents on demand by pairing a unified component ecosystem with a co-evolving harness composer. The ecosystem standardizes over 10,000 medical components,",
         "platform": "huggingface",
-        "score": 55,
+        "score": 57,
         "comments_count": 1,
         "id": "3b03dce3c143"
       },
@@ -538,8 +538,8 @@
         ],
         "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences. Although humans can often identify the better of two outputs, converting those judgments into an effective evaluation procedure remains difficult. We present EvalOpt, a framework that evolves evaluators for open-ended tasks from human feedback while keeping base-mode",
         "platform": "huggingface",
-        "score": 48,
-        "comments_count": 2,
+        "score": 62,
+        "comments_count": 3,
         "id": "15721d995a68"
       },
       {
@@ -571,6 +571,51 @@
         "score": 24,
         "comments_count": 1,
         "id": "d7f37cb405ba"
+      },
+      {
+        "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+        "url": "https://huggingface.co/papers/2612.01681",
+        "platform_url": "https://huggingface.co/papers/2612.01681",
+        "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.01681.png",
+        "publish_time": "2026-11-30T19:00:00.000Z",
+        "tags": [
+          "论文"
+        ],
+        "summary": "Effective context management is essential for long-horizon agents because context is a finite resource, and context windows of any size remain subject to context pollution and information relevance concerns. However, existing approaches assume that keeping critical findings in the interaction history is sufficient for later decisions and struggle with accumulating context noise and irreversible context compaction. To address these challenges, we propose Self-Context, a graph-based plug-and-play ",
+        "platform": "huggingface",
+        "score": 16,
+        "comments_count": 2,
+        "id": "8c19de141273"
+      },
+      {
+        "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
+        "url": "https://huggingface.co/papers/2612.01153",
+        "platform_url": "https://huggingface.co/papers/2612.01153",
+        "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.01153.png",
+        "publish_time": "2026-11-30T19:00:00.000Z",
+        "tags": [
+          "论文"
+        ],
+        "summary": "Interactive visual environments such as games and embodied control require decisions over high-dimensional visual observations and long decision horizons, making policies costly to train and tune for each new task. In-context reinforcement learning avoids per-task training by conditioning a pretrained model on past interactions. Several methods rely on domain-specific pretraining or label historical interactions using repeated value updates or a trained teacher. We show that neither is necessary",
+        "platform": "huggingface",
+        "score": 15,
+        "comments_count": 2,
+        "id": "2ce67efa1ca4"
+      },
+      {
+        "title": "Agentic Group Evolution For Frontier Scientific Discovery",
+        "url": "https://huggingface.co/papers/2612.00750",
+        "platform_url": "https://huggingface.co/papers/2612.00750",
+        "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.00750.png",
+        "publish_time": "2026-11-30T19:00:00.000Z",
+        "tags": [
+          "论文"
+        ],
+        "summary": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds on. With ten agents on a model available through a public API, Group Evolution ranks first on TCSExam",
+        "platform": "huggingface",
+        "score": 10,
+        "comments_count": 1,
+        "id": "153abe115ad3"
       },
       {
         "title": "DriveStreamBench: Evaluating User-Conditioned Watch-and-Notify in Streaming Driving Video",
@@ -721,54 +766,20 @@
         "score": 60,
         "comments_count": 1,
         "id": "4f1e4b965c34"
-      },
-      {
-        "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
-        "url": "https://huggingface.co/papers/2611.39353",
-        "platform_url": "https://huggingface.co/papers/2611.39353",
-        "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.39353.png",
-        "publish_time": "2026-11-28T19:00:00.000Z",
-        "tags": [
-          "论文"
-        ],
-        "summary": "Visual latent reasoning uses continuous hidden states as intermediate representations and has shown promising gains on multimodal tasks. However, existing systems rely on untested assumptions about where latent states should be extracted, whether they need to change across steps, and what information the model can utilize from them. We systematically examine these assumptions across the three stages of a latent state's lifecycle: formation, evolution, and readout. Specifically, we find that (1) ",
-        "platform": "huggingface",
-        "score": 29,
-        "comments_count": 1,
-        "id": "05392a936e8b"
-      },
-      {
-        "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
-        "url": "https://huggingface.co/papers/2611.37375",
-        "platform_url": "https://huggingface.co/papers/2611.37375",
-        "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.37375.png",
-        "publish_time": "2026-11-26T19:00:00.000Z",
-        "tags": [
-          "论文"
-        ],
-        "summary": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and 27B open-vocabulary multimodal System-1 decision models that produce a probability distribution over",
-        "platform": "huggingface",
-        "score": 46,
-        "comments_count": 3,
-        "id": "6d996971dfca"
-      },
-      {
-        "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
-        "url": "https://huggingface.co/papers/2611.36826",
-        "platform_url": "https://huggingface.co/papers/2611.36826",
-        "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.36826.png",
-        "publish_time": "2026-11-26T19:00:00.000Z",
-        "tags": [
-          "论文"
-        ],
-        "summary": "On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expectation that more information yields better supervision. Unlike supervised fine-tuning, however, OPD updates the student's sampled tokens rather than the teacher's answer. We uncover a counterintuitive phenomenon: a more informed teacher can produce less useful OPD supervision. Acro",
-        "platform": "huggingface",
-        "score": 32,
-        "comments_count": 2,
-        "id": "788605f77456"
       }
     ],
     "radarai": [
+      {
+        "title": "OpenAI把常驻智能体Dots下放到20美元Plus档 · 1203-882期",
+        "url": "https://radarai.top/updates/brief-20261203-0000",
+        "platform_url": "https://radarai.top/updates/brief-20261203-0000",
+        "cover_url": null,
+        "publish_time": "2026-12-02T16:00:00+00:00",
+        "tags": [],
+        "summary": "",
+        "platform": "radarai",
+        "id": "1b507d1bb0d1"
+      },
       {
         "title": "智谱GLM-5.4发布即多平台覆盖，亚马逊1.1T参数Ergo模型同步冲击编码市 · 1202-881期",
         "url": "https://radarai.top/updates/brief-20261202-1600",
@@ -867,20 +878,19 @@
         "summary": "",
         "platform": "radarai",
         "id": "ef3660683594"
-      },
-      {
-        "title": "Anthropic人均代码合并量暴增45倍，2027年或迎ASI临界点 · 1129-872期",
-        "url": "https://radarai.top/updates/brief-20261129-1600",
-        "platform_url": "https://radarai.top/updates/brief-20261129-1600",
-        "cover_url": null,
-        "publish_time": "2026-11-29T08:00:00+00:00",
-        "tags": [],
-        "summary": "",
-        "platform": "radarai",
-        "id": "e8fce9df4483"
       }
     ],
     "qbitai": [
+      {
+        "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+        "url": "https://www.qbitai.com/2026/12/514522.html",
+        "platform_url": "https://www.qbitai.com/2026/12/514522.html",
+        "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/868a5a9992080e42d6636bcff2d4fc63.webp",
+        "publish_time": "2026-12-02T13:14:04+00:00",
+        "tags": [],
+        "platform": "qbitai",
+        "id": "fba15b74bdb9"
+      },
       {
         "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
         "url": "https://www.qbitai.com/2026/12/514512.html",
@@ -990,22 +1000,79 @@
         ],
         "platform": "qbitai",
         "id": "f1d657d988b5"
-      },
-      {
-        "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
-        "url": "https://www.qbitai.com/2026/12/514127.html",
-        "platform_url": "https://www.qbitai.com/2026/12/514127.html",
-        "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/6a49bffa4f386d603dfd76fbc6bb237c.png",
-        "publish_time": "2026-12-01T05:02:59+00:00",
-        "tags": [
-          "哔哩哔哩"
-        ],
-        "platform": "qbitai",
-        "id": "cfa57ef8d0be"
       }
     ]
   },
   "sorted_all": [
+    {
+      "title": "Anthropic and OpenAI should release their secret internal models",
+      "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
+      "platform_url": "https://news.ycombinator.com/item?id=50735572",
+      "discussion_url": "https://news.ycombinator.com/item?id=50735572",
+      "score": 266,
+      "comments_count": 106,
+      "publish_time": "2026-12-02T20:28:54+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 218.0,
+      "id": "f27218aabd4e"
+    },
+    {
+      "title": "OpenAI把常驻智能体Dots下放到20美元Plus档 · 1203-882期",
+      "url": "https://radarai.top/updates/brief-20261203-0000",
+      "platform_url": "https://radarai.top/updates/brief-20261203-0000",
+      "cover_url": null,
+      "publish_time": "2026-12-02T16:00:00+00:00",
+      "tags": [],
+      "summary": "",
+      "platform": "radarai",
+      "id": "1b507d1bb0d1"
+    },
+    {
+      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
+      "platform_url": "https://news.ycombinator.com/item?id=50729675",
+      "discussion_url": "https://news.ycombinator.com/item?id=50729675",
+      "score": 181,
+      "comments_count": 177,
+      "publish_time": "2026-12-02T14:48:05+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 179.79999999999998,
+      "id": "4409f40bf4b1"
+    },
+    {
+      "title": "Objections to \"AI\"",
+      "url": "https://eugenrochko.com/robots",
+      "platform_url": "https://news.ycombinator.com/item?id=50729515",
+      "discussion_url": "https://news.ycombinator.com/item?id=50729515",
+      "score": 457,
+      "comments_count": 666,
+      "publish_time": "2026-12-02T14:34:39+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 519.6999999999999,
+      "id": "cde596284a72"
+    },
+    {
+      "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
+      "url": "https://www.qbitai.com/2026/12/514522.html",
+      "platform_url": "https://www.qbitai.com/2026/12/514522.html",
+      "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/868a5a9992080e42d6636bcff2d4fc63.webp",
+      "publish_time": "2026-12-02T13:14:04+00:00",
+      "tags": [],
+      "platform": "qbitai",
+      "id": "fba15b74bdb9"
+    },
+    {
+      "title": "The bitter lesson ate your AI factory",
+      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
+      "platform_url": "https://news.ycombinator.com/item?id=50727922",
+      "discussion_url": "https://news.ycombinator.com/item?id=50727922",
+      "score": 331,
+      "comments_count": 264,
+      "publish_time": "2026-12-02T11:52:13+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 310.9,
+      "id": "55f729bafcf2"
+    },
     {
       "title": "推出 DR Tulu 2：在多样化模拟环境中训练的开放式深度研究智能体",
       "url": "https://www.bestblogs.dev/article/RAW_3ae19c06c2",
@@ -1420,6 +1487,18 @@
       "id": "de26029986c7"
     },
     {
+      "title": "Repository Is Maintained by the New Official Heretic Community",
+      "url": "https://github.com/Vinay-Umrethe/heretic",
+      "platform_url": "https://news.ycombinator.com/item?id=50724245",
+      "discussion_url": "https://news.ycombinator.com/item?id=50724245",
+      "score": 204,
+      "comments_count": 30,
+      "publish_time": "2026-12-02T02:30:49+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 151.79999999999998,
+      "id": "824d690972dd"
+    },
+    {
       "title": "蔚来盈利不再是新闻，但这季度投资长鑫多赚了8.4亿",
       "url": "https://www.qbitai.com/2026/12/514369.html",
       "platform_url": "https://www.qbitai.com/2026/12/514369.html",
@@ -1432,15 +1511,27 @@
       "id": "483abee565b7"
     },
     {
+      "title": "Code-driven AI illustrations are more useful than images from image models",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "platform_url": "https://news.ycombinator.com/item?id=50724017",
+      "discussion_url": "https://news.ycombinator.com/item?id=50724017",
+      "score": 441,
+      "comments_count": 196,
+      "publish_time": "2026-12-02T01:56:11+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 367.5,
+      "id": "d709adc298f6"
+    },
+    {
       "title": "Can we stop with the vulnerability fear, uncertainty and doubt, please",
       "url": "https://shubs.io/can-we-stop-with-the-vulnerability-fear-uncertainty-and-doubt-please/",
       "platform_url": "https://news.ycombinator.com/item?id=50723511",
       "discussion_url": "https://news.ycombinator.com/item?id=50723511",
-      "score": 266,
-      "comments_count": 200,
+      "score": 325,
+      "comments_count": 249,
       "publish_time": "2026-12-02T00:52:21+00:00",
       "platform": "hackernews",
-      "hn_hot_score": 246.2,
+      "hn_hot_score": 302.2,
       "id": "20decde94add"
     },
     {
@@ -1453,6 +1544,18 @@
       "summary": "",
       "platform": "radarai",
       "id": "534ec782e8fb"
+    },
+    {
+      "title": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior",
+      "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+      "platform_url": "https://news.ycombinator.com/item?id=50718594",
+      "discussion_url": "https://news.ycombinator.com/item?id=50718594",
+      "score": 263,
+      "comments_count": 216,
+      "publish_time": "2026-12-01T18:05:55+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 248.89999999999998,
+      "id": "d76267d01f2b"
     },
     {
       "title": "Backblaze sending the names of files on B2 to an ad tracker again",
@@ -1471,24 +1574,12 @@
       "url": "https://deadline.com/2026/12/michael-caine-dead-2-1237237066/",
       "platform_url": "https://news.ycombinator.com/item?id=50717648",
       "discussion_url": "https://news.ycombinator.com/item?id=50717648",
-      "score": 692,
-      "comments_count": 178,
+      "score": 739,
+      "comments_count": 191,
       "publish_time": "2026-12-01T17:09:12+00:00",
       "platform": "hackernews",
-      "hn_hot_score": 537.8,
+      "hn_hot_score": 574.5999999999999,
       "id": "a82a2d712a73"
-    },
-    {
-      "title": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses",
-      "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-      "platform_url": "https://news.ycombinator.com/item?id=50717029",
-      "discussion_url": "https://news.ycombinator.com/item?id=50717029",
-      "score": 405,
-      "comments_count": 175,
-      "publish_time": "2026-12-01T16:27:59+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 336.0,
-      "id": "b8c27437e705"
     },
     {
       "title": "英伟达联手SpaceX把算力送上太空，OpenAI两千亿美元融资因亏损受阻 · 1202-879期",
@@ -1500,18 +1591,6 @@
       "summary": "",
       "platform": "radarai",
       "id": "b238898a6440"
-    },
-    {
-      "title": "Anthropic suspended us in the busiest week of the year",
-      "url": "https://weli.dev/blog/anthropic-suspended-us-in-the-most-critical-time-of-the-year/",
-      "platform_url": "https://news.ycombinator.com/item?id=50716345",
-      "discussion_url": "https://news.ycombinator.com/item?id=50716345",
-      "score": 473,
-      "comments_count": 351,
-      "publish_time": "2026-12-01T15:41:50+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 436.4,
-      "id": "78b13788a2c2"
     },
     {
       "title": "万台无人车集体变身老司机！九识世界模型+VLA上车，专治马路“鬼探头”",
@@ -1561,18 +1640,6 @@
       "id": "58b77920d0a0"
     },
     {
-      "title": "GitHub万星开发者批量入驻，B站加码亿级流量扶持AI开发者",
-      "url": "https://www.qbitai.com/2026/12/514127.html",
-      "platform_url": "https://www.qbitai.com/2026/12/514127.html",
-      "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/6a49bffa4f386d603dfd76fbc6bb237c.png",
-      "publish_time": "2026-12-01T05:02:59+00:00",
-      "tags": [
-        "哔哩哔哩"
-      ],
-      "platform": "qbitai",
-      "id": "cfa57ef8d0be"
-    },
-    {
       "title": "Anthropic推迟下一代模型预训练，Claude提示词发现量子算法震动加密圈 · 1201-877期",
       "url": "https://radarai.top/updates/brief-20261201-0800",
       "platform_url": "https://radarai.top/updates/brief-20261201-0800",
@@ -1582,54 +1649,6 @@
       "summary": "",
       "platform": "radarai",
       "id": "2aa1fff4e0ba"
-    },
-    {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography (CIRG)",
-      "url": "https://cirg.org/statements/1/?dedupe",
-      "platform_url": "https://news.ycombinator.com/item?id=50707834",
-      "discussion_url": "https://news.ycombinator.com/item?id=50707834",
-      "score": 277,
-      "comments_count": 178,
-      "publish_time": "2026-11-30T22:55:32+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 247.29999999999998,
-      "id": "3413e5fba50f"
-    },
-    {
-      "title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
-      "url": "https://cirg.org/statements/1/",
-      "platform_url": "https://news.ycombinator.com/item?id=50707834",
-      "discussion_url": "https://news.ycombinator.com/item?id=50707834",
-      "score": 804,
-      "comments_count": 437,
-      "publish_time": "2026-11-30T22:55:32+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 693.9,
-      "id": "03d611a14659"
-    },
-    {
-      "title": "Homomorphic encrypted Llama 3.1 8B at 1.7 tokens per second",
-      "url": "https://bel.belfortlabs.com/",
-      "platform_url": "https://news.ycombinator.com/item?id=50707490",
-      "discussion_url": "https://news.ycombinator.com/item?id=50707490",
-      "score": 244,
-      "comments_count": 93,
-      "publish_time": "2026-11-30T22:27:19+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 198.7,
-      "id": "38ecea579f93"
-    },
-    {
-      "title": "CrowdGPT – A Collaboratively Trained AI",
-      "url": "https://www.crowdgpt.net/",
-      "platform_url": "https://news.ycombinator.com/item?id=50705136",
-      "discussion_url": "https://news.ycombinator.com/item?id=50705136",
-      "score": 592,
-      "comments_count": 239,
-      "publish_time": "2026-11-30T19:48:01+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 486.09999999999997,
-      "id": "df059082f60f"
     },
     {
       "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
@@ -1657,8 +1676,8 @@
       ],
       "summary": "The Bitter Lesson holds that knowledge we build into AI systems helps at first and is eventually outgrown by general methods. We show that this lesson has now come to agent harnesses. Mainstream harnesses decide a great deal on the model's behalf -- prompts prescribe how to approach a task, tool suites and timeouts fix how to act, and threshold compaction decides what to remember -- and every such decision is fixed before the model has seen the task. For weaker models these presets are a crutch;",
       "platform": "huggingface",
-      "score": 89,
-      "comments_count": 2,
+      "score": 139,
+      "comments_count": 3,
       "id": "7f4137286968"
     },
     {
@@ -1672,7 +1691,7 @@
       ],
       "summary": "Artificial intelligence (AI) co-scientists and co-clinicians are rapidly advancing across biomedical research and clinical care. However, scaling such agents to diverse medical tasks is hindered by manual harness configuration across domain resources and runtime controls. Here we introduce Sage-Med-Harness, an open framework that builds medical agents on demand by pairing a unified component ecosystem with a co-evolving harness composer. The ecosystem standardizes over 10,000 medical components,",
       "platform": "huggingface",
-      "score": 55,
+      "score": 57,
       "comments_count": 1,
       "id": "3b03dce3c143"
     },
@@ -1702,8 +1721,8 @@
       ],
       "summary": "Evaluating open-ended outputs requires task-dependent judgments across multiple aspects of quality that must be balanced in context. Existing proxy metrics and model-based evaluators do not consistently align with human preferences. Although humans can often identify the better of two outputs, converting those judgments into an effective evaluation procedure remains difficult. We present EvalOpt, a framework that evolves evaluators for open-ended tasks from human feedback while keeping base-mode",
       "platform": "huggingface",
-      "score": 48,
-      "comments_count": 2,
+      "score": 62,
+      "comments_count": 3,
       "id": "15721d995a68"
     },
     {
@@ -1737,16 +1756,49 @@
       "id": "d7f37cb405ba"
     },
     {
-      "title": "People must remain in control of the future",
-      "url": "https://openai.com/index/people-must-remain-in-control-of-the-future/",
-      "platform_url": "https://news.ycombinator.com/item?id=50704063",
-      "discussion_url": "https://news.ycombinator.com/item?id=50704063",
-      "score": 300,
-      "comments_count": 452,
-      "publish_time": "2026-11-30T18:49:06+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 345.6,
-      "id": "87f53331d863"
+      "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+      "url": "https://huggingface.co/papers/2612.01681",
+      "platform_url": "https://huggingface.co/papers/2612.01681",
+      "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.01681.png",
+      "publish_time": "2026-11-30T19:00:00.000Z",
+      "tags": [
+        "论文"
+      ],
+      "summary": "Effective context management is essential for long-horizon agents because context is a finite resource, and context windows of any size remain subject to context pollution and information relevance concerns. However, existing approaches assume that keeping critical findings in the interaction history is sufficient for later decisions and struggle with accumulating context noise and irreversible context compaction. To address these challenges, we propose Self-Context, a graph-based plug-and-play ",
+      "platform": "huggingface",
+      "score": 16,
+      "comments_count": 2,
+      "id": "8c19de141273"
+    },
+    {
+      "title": "Visual In-Context Reinforcement Learning with General-Purpose Pretrained Regressors",
+      "url": "https://huggingface.co/papers/2612.01153",
+      "platform_url": "https://huggingface.co/papers/2612.01153",
+      "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.01153.png",
+      "publish_time": "2026-11-30T19:00:00.000Z",
+      "tags": [
+        "论文"
+      ],
+      "summary": "Interactive visual environments such as games and embodied control require decisions over high-dimensional visual observations and long decision horizons, making policies costly to train and tune for each new task. In-context reinforcement learning avoids per-task training by conditioning a pretrained model on past interactions. Several methods rely on domain-specific pretraining or label historical interactions using repeated value updates or a trained teacher. We show that neither is necessary",
+      "platform": "huggingface",
+      "score": 15,
+      "comments_count": 2,
+      "id": "2ce67efa1ca4"
+    },
+    {
+      "title": "Agentic Group Evolution For Frontier Scientific Discovery",
+      "url": "https://huggingface.co/papers/2612.00750",
+      "platform_url": "https://huggingface.co/papers/2612.00750",
+      "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.00750.png",
+      "publish_time": "2026-11-30T19:00:00.000Z",
+      "tags": [
+        "论文"
+      ],
+      "summary": "We introduce Group Evolution, a multi-agent system for frontier scientific discovery via peer review: every agent proposes results and reviews its peers', and one proposed result must pass a machine check and three blind agent reviewers, who test what it claims against what it shows; an objection backed by checkable evidence blocks it, and accepted results enter a library that every agent builds on. With ten agents on a model available through a public API, Group Evolution ranks first on TCSExam",
+      "platform": "huggingface",
+      "score": 10,
+      "comments_count": 1,
+      "id": "153abe115ad3"
     },
     {
       "title": "Anthropic推迟下一代模型预训练六周，百人转岗安全团队 · 1201-876期",
@@ -1941,69 +1993,13 @@
       "summary": "",
       "platform": "radarai",
       "id": "ef3660683594"
-    },
-    {
-      "title": "Anthropic人均代码合并量暴增45倍，2027年或迎ASI临界点 · 1129-872期",
-      "url": "https://radarai.top/updates/brief-20261129-1600",
-      "platform_url": "https://radarai.top/updates/brief-20261129-1600",
-      "cover_url": null,
-      "publish_time": "2026-11-29T08:00:00+00:00",
-      "tags": [],
-      "summary": "",
-      "platform": "radarai",
-      "id": "e8fce9df4483"
-    },
-    {
-      "title": "LIFE-VLR: Revisiting Formation, Evolution, and Readout in Visual Latent Reasoning",
-      "url": "https://huggingface.co/papers/2611.39353",
-      "platform_url": "https://huggingface.co/papers/2611.39353",
-      "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.39353.png",
-      "publish_time": "2026-11-28T19:00:00.000Z",
-      "tags": [
-        "论文"
-      ],
-      "summary": "Visual latent reasoning uses continuous hidden states as intermediate representations and has shown promising gains on multimodal tasks. However, existing systems rely on untested assumptions about where latent states should be extracted, whether they need to change across steps, and what information the model can utilize from them. We systematically examine these assumptions across the three stages of a latent state's lifecycle: formation, evolution, and readout. Specifically, we find that (1) ",
-      "platform": "huggingface",
-      "score": 29,
-      "comments_count": 1,
-      "id": "05392a936e8b"
-    },
-    {
-      "title": "LightDecision-1: An Open-Vocabulary Probabilistic Multimodal Decision Model",
-      "url": "https://huggingface.co/papers/2611.37375",
-      "platform_url": "https://huggingface.co/papers/2611.37375",
-      "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.37375.png",
-      "publish_time": "2026-11-26T19:00:00.000Z",
-      "tags": [
-        "论文"
-      ],
-      "summary": "A visual agent acts on what it sees, and needs to observe at each step to make fast and scene-grounded decisions. However, existing System-1 decision models risk disrupting visual-semantic representations through reused vocabulary tokens, struggle to capture option interactions without order sensitivity, and scale poorly to large option sets. Thus, we introduce LightDecision-1, a family of 4B and 27B open-vocabulary multimodal System-1 decision models that produce a probability distribution over",
-      "platform": "huggingface",
-      "score": 46,
-      "comments_count": 3,
-      "id": "6d996971dfca"
-    },
-    {
-      "title": "More Informed Teachers, Less Reliable Supervision: An Empirical Analysis of Privileged On-Policy Distillation for Retrieval-Augmented Generation",
-      "url": "https://huggingface.co/papers/2611.36826",
-      "platform_url": "https://huggingface.co/papers/2611.36826",
-      "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2611.36826.png",
-      "publish_time": "2026-11-26T19:00:00.000Z",
-      "tags": [
-        "论文"
-      ],
-      "summary": "On-policy distillation (OPD) trains a student by asking a teacher to score the student's own generated response. Privileged OPD additionally gives the teacher gold answers or supporting evidence, with the natural expectation that more information yields better supervision. Unlike supervised fine-tuning, however, OPD updates the student's sampled tokens rather than the teacher's answer. We uncover a counterintuitive phenomenon: a more informed teacher can produce less useful OPD supervision. Acro",
-      "platform": "huggingface",
-      "score": 32,
-      "comments_count": 2,
-      "id": "788605f77456"
     }
   ],
   "monitor": {
     "summary": {
       "total_success_rate": 100.0,
       "total_fail_rate": 0.0,
-      "avg_response_time": 9.3,
+      "avg_response_time": 10.0,
       "cover_success_rate": 42.9
     },
     "platforms": [
@@ -2012,73 +2008,73 @@
         "name": "Hacker News",
         "status": "online",
         "item_count": 10,
-        "last_crawl": "2026-12-02T10:28:28.300569+00:00"
+        "last_crawl": "2026-12-02T22:09:20.088350+00:00"
       },
       {
         "platform": "qbitai",
         "name": "量子位",
         "status": "online",
         "item_count": 10,
-        "last_crawl": "2026-12-02T10:28:51.079662+00:00"
+        "last_crawl": "2026-12-02T22:09:42.953021+00:00"
       },
       {
         "platform": "radarai",
         "name": "RadarAI",
         "status": "online",
         "item_count": 10,
-        "last_crawl": "2026-12-02T10:28:52.450671+00:00"
+        "last_crawl": "2026-12-02T22:09:44.271713+00:00"
       },
       {
         "platform": "bestblogs",
         "name": "BestBlogs",
         "status": "online",
-        "item_count": 20,
-        "last_crawl": "2026-12-02T10:29:00.835742+00:00"
+        "item_count": 0,
+        "last_crawl": "2026-12-02T22:09:49.435948+00:00"
       },
       {
         "platform": "huggingface",
         "name": "HuggingFace",
         "status": "online",
         "item_count": 20,
-        "last_crawl": "2026-12-02T10:29:00.985780+00:00"
+        "last_crawl": "2026-12-02T22:09:49.589700+00:00"
       }
     ],
     "failure_reasons": {},
     "recent_executions": [
       {
-        "timestamp": "2026-12-02T10:28:28.300572+00:00",
+        "timestamp": "2026-12-02T22:09:20.088356+00:00",
         "platform": "hackernews",
         "status": "success",
         "items_collected": 10,
-        "latency": 13.816863
+        "latency": 20.594648
       },
       {
-        "timestamp": "2026-12-02T10:28:51.079665+00:00",
+        "timestamp": "2026-12-02T22:09:42.953026+00:00",
         "platform": "qbitai",
         "status": "success",
         "items_collected": 10,
-        "latency": 22.779086
+        "latency": 22.864662
       },
       {
-        "timestamp": "2026-12-02T10:28:52.450674+00:00",
+        "timestamp": "2026-12-02T22:09:44.271718+00:00",
         "platform": "radarai",
         "status": "success",
         "items_collected": 10,
-        "latency": 1.371004
+        "latency": 1.318684
       },
       {
-        "timestamp": "2026-12-02T10:29:00.835757+00:00",
+        "timestamp": "2026-12-02T22:09:49.435961+00:00",
         "platform": "bestblogs",
         "status": "success",
-        "items_collected": 20,
-        "latency": 8.385078
+        "items_collected": 0,
+        "latency": 5.164237
       },
       {
-        "timestamp": "2026-12-02T10:29:00.985792+00:00",
+        "timestamp": "2026-12-02T22:09:49.589711+00:00",
         "platform": "huggingface",
         "status": "success",
         "items_collected": 20,
-        "latency": 0.150027
+        "latency": 0.153743
       }
     ]
   }
