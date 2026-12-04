@@ -1,30 +1,78 @@
 {
-  "update_time": "2026-12-03T14:49:06.782433+00:00",
+  "update_time": "2026-12-04T01:33:30.743449+00:00",
   "platform_unavailable": [],
   "news": {
     "hackernews": [
       {
-        "title": "Anatomy of an AI Kill Chain",
+        "title": "Post-quantum key exchange in Tailscale v1.106",
+        "url": "https://tailscale.com/blog/pqc-key-exchange",
+        "platform_url": "https://news.ycombinator.com/item?id=50750276",
+        "discussion_url": "https://news.ycombinator.com/item?id=50750276",
+        "score": 295,
+        "comments_count": 48,
+        "publish_time": "2026-12-03T18:29:02+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 220.9,
+        "id": "1f3d70ae9ad9"
+      },
+      {
+        "title": "Rex is now available to everyone",
+        "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+        "platform_url": "https://news.ycombinator.com/item?id=50749139",
+        "discussion_url": "https://news.ycombinator.com/item?id=50749139",
+        "score": 622,
+        "comments_count": 232,
+        "publish_time": "2026-12-03T17:20:53+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 505.0,
+        "id": "9ce626c7a11e"
+      },
+      {
+        "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+        "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+        "platform_url": "https://news.ycombinator.com/item?id=50747624",
+        "discussion_url": "https://news.ycombinator.com/item?id=50747624",
+        "score": 404,
+        "comments_count": 144,
+        "publish_time": "2026-12-03T15:52:34+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 325.99999999999994,
+        "id": "e04a9cbffdaf"
+      },
+      {
+        "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+        "url": "https://www.grilled.media/feed-a-bee/",
+        "platform_url": "https://news.ycombinator.com/item?id=50746447",
+        "discussion_url": "https://news.ycombinator.com/item?id=50746447",
+        "score": 497,
+        "comments_count": 164,
+        "publish_time": "2026-12-03T14:43:06+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 397.09999999999997,
+        "id": "0f84eec9be22"
+      },
+      {
+        "title": "A fictional, and simplified, account of an AI-enabled attack",
         "url": "https://ai-killchain.airwars.org",
         "platform_url": "https://news.ycombinator.com/item?id=50742477",
         "discussion_url": "https://news.ycombinator.com/item?id=50742477",
-        "score": 358,
-        "comments_count": 259,
+        "score": 533,
+        "comments_count": 412,
         "publish_time": "2026-12-03T08:18:38+00:00",
         "platform": "hackernews",
-        "hn_hot_score": 328.3,
-        "id": "1ad87085865d"
+        "hn_hot_score": 496.69999999999993,
+        "id": "0d75e2f9c959"
       },
       {
         "title": "Agent harnesses need their eBPF",
         "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
         "platform_url": "https://news.ycombinator.com/item?id=50740535",
         "discussion_url": "https://news.ycombinator.com/item?id=50740535",
-        "score": 221,
-        "comments_count": 55,
+        "score": 283,
+        "comments_count": 83,
         "publish_time": "2026-12-03T03:55:54+00:00",
         "platform": "hackernews",
-        "hn_hot_score": 171.2,
+        "hn_hot_score": 223.0,
         "id": "9a6c30041a90"
       },
       {
@@ -32,11 +80,11 @@
         "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
         "platform_url": "https://news.ycombinator.com/item?id=50736464",
         "discussion_url": "https://news.ycombinator.com/item?id=50736464",
-        "score": 911,
-        "comments_count": 203,
+        "score": 984,
+        "comments_count": 224,
         "publish_time": "2026-12-02T21:26:00+00:00",
         "platform": "hackernews",
-        "hn_hot_score": 698.5999999999999,
+        "hn_hot_score": 756.0,
         "id": "6284f138b025"
       },
       {
@@ -44,11 +92,11 @@
         "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
         "platform_url": "https://news.ycombinator.com/item?id=50735572",
         "discussion_url": "https://news.ycombinator.com/item?id=50735572",
-        "score": 804,
-        "comments_count": 521,
+        "score": 852,
+        "comments_count": 554,
         "publish_time": "2026-12-02T20:28:54+00:00",
         "platform": "hackernews",
-        "hn_hot_score": 719.0999999999999,
+        "hn_hot_score": 762.5999999999999,
         "id": "f27218aabd4e"
       },
       {
@@ -74,320 +122,170 @@
         "platform": "hackernews",
         "hn_hot_score": 226.59999999999997,
         "id": "a3a8b3945714"
-      },
-      {
-        "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-        "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-        "platform_url": "https://news.ycombinator.com/item?id=50729675",
-        "discussion_url": "https://news.ycombinator.com/item?id=50729675",
-        "score": 233,
-        "comments_count": 258,
-        "publish_time": "2026-12-02T14:48:05+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 240.5,
-        "id": "4409f40bf4b1"
-      },
-      {
-        "title": "Objections to \"AI\"",
-        "url": "https://eugenrochko.com/robots",
-        "platform_url": "https://news.ycombinator.com/item?id=50729515",
-        "discussion_url": "https://news.ycombinator.com/item?id=50729515",
-        "score": 457,
-        "comments_count": 666,
-        "publish_time": "2026-12-02T14:34:39+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 519.6999999999999,
-        "id": "cde596284a72"
-      },
-      {
-        "title": "The bitter lesson ate your AI factory",
-        "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-        "platform_url": "https://news.ycombinator.com/item?id=50727922",
-        "discussion_url": "https://news.ycombinator.com/item?id=50727922",
-        "score": 396,
-        "comments_count": 288,
-        "publish_time": "2026-12-02T11:52:13+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 363.59999999999997,
-        "id": "55f729bafcf2"
-      },
-      {
-        "title": "Repository Is Maintained by the New Official Heretic Community",
-        "url": "https://github.com/Vinay-Umrethe/heretic",
-        "platform_url": "https://news.ycombinator.com/item?id=50724245",
-        "discussion_url": "https://news.ycombinator.com/item?id=50724245",
-        "score": 204,
-        "comments_count": 30,
-        "publish_time": "2026-12-02T02:30:49+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 151.79999999999998,
-        "id": "824d690972dd"
       }
     ],
     "bestblogs": [
       {
-        "title": "TLX.ops：连接内核研究与真实世界性能",
-        "url": "https://www.bestblogs.dev/article/RAW_71868fb96b",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_71868fb96b",
+        "title": "可灵开源 VibeVideoAgent：为基于 Coding 的视频生成构建感知闭环",
+        "url": "https://www.bestblogs.dev/article/RAW_d839268b06",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_d839268b06",
         "original_url": "",
-        "resource_id": "RAW_71868fb96b",
+        "resource_id": "RAW_d839268b06",
         "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514655+00:00",
+        "publish_time": "2026-12-04T01:33:22.352488+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
-        "score": 91,
-        "source_name": "PyTorch",
-        "id": "d2de9e6b41a7"
+        "score": 92,
+        "source_name": "机器之心",
+        "id": "b39d23c037bf"
       },
       {
-        "title": "Kent C. Dodds：让编码智能体验证、交付，再回头改进流程",
-        "url": "https://www.bestblogs.dev/article/RAW_17e08a2b1",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_17e08a2b1",
+        "title": "在 Ironwood 上对 MoE 训练进行基准测试，第 2 部分：追求峰值性能",
+        "url": "https://www.bestblogs.dev/article/RAW_8d99e6fcf9",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_8d99e6fcf9",
         "original_url": "",
-        "resource_id": "RAW_17e08a2b1",
+        "resource_id": "RAW_8d99e6fcf9",
         "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514652+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 90,
-        "source_name": "AI Engineer",
-        "id": "b06e2236daec"
-      },
-      {
-        "title": "走出 IDE 窗口，JetBrains 把代码智能交给 Agent",
-        "url": "https://www.bestblogs.dev/article/RAW_914baecd33",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_914baecd33",
-        "original_url": "",
-        "resource_id": "RAW_914baecd33",
-        "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514648+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 90,
-        "source_name": "InfoQ 中文",
-        "id": "9ae371739f62"
-      },
-      {
-        "title": "PGuard 实测与流式改造：我写了一套跨平台护栏网关，顺手拿 789 个标注点把三款安全头测了一遍",
-        "url": "https://www.bestblogs.dev/article/RAW_3b8ce3c2c3",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_3b8ce3c2c3",
-        "original_url": "",
-        "resource_id": "RAW_3b8ce3c2c3",
-        "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514645+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 90,
-        "source_name": "掘金本周最热",
-        "id": "f927836d59fe"
-      },
-      {
-        "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告 DriveFoundry",
-        "url": "https://www.bestblogs.dev/article/RAW_4743a1582b",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_4743a1582b",
-        "original_url": "",
-        "resource_id": "RAW_4743a1582b",
-        "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514642+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 90,
-        "source_name": "量子位",
-        "id": "b4a27134c662"
-      },
-      {
-        "title": "EVA-Bench 扩展至多语言：英语评分无法告诉你的事",
-        "url": "https://www.bestblogs.dev/article/RAW_f12a2df9c7",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_f12a2df9c7",
-        "original_url": "",
-        "resource_id": "RAW_f12a2df9c7",
-        "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514640+00:00",
+        "publish_time": "2026-12-04T01:33:22.352486+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 88,
-        "source_name": "Hugging Face - Blog",
-        "id": "99fc2f695905"
+        "source_name": "Google Developers Blog",
+        "id": "4bfe4801b4f3"
       },
       {
-        "title": "AWS Context 正式推出，为企业智能体提供免费的共享图谱",
-        "url": "https://www.bestblogs.dev/article/RAW_e3cb35f609",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_e3cb35f609",
+        "title": "Google Cloud 如何利用 AI 更快地诊断和修复硬件",
+        "url": "https://www.bestblogs.dev/article/RAW_756416baa7",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_756416baa7",
         "original_url": "",
-        "resource_id": "RAW_e3cb35f609",
+        "resource_id": "RAW_756416baa7",
         "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514637+00:00",
+        "publish_time": "2026-12-04T01:33:22.352483+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
-        "score": 88,
-        "source_name": "InfoQ",
-        "id": "e95651f4df9a"
-      },
-      {
-        "title": "OpenViking 在 DolphinBench 记忆评测上领先",
-        "url": "https://www.bestblogs.dev/article/RAW_28e4461c39",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_28e4461c39",
-        "original_url": "",
-        "resource_id": "RAW_28e4461c39",
-        "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514634+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 88,
-        "source_name": "字节跳动技术团队",
-        "id": "0a4ebbeed297"
-      },
-      {
-        "title": "AI 知识库自进化实践：从对话轨迹到领域资产",
-        "url": "https://www.bestblogs.dev/article/RAW_9d1ff95ca8",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_9d1ff95ca8",
-        "original_url": "",
-        "resource_id": "RAW_9d1ff95ca8",
-        "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514631+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 90,
-        "source_name": "阿里云开发者",
-        "id": "1bd7d09f8458"
-      },
-      {
-        "title": "为 NL2SQL 数据智能体设计 ADK 自定义评估指标",
-        "url": "https://www.bestblogs.dev/article/RAW_d09c5cc57a",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_d09c5cc57a",
-        "original_url": "",
-        "resource_id": "RAW_d09c5cc57a",
-        "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514628+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 90,
+        "score": 92,
         "source_name": "Google Cloud Blog",
-        "id": "14c107dfa670"
+        "id": "adfc9cadfd7e"
       },
       {
-        "title": "E263｜OceanBase 融资有望超 40 亿，与 CTO 杨传辉聊聊 Agent 时代的数据库行业",
-        "url": "https://www.bestblogs.dev/article/RAW_95a3c7768",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_95a3c7768",
+        "title": "投 500 万美元换 1000 万 ARR，联创却说“工具产品绝对不赚钱”?",
+        "url": "https://www.bestblogs.dev/article/RAW_e220d44586",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_e220d44586",
         "original_url": "",
-        "resource_id": "RAW_95a3c7768",
+        "resource_id": "RAW_e220d44586",
         "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514625+00:00",
+        "publish_time": "2026-12-04T01:33:22.352480+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 90,
-        "source_name": "硅谷101播客",
-        "id": "6859c3ec802c"
+        "source_name": "非凡产研",
+        "id": "d6709af6875a"
       },
       {
-        "title": "亚马逊开放权重模型 Ergo 发布，vLLM 首日支持部署",
-        "url": "https://www.bestblogs.dev/article/RAW_d22ff99dd7",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_d22ff99dd7",
+        "title": "授人以鱼不如授人以渔：我对企业级 AI 研发提效的思考与实践",
+        "url": "https://www.bestblogs.dev/article/RAW_24726ad1ce",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_24726ad1ce",
         "original_url": "",
-        "resource_id": "RAW_d22ff99dd7",
+        "resource_id": "RAW_24726ad1ce",
         "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514621+00:00",
+        "publish_time": "2026-12-04T01:33:22.352478+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 90,
+        "source_name": "大淘宝技术",
+        "id": "eb44037466c5"
+      },
+      {
+        "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+        "url": "https://www.bestblogs.dev/article/RAW_a7c59d6dc8",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_a7c59d6dc8",
+        "original_url": "",
+        "resource_id": "RAW_a7c59d6dc8",
+        "cover_url": null,
+        "publish_time": "2026-12-04T01:33:22.352475+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 89,
-        "source_name": "vLLM Blog",
-        "id": "437921a7fc9e"
+        "source_name": "InfoQ 中文",
+        "id": "7e2832258b20"
       },
       {
-        "title": "Gamma 如何在 AI 实验室入局前完成自我重塑｜对话 COO Diana Kimball · E322",
-        "url": "https://www.bestblogs.dev/article/RAW_e66165279",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_e66165279",
+        "title": "“大多数在岗机器人都是负资产！”从美国终身副教授到具身创业者，张巍直面三大终极拷问",
+        "url": "https://www.bestblogs.dev/article/RAW_48a635b8bd",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_48a635b8bd",
         "original_url": "",
-        "resource_id": "RAW_e66165279",
+        "resource_id": "RAW_48a635b8bd",
         "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514616+00:00",
+        "publish_time": "2026-12-04T01:33:22.352472+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
-        "score": 92,
-        "source_name": "Product School",
-        "id": "f4119471a791"
+        "score": 90,
+        "source_name": "AI前线",
+        "id": "c4e43397fec7"
       },
       {
-        "title": "面向 AI 可消费性的 Query-aware Highlight 摘要技术实践",
-        "url": "https://www.bestblogs.dev/article/RAW_921900dc9f",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_921900dc9f",
+        "title": "openPangu 首发昇腾 950 低精度训练，全面解锁国产算力潜力",
+        "url": "https://www.bestblogs.dev/article/RAW_5a6f042deb",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_5a6f042deb",
         "original_url": "",
-        "resource_id": "RAW_921900dc9f",
+        "resource_id": "RAW_5a6f042deb",
         "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514608+00:00",
+        "publish_time": "2026-12-04T01:33:22.352469+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
-        "score": 92,
-        "source_name": "百度Geek说",
-        "id": "6909395011dc"
+        "score": 90,
+        "source_name": "机器之心",
+        "id": "b52f04357069"
       },
       {
-        "title": "优化器优化优化器：字节 Creative AI 自主研究 Agent 获 Kaggle 金牌",
-        "url": "https://www.bestblogs.dev/article/RAW_d87518ece6",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_d87518ece6",
+        "title": "AgentKit 实战：从 “能跑” 到 “可信”，让 Skill 经得起生产检验",
+        "url": "https://www.bestblogs.dev/article/RAW_b59bba2f15",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_b59bba2f15",
         "original_url": "",
-        "resource_id": "RAW_d87518ece6",
+        "resource_id": "RAW_b59bba2f15",
         "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514605+00:00",
+        "publish_time": "2026-12-04T01:33:22.352467+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
-        "score": 92,
+        "score": 86,
         "source_name": "字节跳动技术团队",
-        "id": "3e4a25f47275"
+        "id": "b09cc04d803f"
       },
       {
-        "title": "推出 MolmoWeb 2：通过强化学习推进开放式视觉网页智能体",
-        "url": "https://www.bestblogs.dev/article/RAW_9e20fdc5b8",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_9e20fdc5b8",
+        "title": "VisionPsy2：突破端侧 VLM 的 1B 参数以下边界",
+        "url": "https://www.bestblogs.dev/article/RAW_acef469969",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_acef469969",
         "original_url": "",
-        "resource_id": "RAW_9e20fdc5b8",
+        "resource_id": "RAW_acef469969",
         "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514601+00:00",
+        "publish_time": "2026-12-04T01:33:22.352464+00:00",
         "tags": [
           "早报"
         ],
@@ -395,78 +293,197 @@
         "platform": "bestblogs",
         "score": 90,
         "source_name": "Hugging Face - Blog",
-        "id": "d2f7c9926ed1"
+        "id": "9c2c50c41ecd"
       },
       {
-        "title": "让更多人能在 ChatGPT 中使用 Dots",
-        "url": "https://www.bestblogs.dev/article/RAW_11cb921560",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_11cb921560",
+        "title": "想用好 AI，就必须敢于唱反调",
+        "url": "https://www.bestblogs.dev/article/RAW_3269888224",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_3269888224",
         "original_url": "",
-        "resource_id": "RAW_11cb921560",
+        "resource_id": "RAW_3269888224",
         "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514598+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 88,
-        "source_name": "OpenAI News",
-        "id": "52c398bcea0b"
-      },
-      {
-        "title": "Kimi 与 16 家互联网企业的 Agent 落地观察：写给 AI 转型期的企业",
-        "url": "https://www.bestblogs.dev/article/RAW_28fcd5221f",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_28fcd5221f",
-        "original_url": "",
-        "resource_id": "RAW_28fcd5221f",
-        "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514594+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 88,
-        "source_name": "月之暗面 Kimi",
-        "id": "8abd9b16d45c"
-      },
-      {
-        "title": "从云计算到 AI：如何建造下一个时代？｜独家对话亚马逊 CTO Werner Vogels",
-        "url": "https://www.bestblogs.dev/article/RAW_d7e2313686",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_d7e2313686",
-        "original_url": "",
-        "resource_id": "RAW_d7e2313686",
-        "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514590+00:00",
+        "publish_time": "2026-12-04T01:33:22.352459+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 90,
-        "source_name": "硅谷101",
-        "id": "79ee60cb9cc0"
+        "source_name": "Sean Goedecke",
+        "id": "16bbea730e45"
       },
       {
-        "title": "Ramp 怎样用 AI 开发产品？从模型路由到代码审查和上线监控",
-        "url": "https://www.bestblogs.dev/article/RAW_c6d68b159",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_c6d68b159",
+        "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+        "url": "https://www.bestblogs.dev/article/RAW_d42f9029f5",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_d42f9029f5",
         "original_url": "",
-        "resource_id": "RAW_c6d68b159",
+        "resource_id": "RAW_d42f9029f5",
         "cover_url": null,
-        "publish_time": "2026-12-03T14:48:58.514571+00:00",
+        "publish_time": "2026-12-04T01:33:22.352455+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 88,
+        "source_name": "美团 · 技术团队",
+        "id": "b122619225f2"
+      },
+      {
+        "title": "从 0 到 1，打造 Agent 记忆系统",
+        "url": "https://www.bestblogs.dev/article/RAW_a1f432be89",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_a1f432be89",
+        "original_url": "",
+        "resource_id": "RAW_a1f432be89",
+        "cover_url": null,
+        "publish_time": "2026-12-04T01:33:22.352449+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 91,
+        "source_name": "腾讯云开发者",
+        "id": "21c882537fc6"
+      },
+      {
+        "title": "借助 LangSmith Engine 推进目标导向的智能体改进",
+        "url": "https://www.bestblogs.dev/article/RAW_82a7de28a0",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_82a7de28a0",
+        "original_url": "",
+        "resource_id": "RAW_82a7de28a0",
+        "cover_url": null,
+        "publish_time": "2026-12-04T01:33:22.352441+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 90,
-        "source_name": "The Pragmatic Engineer",
-        "id": "b0b3b5fe95a4"
+        "source_name": "LangChain Blog",
+        "id": "60e4f8b81cbb"
+      },
+      {
+        "title": "Molmo 3：为开放式视觉语言模型带来 3D 理解与定位能力",
+        "url": "https://www.bestblogs.dev/article/RAW_80070723d9",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_80070723d9",
+        "original_url": "",
+        "resource_id": "RAW_80070723d9",
+        "cover_url": null,
+        "publish_time": "2026-12-04T01:33:22.352438+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 92,
+        "source_name": "Hugging Face - Blog",
+        "id": "677ac75f5d22"
+      },
+      {
+        "title": "英伟达公布 Nemotron 4，面向长程编程和智能体任务",
+        "url": "https://www.bestblogs.dev/article/RAW_62c77b8d54",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_62c77b8d54",
+        "original_url": "",
+        "resource_id": "RAW_62c77b8d54",
+        "cover_url": null,
+        "publish_time": "2026-12-04T01:33:22.352435+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 88,
+        "source_name": "量子位",
+        "id": "a77b35ed9068"
+      },
+      {
+        "title": "AI、就业与经济的未来：Alex Imas 谈扩散与分配",
+        "url": "https://www.bestblogs.dev/article/RAW_fa567be1b",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_fa567be1b",
+        "original_url": "",
+        "resource_id": "RAW_fa567be1b",
+        "cover_url": null,
+        "publish_time": "2026-12-04T01:33:22.352431+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 91,
+        "source_name": "Google DeepMind",
+        "id": "abe56d984280"
+      },
+      {
+        "title": "Instinct 创始人 Noah Shinn｜一个 AI 助手怎样赢得用户信任",
+        "url": "https://www.bestblogs.dev/article/RAW_a78a3e2ab",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_a78a3e2ab",
+        "original_url": "",
+        "resource_id": "RAW_a78a3e2ab",
+        "cover_url": null,
+        "publish_time": "2026-12-04T01:33:22.352428+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 90,
+        "source_name": "David Senra",
+        "id": "54d1be2b9966"
+      },
+      {
+        "title": "如何为 RCA Agent 构建高质量评测集？——来自真实故障的实践与取舍",
+        "url": "https://www.bestblogs.dev/article/RAW_5f4545b185",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_5f4545b185",
+        "original_url": "",
+        "resource_id": "RAW_5f4545b185",
+        "cover_url": null,
+        "publish_time": "2026-12-04T01:33:22.352423+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 90,
+        "source_name": "阿里技术",
+        "id": "cbdd2bb3527a"
+      },
+      {
+        "title": "MiniMax M4: 算力约束下的智能前沿",
+        "url": "https://www.bestblogs.dev/article/RAW_3371f2c9a6",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_3371f2c9a6",
+        "original_url": "",
+        "resource_id": "RAW_3371f2c9a6",
+        "cover_url": null,
+        "publish_time": "2026-12-04T01:33:22.352405+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 92,
+        "source_name": "MiniMax 稀宇科技",
+        "id": "fb463bb6dd9f"
       }
     ],
     "huggingface": [
+      {
+        "title": "[模型] RecursiveSI/flint-v1.1",
+        "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+        "platform_url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+        "cover_url": null,
+        "publish_time": "2026-12-02T04:30:48.000Z",
+        "tags": [
+          "模型",
+          "text-generation"
+        ],
+        "summary": "TrendingScore 106 · 下载 693",
+        "platform": "huggingface",
+        "score": 136,
+        "trending_score": 106,
+        "downloads": 693,
+        "id": "ecb51ab9ca47"
+      },
       {
         "title": "[模型] OpenUncensored/Ergo-Uncensored",
         "url": "https://huggingface.co/OpenUncensored/Ergo-Uncensored",
@@ -477,10 +494,10 @@
           "模型",
           "text-generation"
         ],
-        "summary": "TrendingScore 105 · 下载 1,637",
+        "summary": "TrendingScore 115.49999999999999 · 下载 1,637",
         "platform": "huggingface",
-        "score": 194,
-        "trending_score": 105,
+        "score": 237,
+        "trending_score": 115.49999999999999,
         "downloads": 1637,
         "id": "99e08d85106a"
       },
@@ -495,8 +512,8 @@
         ],
         "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVers",
         "platform": "huggingface",
-        "score": 130,
-        "comments_count": 1,
+        "score": 186,
+        "comments_count": 2,
         "id": "c26c682a1364"
       },
       {
@@ -525,8 +542,8 @@
         ],
         "summary": "Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step RL methods still rely on pretrained teachers, composite training objectives, reward gradients or learned proxies, or explicit policy likelihoods. To eliminate these dependencies, we introduce DiffusionPOND, an online RL framework for few-step generators based solely on distribution matching over roll",
         "platform": "huggingface",
-        "score": 57,
-        "comments_count": 2,
+        "score": 62,
+        "comments_count": 3,
         "id": "3549a1b2ceec"
       },
       {
@@ -540,8 +557,8 @@
         ],
         "summary": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see? Our controlled study shows that providing world coordinate trajectories yields only limited gains in 4D question answering (QA). Expressing the same motion from the perspective aligned with the question, however, substantially improve",
         "platform": "huggingface",
-        "score": 56,
-        "comments_count": 1,
+        "score": 59,
+        "comments_count": 2,
         "id": "4a4833e25db6"
       },
       {
@@ -555,7 +572,7 @@
         ],
         "summary": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation framework that jointly models camera motion and visual observations using image-aligned camera-ray tokens and shared spatiotemporal positional encoding. To capture 3D scene structure, we further introduc",
         "platform": "huggingface",
-        "score": 39,
+        "score": 40,
         "comments_count": 1,
         "id": "f8d876487b14"
       },
@@ -570,9 +587,39 @@
         ],
         "summary": "Video generative models promise driving simulators that can render arbitrary traffic scenarios, but this requires both precise control over the scene and consistency across long rollouts. Existing driving generators condition only on traffic participants and road layout, leaving the static world, and with it the ego motion, underspecified, while frame-level memories grow quickly and cannot tell which cached tokens belong to which instance. We present DriveBlox, a driving video diffusion model co",
         "platform": "huggingface",
-        "score": 38,
+        "score": 40,
         "comments_count": 2,
         "id": "d5d5b7a779c7"
+      },
+      {
+        "title": "JeVLM: System 1.5 Made Easy for VLMs",
+        "url": "https://huggingface.co/papers/2612.04177",
+        "platform_url": "https://huggingface.co/papers/2612.04177",
+        "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04177.png",
+        "publish_time": "2026-12-01T19:00:00.000Z",
+        "tags": [
+          "论文"
+        ],
+        "summary": "Recent System 1 models offer fast, intuitive judgments without extended deliberation, while System 2 models rely on autoregressive reasoning in vision-language models (VLMs) to tackle complex problems. Rather than treating these two systems separately, we explore whether a single VLM can leverage its own rapid decisions to steer the reasoning process, combining strong performance and high efficiency within a System 1.5 framework. In this paper, we introduce JeVLM, a simple yet effective paradigm",
+        "platform": "huggingface",
+        "score": 20,
+        "comments_count": 2,
+        "id": "8fe2ecb867c8"
+      },
+      {
+        "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+        "url": "https://huggingface.co/papers/2612.03329",
+        "platform_url": "https://huggingface.co/papers/2612.03329",
+        "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03329.png",
+        "publish_time": "2026-12-01T19:00:00.000Z",
+        "tags": [
+          "论文"
+        ],
+        "summary": "Large language models (LLMs) now make superhuman progress in fields with reliable verification, like mathematics and theoretical computer science. In empirical machine learning (ML), LLMs have not yet made such a breakthrough, because the field lacks trustworthy verification of progress. Benchmarks for AI-driven ML research have proliferated, but many are built automatically or by crowdsourcing, with limited involvement and validation by domain experts, and recent audits report issues in many of",
+        "platform": "huggingface",
+        "score": 15,
+        "comments_count": 2,
+        "id": "1d72cf0ac3b2"
       },
       {
         "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
@@ -723,54 +770,42 @@
         "score": 10,
         "comments_count": 1,
         "id": "153abe115ad3"
-      },
-      {
-        "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
-        "url": "https://huggingface.co/papers/2612.02018",
-        "platform_url": "https://huggingface.co/papers/2612.02018",
-        "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02018.png",
-        "publish_time": "2026-11-30T19:00:00.000Z",
-        "tags": [
-          "论文"
-        ],
-        "summary": "Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Agentic 3D previsualization bridges this gap by using code agents to construct executable Blender scenes and render proxy animations that guide downstream omni-reference video models. However, current agentic video pipelines combine multiple components, including the code agent, ex",
-        "platform": "huggingface",
-        "score": 32,
-        "comments_count": 1,
-        "id": "3171b9dde849"
-      },
-      {
-        "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
-        "url": "https://huggingface.co/papers/2612.01618",
-        "platform_url": "https://huggingface.co/papers/2612.01618",
-        "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.01618.png",
-        "publish_time": "2026-11-30T19:00:00.000Z",
-        "tags": [
-          "论文"
-        ],
-        "summary": "We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context. To address complex creation scenarios in practice, we systematically design WeGen2 with flexible model structure and concise training paradigm. First, we develop an Asymmetrical Mixture-of-Transformer (A-MoT), which unifies understanding and generation in a native pixel-space architecture. For the first time to our best knowledge, it tails attention residuals transformer i",
-        "platform": "huggingface",
-        "score": 26,
-        "comments_count": 1,
-        "id": "98e3b8a64bfa"
-      },
-      {
-        "title": "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding",
-        "url": "https://huggingface.co/papers/2612.02632",
-        "platform_url": "https://huggingface.co/papers/2612.02632",
-        "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02632.png",
-        "publish_time": "2026-11-30T19:00:00.000Z",
-        "tags": [
-          "论文"
-        ],
-        "summary": "Diffusion transformers (DiTs) dominate visual generation, yet they still rely on guidance to produce high-quality samples, which comes with its own drawbacks. We identify an overlooked bottleneck in the sampling process: each step computes rich internal features, yet consecutive steps communicate only through the much lower-dimensional sample space. We propose fwDiT, which forwards late-layer features from one sampling step to the next: a trainable projector maps them to forwarded features that ",
-        "platform": "huggingface",
-        "score": 25,
-        "comments_count": 1,
-        "id": "65ee736ce5d4"
       }
     ],
     "radarai": [
+      {
+        "title": "每周 AI 热点 · 2026-12-04",
+        "url": "https://radarai.top/updates/weekly-2026-12-04",
+        "platform_url": "https://radarai.top/updates/weekly-2026-12-04",
+        "cover_url": null,
+        "publish_time": "2026-12-04T01:00:00+00:00",
+        "tags": [],
+        "summary": "",
+        "platform": "radarai",
+        "id": "edeffde16a99"
+      },
+      {
+        "title": "微软曝AI用缓存密语互传信息，MiniMax M4单日多平台上线 · 1204-886期",
+        "url": "https://radarai.top/updates/brief-20261204-0800",
+        "platform_url": "https://radarai.top/updates/brief-20261204-0800",
+        "cover_url": null,
+        "publish_time": "2026-12-04T00:00:00+00:00",
+        "tags": [],
+        "summary": "",
+        "platform": "radarai",
+        "id": "663d3a8b5046"
+      },
+      {
+        "title": "MiniMax M4以2.74万亿参数登顶Agent Arena开源榜首 · 1204-885期",
+        "url": "https://radarai.top/updates/brief-20261204-0000",
+        "platform_url": "https://radarai.top/updates/brief-20261204-0000",
+        "cover_url": null,
+        "publish_time": "2026-12-03T16:00:00+00:00",
+        "tags": [],
+        "summary": "",
+        "platform": "radarai",
+        "id": "718004f9f7f2"
+      },
       {
         "title": "NSA要求立即迁移后量子密码，Cloudflare CEO称RSA可能已不安全 · 1203-884期",
         "url": "https://radarai.top/updates/brief-20261203-1600",
@@ -847,39 +882,6 @@
         "summary": "",
         "platform": "radarai",
         "id": "58b77920d0a0"
-      },
-      {
-        "title": "Anthropic推迟下一代模型预训练，Claude提示词发现量子算法震动加密圈 · 1201-877期",
-        "url": "https://radarai.top/updates/brief-20261201-0800",
-        "platform_url": "https://radarai.top/updates/brief-20261201-0800",
-        "cover_url": null,
-        "publish_time": "2026-12-01T00:00:00+00:00",
-        "tags": [],
-        "summary": "",
-        "platform": "radarai",
-        "id": "2aa1fff4e0ba"
-      },
-      {
-        "title": "Anthropic推迟下一代模型预训练六周，百人转岗安全团队 · 1201-876期",
-        "url": "https://radarai.top/updates/brief-20261201-0000",
-        "platform_url": "https://radarai.top/updates/brief-20261201-0000",
-        "cover_url": null,
-        "publish_time": "2026-11-30T16:00:00+00:00",
-        "tags": [],
-        "summary": "",
-        "platform": "radarai",
-        "id": "49e6fa22fc91"
-      },
-      {
-        "title": "字节阿里同日押注音频赛道：Seed Audio 1.5支持视频参考 · 1130-875期",
-        "url": "https://radarai.top/updates/brief-20261130-1600",
-        "platform_url": "https://radarai.top/updates/brief-20261130-1600",
-        "cover_url": null,
-        "publish_time": "2026-11-30T08:00:00+00:00",
-        "tags": [],
-        "summary": "",
-        "platform": "radarai",
-        "id": "5317a248120e"
       }
     ],
     "qbitai": [
@@ -1008,268 +1010,166 @@
   },
   "sorted_all": [
     {
-      "title": "TLX.ops：连接内核研究与真实世界性能",
-      "url": "https://www.bestblogs.dev/article/RAW_71868fb96b",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_71868fb96b",
+      "title": "可灵开源 VibeVideoAgent：为基于 Coding 的视频生成构建感知闭环",
+      "url": "https://www.bestblogs.dev/article/RAW_d839268b06",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_d839268b06",
       "original_url": "",
-      "resource_id": "RAW_71868fb96b",
+      "resource_id": "RAW_d839268b06",
       "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514655+00:00",
+      "publish_time": "2026-12-04T01:33:22.352488+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
-      "score": 91,
-      "source_name": "PyTorch",
-      "id": "d2de9e6b41a7"
+      "score": 92,
+      "source_name": "机器之心",
+      "id": "b39d23c037bf"
     },
     {
-      "title": "Kent C. Dodds：让编码智能体验证、交付，再回头改进流程",
-      "url": "https://www.bestblogs.dev/article/RAW_17e08a2b1",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_17e08a2b1",
+      "title": "在 Ironwood 上对 MoE 训练进行基准测试，第 2 部分：追求峰值性能",
+      "url": "https://www.bestblogs.dev/article/RAW_8d99e6fcf9",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_8d99e6fcf9",
       "original_url": "",
-      "resource_id": "RAW_17e08a2b1",
+      "resource_id": "RAW_8d99e6fcf9",
       "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514652+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 90,
-      "source_name": "AI Engineer",
-      "id": "b06e2236daec"
-    },
-    {
-      "title": "走出 IDE 窗口，JetBrains 把代码智能交给 Agent",
-      "url": "https://www.bestblogs.dev/article/RAW_914baecd33",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_914baecd33",
-      "original_url": "",
-      "resource_id": "RAW_914baecd33",
-      "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514648+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 90,
-      "source_name": "InfoQ 中文",
-      "id": "9ae371739f62"
-    },
-    {
-      "title": "PGuard 实测与流式改造：我写了一套跨平台护栏网关，顺手拿 789 个标注点把三款安全头测了一遍",
-      "url": "https://www.bestblogs.dev/article/RAW_3b8ce3c2c3",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_3b8ce3c2c3",
-      "original_url": "",
-      "resource_id": "RAW_3b8ce3c2c3",
-      "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514645+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 90,
-      "source_name": "掘金本周最热",
-      "id": "f927836d59fe"
-    },
-    {
-      "title": "自动驾驶大模型的六个问题，小米想明白了什么？深入解读小米自驾团队最新技术报告 DriveFoundry",
-      "url": "https://www.bestblogs.dev/article/RAW_4743a1582b",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_4743a1582b",
-      "original_url": "",
-      "resource_id": "RAW_4743a1582b",
-      "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514642+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 90,
-      "source_name": "量子位",
-      "id": "b4a27134c662"
-    },
-    {
-      "title": "EVA-Bench 扩展至多语言：英语评分无法告诉你的事",
-      "url": "https://www.bestblogs.dev/article/RAW_f12a2df9c7",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_f12a2df9c7",
-      "original_url": "",
-      "resource_id": "RAW_f12a2df9c7",
-      "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514640+00:00",
+      "publish_time": "2026-12-04T01:33:22.352486+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
       "score": 88,
-      "source_name": "Hugging Face - Blog",
-      "id": "99fc2f695905"
+      "source_name": "Google Developers Blog",
+      "id": "4bfe4801b4f3"
     },
     {
-      "title": "AWS Context 正式推出，为企业智能体提供免费的共享图谱",
-      "url": "https://www.bestblogs.dev/article/RAW_e3cb35f609",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_e3cb35f609",
+      "title": "Google Cloud 如何利用 AI 更快地诊断和修复硬件",
+      "url": "https://www.bestblogs.dev/article/RAW_756416baa7",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_756416baa7",
       "original_url": "",
-      "resource_id": "RAW_e3cb35f609",
+      "resource_id": "RAW_756416baa7",
       "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514637+00:00",
+      "publish_time": "2026-12-04T01:33:22.352483+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
-      "score": 88,
-      "source_name": "InfoQ",
-      "id": "e95651f4df9a"
-    },
-    {
-      "title": "OpenViking 在 DolphinBench 记忆评测上领先",
-      "url": "https://www.bestblogs.dev/article/RAW_28e4461c39",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_28e4461c39",
-      "original_url": "",
-      "resource_id": "RAW_28e4461c39",
-      "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514634+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 88,
-      "source_name": "字节跳动技术团队",
-      "id": "0a4ebbeed297"
-    },
-    {
-      "title": "AI 知识库自进化实践：从对话轨迹到领域资产",
-      "url": "https://www.bestblogs.dev/article/RAW_9d1ff95ca8",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_9d1ff95ca8",
-      "original_url": "",
-      "resource_id": "RAW_9d1ff95ca8",
-      "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514631+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 90,
-      "source_name": "阿里云开发者",
-      "id": "1bd7d09f8458"
-    },
-    {
-      "title": "为 NL2SQL 数据智能体设计 ADK 自定义评估指标",
-      "url": "https://www.bestblogs.dev/article/RAW_d09c5cc57a",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_d09c5cc57a",
-      "original_url": "",
-      "resource_id": "RAW_d09c5cc57a",
-      "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514628+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 90,
+      "score": 92,
       "source_name": "Google Cloud Blog",
-      "id": "14c107dfa670"
+      "id": "adfc9cadfd7e"
     },
     {
-      "title": "E263｜OceanBase 融资有望超 40 亿，与 CTO 杨传辉聊聊 Agent 时代的数据库行业",
-      "url": "https://www.bestblogs.dev/article/RAW_95a3c7768",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_95a3c7768",
+      "title": "投 500 万美元换 1000 万 ARR，联创却说“工具产品绝对不赚钱”?",
+      "url": "https://www.bestblogs.dev/article/RAW_e220d44586",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_e220d44586",
       "original_url": "",
-      "resource_id": "RAW_95a3c7768",
+      "resource_id": "RAW_e220d44586",
       "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514625+00:00",
+      "publish_time": "2026-12-04T01:33:22.352480+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
       "score": 90,
-      "source_name": "硅谷101播客",
-      "id": "6859c3ec802c"
+      "source_name": "非凡产研",
+      "id": "d6709af6875a"
     },
     {
-      "title": "亚马逊开放权重模型 Ergo 发布，vLLM 首日支持部署",
-      "url": "https://www.bestblogs.dev/article/RAW_d22ff99dd7",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_d22ff99dd7",
+      "title": "授人以鱼不如授人以渔：我对企业级 AI 研发提效的思考与实践",
+      "url": "https://www.bestblogs.dev/article/RAW_24726ad1ce",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_24726ad1ce",
       "original_url": "",
-      "resource_id": "RAW_d22ff99dd7",
+      "resource_id": "RAW_24726ad1ce",
       "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514621+00:00",
+      "publish_time": "2026-12-04T01:33:22.352478+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 90,
+      "source_name": "大淘宝技术",
+      "id": "eb44037466c5"
+    },
+    {
+      "title": "多智能体系统如何规模落地企业生产？拆解 openJiuwen 高可用多副本架构演进",
+      "url": "https://www.bestblogs.dev/article/RAW_a7c59d6dc8",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_a7c59d6dc8",
+      "original_url": "",
+      "resource_id": "RAW_a7c59d6dc8",
+      "cover_url": null,
+      "publish_time": "2026-12-04T01:33:22.352475+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
       "score": 89,
-      "source_name": "vLLM Blog",
-      "id": "437921a7fc9e"
+      "source_name": "InfoQ 中文",
+      "id": "7e2832258b20"
     },
     {
-      "title": "Gamma 如何在 AI 实验室入局前完成自我重塑｜对话 COO Diana Kimball · E322",
-      "url": "https://www.bestblogs.dev/article/RAW_e66165279",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_e66165279",
+      "title": "“大多数在岗机器人都是负资产！”从美国终身副教授到具身创业者，张巍直面三大终极拷问",
+      "url": "https://www.bestblogs.dev/article/RAW_48a635b8bd",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_48a635b8bd",
       "original_url": "",
-      "resource_id": "RAW_e66165279",
+      "resource_id": "RAW_48a635b8bd",
       "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514616+00:00",
+      "publish_time": "2026-12-04T01:33:22.352472+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
-      "score": 92,
-      "source_name": "Product School",
-      "id": "f4119471a791"
+      "score": 90,
+      "source_name": "AI前线",
+      "id": "c4e43397fec7"
     },
     {
-      "title": "面向 AI 可消费性的 Query-aware Highlight 摘要技术实践",
-      "url": "https://www.bestblogs.dev/article/RAW_921900dc9f",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_921900dc9f",
+      "title": "openPangu 首发昇腾 950 低精度训练，全面解锁国产算力潜力",
+      "url": "https://www.bestblogs.dev/article/RAW_5a6f042deb",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_5a6f042deb",
       "original_url": "",
-      "resource_id": "RAW_921900dc9f",
+      "resource_id": "RAW_5a6f042deb",
       "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514608+00:00",
+      "publish_time": "2026-12-04T01:33:22.352469+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
-      "score": 92,
-      "source_name": "百度Geek说",
-      "id": "6909395011dc"
+      "score": 90,
+      "source_name": "机器之心",
+      "id": "b52f04357069"
     },
     {
-      "title": "优化器优化优化器：字节 Creative AI 自主研究 Agent 获 Kaggle 金牌",
-      "url": "https://www.bestblogs.dev/article/RAW_d87518ece6",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_d87518ece6",
+      "title": "AgentKit 实战：从 “能跑” 到 “可信”，让 Skill 经得起生产检验",
+      "url": "https://www.bestblogs.dev/article/RAW_b59bba2f15",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_b59bba2f15",
       "original_url": "",
-      "resource_id": "RAW_d87518ece6",
+      "resource_id": "RAW_b59bba2f15",
       "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514605+00:00",
+      "publish_time": "2026-12-04T01:33:22.352467+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
-      "score": 92,
+      "score": 86,
       "source_name": "字节跳动技术团队",
-      "id": "3e4a25f47275"
+      "id": "b09cc04d803f"
     },
     {
-      "title": "推出 MolmoWeb 2：通过强化学习推进开放式视觉网页智能体",
-      "url": "https://www.bestblogs.dev/article/RAW_9e20fdc5b8",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_9e20fdc5b8",
+      "title": "VisionPsy2：突破端侧 VLM 的 1B 参数以下边界",
+      "url": "https://www.bestblogs.dev/article/RAW_acef469969",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_acef469969",
       "original_url": "",
-      "resource_id": "RAW_9e20fdc5b8",
+      "resource_id": "RAW_acef469969",
       "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514601+00:00",
+      "publish_time": "2026-12-04T01:33:22.352464+00:00",
       "tags": [
         "早报"
       ],
@@ -1277,75 +1177,258 @@
       "platform": "bestblogs",
       "score": 90,
       "source_name": "Hugging Face - Blog",
-      "id": "d2f7c9926ed1"
+      "id": "9c2c50c41ecd"
     },
     {
-      "title": "让更多人能在 ChatGPT 中使用 Dots",
-      "url": "https://www.bestblogs.dev/article/RAW_11cb921560",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_11cb921560",
+      "title": "想用好 AI，就必须敢于唱反调",
+      "url": "https://www.bestblogs.dev/article/RAW_3269888224",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_3269888224",
       "original_url": "",
-      "resource_id": "RAW_11cb921560",
+      "resource_id": "RAW_3269888224",
       "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514598+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 88,
-      "source_name": "OpenAI News",
-      "id": "52c398bcea0b"
-    },
-    {
-      "title": "Kimi 与 16 家互联网企业的 Agent 落地观察：写给 AI 转型期的企业",
-      "url": "https://www.bestblogs.dev/article/RAW_28fcd5221f",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_28fcd5221f",
-      "original_url": "",
-      "resource_id": "RAW_28fcd5221f",
-      "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514594+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 88,
-      "source_name": "月之暗面 Kimi",
-      "id": "8abd9b16d45c"
-    },
-    {
-      "title": "从云计算到 AI：如何建造下一个时代？｜独家对话亚马逊 CTO Werner Vogels",
-      "url": "https://www.bestblogs.dev/article/RAW_d7e2313686",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_d7e2313686",
-      "original_url": "",
-      "resource_id": "RAW_d7e2313686",
-      "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514590+00:00",
+      "publish_time": "2026-12-04T01:33:22.352459+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
       "score": 90,
-      "source_name": "硅谷101",
-      "id": "79ee60cb9cc0"
+      "source_name": "Sean Goedecke",
+      "id": "16bbea730e45"
     },
     {
-      "title": "Ramp 怎样用 AI 开发产品？从模型路由到代码审查和上线监控",
-      "url": "https://www.bestblogs.dev/article/RAW_c6d68b159",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_c6d68b159",
+      "title": "从代码生成到可信交付：美团 AIDE 数据研发 Agent 实践",
+      "url": "https://www.bestblogs.dev/article/RAW_d42f9029f5",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_d42f9029f5",
       "original_url": "",
-      "resource_id": "RAW_c6d68b159",
+      "resource_id": "RAW_d42f9029f5",
       "cover_url": null,
-      "publish_time": "2026-12-03T14:48:58.514571+00:00",
+      "publish_time": "2026-12-04T01:33:22.352455+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 88,
+      "source_name": "美团 · 技术团队",
+      "id": "b122619225f2"
+    },
+    {
+      "title": "从 0 到 1，打造 Agent 记忆系统",
+      "url": "https://www.bestblogs.dev/article/RAW_a1f432be89",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_a1f432be89",
+      "original_url": "",
+      "resource_id": "RAW_a1f432be89",
+      "cover_url": null,
+      "publish_time": "2026-12-04T01:33:22.352449+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 91,
+      "source_name": "腾讯云开发者",
+      "id": "21c882537fc6"
+    },
+    {
+      "title": "借助 LangSmith Engine 推进目标导向的智能体改进",
+      "url": "https://www.bestblogs.dev/article/RAW_82a7de28a0",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_82a7de28a0",
+      "original_url": "",
+      "resource_id": "RAW_82a7de28a0",
+      "cover_url": null,
+      "publish_time": "2026-12-04T01:33:22.352441+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
       "score": 90,
-      "source_name": "The Pragmatic Engineer",
-      "id": "b0b3b5fe95a4"
+      "source_name": "LangChain Blog",
+      "id": "60e4f8b81cbb"
+    },
+    {
+      "title": "Molmo 3：为开放式视觉语言模型带来 3D 理解与定位能力",
+      "url": "https://www.bestblogs.dev/article/RAW_80070723d9",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_80070723d9",
+      "original_url": "",
+      "resource_id": "RAW_80070723d9",
+      "cover_url": null,
+      "publish_time": "2026-12-04T01:33:22.352438+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 92,
+      "source_name": "Hugging Face - Blog",
+      "id": "677ac75f5d22"
+    },
+    {
+      "title": "英伟达公布 Nemotron 4，面向长程编程和智能体任务",
+      "url": "https://www.bestblogs.dev/article/RAW_62c77b8d54",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_62c77b8d54",
+      "original_url": "",
+      "resource_id": "RAW_62c77b8d54",
+      "cover_url": null,
+      "publish_time": "2026-12-04T01:33:22.352435+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 88,
+      "source_name": "量子位",
+      "id": "a77b35ed9068"
+    },
+    {
+      "title": "AI、就业与经济的未来：Alex Imas 谈扩散与分配",
+      "url": "https://www.bestblogs.dev/article/RAW_fa567be1b",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_fa567be1b",
+      "original_url": "",
+      "resource_id": "RAW_fa567be1b",
+      "cover_url": null,
+      "publish_time": "2026-12-04T01:33:22.352431+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 91,
+      "source_name": "Google DeepMind",
+      "id": "abe56d984280"
+    },
+    {
+      "title": "Instinct 创始人 Noah Shinn｜一个 AI 助手怎样赢得用户信任",
+      "url": "https://www.bestblogs.dev/article/RAW_a78a3e2ab",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_a78a3e2ab",
+      "original_url": "",
+      "resource_id": "RAW_a78a3e2ab",
+      "cover_url": null,
+      "publish_time": "2026-12-04T01:33:22.352428+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 90,
+      "source_name": "David Senra",
+      "id": "54d1be2b9966"
+    },
+    {
+      "title": "如何为 RCA Agent 构建高质量评测集？——来自真实故障的实践与取舍",
+      "url": "https://www.bestblogs.dev/article/RAW_5f4545b185",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_5f4545b185",
+      "original_url": "",
+      "resource_id": "RAW_5f4545b185",
+      "cover_url": null,
+      "publish_time": "2026-12-04T01:33:22.352423+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 90,
+      "source_name": "阿里技术",
+      "id": "cbdd2bb3527a"
+    },
+    {
+      "title": "MiniMax M4: 算力约束下的智能前沿",
+      "url": "https://www.bestblogs.dev/article/RAW_3371f2c9a6",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_3371f2c9a6",
+      "original_url": "",
+      "resource_id": "RAW_3371f2c9a6",
+      "cover_url": null,
+      "publish_time": "2026-12-04T01:33:22.352405+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 92,
+      "source_name": "MiniMax 稀宇科技",
+      "id": "fb463bb6dd9f"
+    },
+    {
+      "title": "每周 AI 热点 · 2026-12-04",
+      "url": "https://radarai.top/updates/weekly-2026-12-04",
+      "platform_url": "https://radarai.top/updates/weekly-2026-12-04",
+      "cover_url": null,
+      "publish_time": "2026-12-04T01:00:00+00:00",
+      "tags": [],
+      "summary": "",
+      "platform": "radarai",
+      "id": "edeffde16a99"
+    },
+    {
+      "title": "微软曝AI用缓存密语互传信息，MiniMax M4单日多平台上线 · 1204-886期",
+      "url": "https://radarai.top/updates/brief-20261204-0800",
+      "platform_url": "https://radarai.top/updates/brief-20261204-0800",
+      "cover_url": null,
+      "publish_time": "2026-12-04T00:00:00+00:00",
+      "tags": [],
+      "summary": "",
+      "platform": "radarai",
+      "id": "663d3a8b5046"
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "platform_url": "https://news.ycombinator.com/item?id=50750276",
+      "discussion_url": "https://news.ycombinator.com/item?id=50750276",
+      "score": 295,
+      "comments_count": 48,
+      "publish_time": "2026-12-03T18:29:02+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 220.9,
+      "id": "1f3d70ae9ad9"
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "platform_url": "https://news.ycombinator.com/item?id=50749139",
+      "discussion_url": "https://news.ycombinator.com/item?id=50749139",
+      "score": 622,
+      "comments_count": 232,
+      "publish_time": "2026-12-03T17:20:53+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 505.0,
+      "id": "9ce626c7a11e"
+    },
+    {
+      "title": "MiniMax M4以2.74万亿参数登顶Agent Arena开源榜首 · 1204-885期",
+      "url": "https://radarai.top/updates/brief-20261204-0000",
+      "platform_url": "https://radarai.top/updates/brief-20261204-0000",
+      "cover_url": null,
+      "publish_time": "2026-12-03T16:00:00+00:00",
+      "tags": [],
+      "summary": "",
+      "platform": "radarai",
+      "id": "718004f9f7f2"
+    },
+    {
+      "title": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model",
+      "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "platform_url": "https://news.ycombinator.com/item?id=50747624",
+      "discussion_url": "https://news.ycombinator.com/item?id=50747624",
+      "score": 404,
+      "comments_count": 144,
+      "publish_time": "2026-12-03T15:52:34+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 325.99999999999994,
+      "id": "e04a9cbffdaf"
+    },
+    {
+      "title": "Bayer's 'Feed a Bee' campaign was used to fight bee protections",
+      "url": "https://www.grilled.media/feed-a-bee/",
+      "platform_url": "https://news.ycombinator.com/item?id=50746447",
+      "discussion_url": "https://news.ycombinator.com/item?id=50746447",
+      "score": 497,
+      "comments_count": 164,
+      "publish_time": "2026-12-03T14:43:06+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 397.09999999999997,
+      "id": "0f84eec9be22"
     },
     {
       "title": "Claude又攻克数十年数学悬案！希尔伯特空间不变子空间问题告破",
@@ -1384,16 +1467,16 @@
       "id": "c3de9a048b04"
     },
     {
-      "title": "Anatomy of an AI Kill Chain",
+      "title": "A fictional, and simplified, account of an AI-enabled attack",
       "url": "https://ai-killchain.airwars.org",
       "platform_url": "https://news.ycombinator.com/item?id=50742477",
       "discussion_url": "https://news.ycombinator.com/item?id=50742477",
-      "score": 358,
-      "comments_count": 259,
+      "score": 533,
+      "comments_count": 412,
       "publish_time": "2026-12-03T08:18:38+00:00",
       "platform": "hackernews",
-      "hn_hot_score": 328.3,
-      "id": "1ad87085865d"
+      "hn_hot_score": 496.69999999999993,
+      "id": "0d75e2f9c959"
     },
     {
       "title": "NSA要求立即迁移后量子密码，Cloudflare CEO称RSA可能已不安全 · 1203-884期",
@@ -1461,11 +1544,11 @@
       "url": "https://ut-infraai.github.io/2026/12/01/agent-harnesses-need-their-ebpf/",
       "platform_url": "https://news.ycombinator.com/item?id=50740535",
       "discussion_url": "https://news.ycombinator.com/item?id=50740535",
-      "score": 221,
-      "comments_count": 55,
+      "score": 283,
+      "comments_count": 83,
       "publish_time": "2026-12-03T03:55:54+00:00",
       "platform": "hackernews",
-      "hn_hot_score": 171.2,
+      "hn_hot_score": 223.0,
       "id": "9a6c30041a90"
     },
     {
@@ -1496,11 +1579,11 @@
       "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
       "platform_url": "https://news.ycombinator.com/item?id=50736464",
       "discussion_url": "https://news.ycombinator.com/item?id=50736464",
-      "score": 911,
-      "comments_count": 203,
+      "score": 984,
+      "comments_count": 224,
       "publish_time": "2026-12-02T21:26:00+00:00",
       "platform": "hackernews",
-      "hn_hot_score": 698.5999999999999,
+      "hn_hot_score": 756.0,
       "id": "6284f138b025"
     },
     {
@@ -1508,11 +1591,11 @@
       "url": "https://www.dwarkesh.com/p/no-internal-external-gap",
       "platform_url": "https://news.ycombinator.com/item?id=50735572",
       "discussion_url": "https://news.ycombinator.com/item?id=50735572",
-      "score": 804,
-      "comments_count": 521,
+      "score": 852,
+      "comments_count": 554,
       "publish_time": "2026-12-02T20:28:54+00:00",
       "platform": "hackernews",
-      "hn_hot_score": 719.0999999999999,
+      "hn_hot_score": 762.5999999999999,
       "id": "f27218aabd4e"
     },
     {
@@ -1551,30 +1634,6 @@
       "id": "1b507d1bb0d1"
     },
     {
-      "title": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
-      "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-      "platform_url": "https://news.ycombinator.com/item?id=50729675",
-      "discussion_url": "https://news.ycombinator.com/item?id=50729675",
-      "score": 233,
-      "comments_count": 258,
-      "publish_time": "2026-12-02T14:48:05+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 240.5,
-      "id": "4409f40bf4b1"
-    },
-    {
-      "title": "Objections to \"AI\"",
-      "url": "https://eugenrochko.com/robots",
-      "platform_url": "https://news.ycombinator.com/item?id=50729515",
-      "discussion_url": "https://news.ycombinator.com/item?id=50729515",
-      "score": 457,
-      "comments_count": 666,
-      "publish_time": "2026-12-02T14:34:39+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 519.6999999999999,
-      "id": "cde596284a72"
-    },
-    {
       "title": "刚刚，马斯克AI拿“FSD”直播打《暗黑4》，自动驾驶变自动代打！",
       "url": "https://www.qbitai.com/2026/12/514522.html",
       "platform_url": "https://www.qbitai.com/2026/12/514522.html",
@@ -1583,18 +1642,6 @@
       "tags": [],
       "platform": "qbitai",
       "id": "fba15b74bdb9"
-    },
-    {
-      "title": "The bitter lesson ate your AI factory",
-      "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-      "platform_url": "https://news.ycombinator.com/item?id=50727922",
-      "discussion_url": "https://news.ycombinator.com/item?id=50727922",
-      "score": 396,
-      "comments_count": 288,
-      "publish_time": "2026-12-02T11:52:13+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 363.59999999999997,
-      "id": "55f729bafcf2"
     },
     {
       "title": "先把名单摆上桌｜12月的成都，藏着中国AI超硬的一张牌",
@@ -1621,16 +1668,21 @@
       "id": "729ab6a8fc7d"
     },
     {
-      "title": "Repository Is Maintained by the New Official Heretic Community",
-      "url": "https://github.com/Vinay-Umrethe/heretic",
-      "platform_url": "https://news.ycombinator.com/item?id=50724245",
-      "discussion_url": "https://news.ycombinator.com/item?id=50724245",
-      "score": 204,
-      "comments_count": 30,
-      "publish_time": "2026-12-02T02:30:49+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 151.79999999999998,
-      "id": "824d690972dd"
+      "title": "[模型] RecursiveSI/flint-v1.1",
+      "url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+      "platform_url": "https://huggingface.co/RecursiveSI/flint-v1.1",
+      "cover_url": null,
+      "publish_time": "2026-12-02T04:30:48.000Z",
+      "tags": [
+        "模型",
+        "text-generation"
+      ],
+      "summary": "TrendingScore 106 · 下载 693",
+      "platform": "huggingface",
+      "score": 136,
+      "trending_score": 106,
+      "downloads": 693,
+      "id": "ecb51ab9ca47"
     },
     {
       "title": "OpenAI年烧450亿美元，英伟达谷歌同日加码AI基建 · 1202-880期",
@@ -1653,10 +1705,10 @@
         "模型",
         "text-generation"
       ],
-      "summary": "TrendingScore 105 · 下载 1,637",
+      "summary": "TrendingScore 115.49999999999999 · 下载 1,637",
       "platform": "huggingface",
-      "score": 194,
-      "trending_score": 105,
+      "score": 237,
+      "trending_score": 115.49999999999999,
       "downloads": 1637,
       "id": "99e08d85106a"
     },
@@ -1671,8 +1723,8 @@
       ],
       "summary": "Existing benchmarks for physical AI remain concentrated on a narrow range of robotic platforms and activities, limiting their ability to assess unfamiliar embodiment use in unexpected conditions. We introduce EmbodiVerse, the first large-scale benchmark focused on open-world embodiments and task scenarios. It comprises 1,000 tasks spanning 143 embodiments, derived from real-world scenarios and constructed through a comprehensive real-to-sim pipeline. Beyond ideal operating conditions, EmbodiVers",
       "platform": "huggingface",
-      "score": 130,
-      "comments_count": 1,
+      "score": 186,
+      "comments_count": 2,
       "id": "c26c682a1364"
     },
     {
@@ -1701,8 +1753,8 @@
       ],
       "summary": "Reinforcement learning (RL) directly on few-step generators reduces rollout cost and avoids the reward degradation incurred when multi-step RL is followed by distillation. However, existing few-step RL methods still rely on pretrained teachers, composite training objectives, reward gradients or learned proxies, or explicit policy likelihoods. To eliminate these dependencies, we introduce DiffusionPOND, an online RL framework for few-step generators based solely on distribution matching over roll",
       "platform": "huggingface",
-      "score": 57,
-      "comments_count": 2,
+      "score": 62,
+      "comments_count": 3,
       "id": "3549a1b2ceec"
     },
     {
@@ -1716,8 +1768,8 @@
       ],
       "summary": "Understanding motion and evolving spatial relationships in 3D remains challenging for multimodal large language models (MLLMs). 3D trajectories provide explicit motion evidence for such 4D understanding, but from whose motion and which perspective should MLLMs see? Our controlled study shows that providing world coordinate trajectories yields only limited gains in 4D question answering (QA). Expressing the same motion from the perspective aligned with the question, however, substantially improve",
       "platform": "huggingface",
-      "score": 56,
-      "comments_count": 1,
+      "score": 59,
+      "comments_count": 2,
       "id": "4a4833e25db6"
     },
     {
@@ -1731,7 +1783,7 @@
       ],
       "summary": "Imagining traversals from sparse egocentric observations and a goal image requires predicting where to move and what to see. Yet joint generation can produce camera trajectories that disagree with viewpoint changes in the video. We introduce WAMderer, a spatially grounded world-action generation framework that jointly models camera motion and visual observations using image-aligned camera-ray tokens and shared spatiotemporal positional encoding. To capture 3D scene structure, we further introduc",
       "platform": "huggingface",
-      "score": 39,
+      "score": 40,
       "comments_count": 1,
       "id": "f8d876487b14"
     },
@@ -1746,9 +1798,39 @@
       ],
       "summary": "Video generative models promise driving simulators that can render arbitrary traffic scenarios, but this requires both precise control over the scene and consistency across long rollouts. Existing driving generators condition only on traffic participants and road layout, leaving the static world, and with it the ego motion, underspecified, while frame-level memories grow quickly and cannot tell which cached tokens belong to which instance. We present DriveBlox, a driving video diffusion model co",
       "platform": "huggingface",
-      "score": 38,
+      "score": 40,
       "comments_count": 2,
       "id": "d5d5b7a779c7"
+    },
+    {
+      "title": "JeVLM: System 1.5 Made Easy for VLMs",
+      "url": "https://huggingface.co/papers/2612.04177",
+      "platform_url": "https://huggingface.co/papers/2612.04177",
+      "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.04177.png",
+      "publish_time": "2026-12-01T19:00:00.000Z",
+      "tags": [
+        "论文"
+      ],
+      "summary": "Recent System 1 models offer fast, intuitive judgments without extended deliberation, while System 2 models rely on autoregressive reasoning in vision-language models (VLMs) to tackle complex problems. Rather than treating these two systems separately, we explore whether a single VLM can leverage its own rapid decisions to steer the reasoning process, combining strong performance and high efficiency within a System 1.5 framework. In this paper, we introduce JeVLM, a simple yet effective paradigm",
+      "platform": "huggingface",
+      "score": 20,
+      "comments_count": 2,
+      "id": "8fe2ecb867c8"
+    },
+    {
+      "title": "Fantastic ML Discoveries and Where to Find Them: Expert-Verified Evaluation of Agents at the Frontier of ML Research",
+      "url": "https://huggingface.co/papers/2612.03329",
+      "platform_url": "https://huggingface.co/papers/2612.03329",
+      "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.03329.png",
+      "publish_time": "2026-12-01T19:00:00.000Z",
+      "tags": [
+        "论文"
+      ],
+      "summary": "Large language models (LLMs) now make superhuman progress in fields with reliable verification, like mathematics and theoretical computer science. In empirical machine learning (ML), LLMs have not yet made such a breakthrough, because the field lacks trustworthy verification of progress. Benchmarks for AI-driven ML research have proliferated, but many are built automatically or by crowdsourcing, with limited involvement and validation by domain experts, and recent audits report issues in many of",
+      "platform": "huggingface",
+      "score": 15,
+      "comments_count": 2,
+      "id": "1d72cf0ac3b2"
     },
     {
       "title": "英伟达联手SpaceX把算力送上太空，OpenAI两千亿美元融资因亏损受阻 · 1202-879期",
@@ -1771,17 +1853,6 @@
       "summary": "",
       "platform": "radarai",
       "id": "58b77920d0a0"
-    },
-    {
-      "title": "Anthropic推迟下一代模型预训练，Claude提示词发现量子算法震动加密圈 · 1201-877期",
-      "url": "https://radarai.top/updates/brief-20261201-0800",
-      "platform_url": "https://radarai.top/updates/brief-20261201-0800",
-      "cover_url": null,
-      "publish_time": "2026-12-01T00:00:00+00:00",
-      "tags": [],
-      "summary": "",
-      "platform": "radarai",
-      "id": "2aa1fff4e0ba"
     },
     {
       "title": "Video Models as Generative Renderers: Foundations, Interfaces, Systems, and Beyond",
@@ -1932,81 +2003,14 @@
       "score": 10,
       "comments_count": 1,
       "id": "153abe115ad3"
-    },
-    {
-      "title": "PrevisWorld: Benchmarking Agentic Video Creation through Multi-Level 3D Previsualization",
-      "url": "https://huggingface.co/papers/2612.02018",
-      "platform_url": "https://huggingface.co/papers/2612.02018",
-      "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02018.png",
-      "publish_time": "2026-11-30T19:00:00.000Z",
-      "tags": [
-        "论文"
-      ],
-      "summary": "Modern video generators produce photorealistic imagery, but often struggle to maintain physical plausibility or follow precise directorial instructions for scene layout, trajectories, interactions, and camera staging. Agentic 3D previsualization bridges this gap by using code agents to construct executable Blender scenes and render proxy animations that guide downstream omni-reference video models. However, current agentic video pipelines combine multiple components, including the code agent, ex",
-      "platform": "huggingface",
-      "score": 32,
-      "comments_count": 1,
-      "id": "3171b9dde849"
-    },
-    {
-      "title": "WeGen2: Native Pixel-Space Modeling for Unified Multimodal Creation",
-      "url": "https://huggingface.co/papers/2612.01618",
-      "platform_url": "https://huggingface.co/papers/2612.01618",
-      "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.01618.png",
-      "publish_time": "2026-11-30T19:00:00.000Z",
-      "tags": [
-        "论文"
-      ],
-      "summary": "We present WeGen2, a native unified foundation model for multimodal creation with text, images, and their involving context. To address complex creation scenarios in practice, we systematically design WeGen2 with flexible model structure and concise training paradigm. First, we develop an Asymmetrical Mixture-of-Transformer (A-MoT), which unifies understanding and generation in a native pixel-space architecture. For the first time to our best knowledge, it tails attention residuals transformer i",
-      "platform": "huggingface",
-      "score": 26,
-      "comments_count": 1,
-      "id": "98e3b8a64bfa"
-    },
-    {
-      "title": "fwDiT: Boosting Diffusion Transformers with Cross-Step Feature Forwarding",
-      "url": "https://huggingface.co/papers/2612.02632",
-      "platform_url": "https://huggingface.co/papers/2612.02632",
-      "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.02632.png",
-      "publish_time": "2026-11-30T19:00:00.000Z",
-      "tags": [
-        "论文"
-      ],
-      "summary": "Diffusion transformers (DiTs) dominate visual generation, yet they still rely on guidance to produce high-quality samples, which comes with its own drawbacks. We identify an overlooked bottleneck in the sampling process: each step computes rich internal features, yet consecutive steps communicate only through the much lower-dimensional sample space. We propose fwDiT, which forwards late-layer features from one sampling step to the next: a trainable projector maps them to forwarded features that ",
-      "platform": "huggingface",
-      "score": 25,
-      "comments_count": 1,
-      "id": "65ee736ce5d4"
-    },
-    {
-      "title": "Anthropic推迟下一代模型预训练六周，百人转岗安全团队 · 1201-876期",
-      "url": "https://radarai.top/updates/brief-20261201-0000",
-      "platform_url": "https://radarai.top/updates/brief-20261201-0000",
-      "cover_url": null,
-      "publish_time": "2026-11-30T16:00:00+00:00",
-      "tags": [],
-      "summary": "",
-      "platform": "radarai",
-      "id": "49e6fa22fc91"
-    },
-    {
-      "title": "字节阿里同日押注音频赛道：Seed Audio 1.5支持视频参考 · 1130-875期",
-      "url": "https://radarai.top/updates/brief-20261130-1600",
-      "platform_url": "https://radarai.top/updates/brief-20261130-1600",
-      "cover_url": null,
-      "publish_time": "2026-11-30T08:00:00+00:00",
-      "tags": [],
-      "summary": "",
-      "platform": "radarai",
-      "id": "5317a248120e"
     }
   ],
   "monitor": {
     "summary": {
       "total_success_rate": 100.0,
       "total_fail_rate": 0.0,
-      "avg_response_time": 10.2,
-      "cover_success_rate": 41.4
+      "avg_response_time": 11.3,
+      "cover_success_rate": 40.0
     },
     "platforms": [
       {
@@ -2014,73 +2018,73 @@
         "name": "Hacker News",
         "status": "online",
         "item_count": 10,
-        "last_crawl": "2026-12-03T14:48:27.867916+00:00"
+        "last_crawl": "2026-12-04T01:32:49.344006+00:00"
       },
       {
         "platform": "qbitai",
         "name": "量子位",
         "status": "online",
         "item_count": 10,
-        "last_crawl": "2026-12-03T14:48:57.104882+00:00"
+        "last_crawl": "2026-12-04T01:33:20.529733+00:00"
       },
       {
         "platform": "radarai",
         "name": "RadarAI",
         "status": "online",
         "item_count": 10,
-        "last_crawl": "2026-12-03T14:48:58.312500+00:00"
+        "last_crawl": "2026-12-04T01:33:22.024730+00:00"
       },
       {
         "platform": "bestblogs",
         "name": "BestBlogs",
         "status": "online",
         "item_count": 20,
-        "last_crawl": "2026-12-03T14:49:06.579919+00:00"
+        "last_crawl": "2026-12-04T01:33:30.557778+00:00"
       },
       {
         "platform": "huggingface",
         "name": "HuggingFace",
         "status": "online",
         "item_count": 20,
-        "last_crawl": "2026-12-03T14:49:06.735294+00:00"
+        "last_crawl": "2026-12-04T01:33:30.692565+00:00"
       }
     ],
     "failure_reasons": {},
     "recent_executions": [
       {
-        "timestamp": "2026-12-03T14:48:27.867921+00:00",
+        "timestamp": "2026-12-04T01:32:49.344012+00:00",
         "platform": "hackernews",
         "status": "success",
         "items_collected": 10,
-        "latency": 12.153919
+        "latency": 14.924387
       },
       {
-        "timestamp": "2026-12-03T14:48:57.104887+00:00",
+        "timestamp": "2026-12-04T01:33:20.529737+00:00",
         "platform": "qbitai",
         "status": "success",
         "items_collected": 10,
-        "latency": 29.236957
+        "latency": 31.185717
       },
       {
-        "timestamp": "2026-12-03T14:48:58.312505+00:00",
+        "timestamp": "2026-12-04T01:33:22.024735+00:00",
         "platform": "radarai",
         "status": "success",
         "items_collected": 10,
-        "latency": 1.207613
+        "latency": 1.494991
       },
       {
-        "timestamp": "2026-12-03T14:49:06.579934+00:00",
+        "timestamp": "2026-12-04T01:33:30.557795+00:00",
         "platform": "bestblogs",
         "status": "success",
         "items_collected": 20,
-        "latency": 8.26742
+        "latency": 8.53305
       },
       {
-        "timestamp": "2026-12-03T14:49:06.735309+00:00",
+        "timestamp": "2026-12-04T01:33:30.692579+00:00",
         "platform": "huggingface",
         "status": "success",
         "items_collected": 20,
-        "latency": 0.155368
+        "latency": 0.134777
       }
     ]
   }
