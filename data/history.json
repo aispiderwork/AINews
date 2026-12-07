@@ -1,40 +1,6 @@
 {
   "executions": [
     {
-      "run_id": "20261017-050554",
-      "timestamp": "2026-10-17T05:05:54.621536+00:00",
-      "trigger": "morning",
-      "total_items": 70,
-      "platforms": {
-        "hackernews": {
-          "status": "online",
-          "items": 10,
-          "latency": 12.572986
-        },
-        "qbitai": {
-          "status": "online",
-          "items": 10,
-          "latency": 24.833794
-        },
-        "radarai": {
-          "status": "online",
-          "items": 10,
-          "latency": 1.451799
-        },
-        "bestblogs": {
-          "status": "online",
-          "items": 20,
-          "latency": 18.066491
-        },
-        "huggingface": {
-          "status": "online",
-          "items": 20,
-          "latency": 0.114754
-        }
-      },
-      "duration_seconds": 57.1
-    },
-    {
       "run_id": "20261017-151641",
       "timestamp": "2026-10-17T15:16:41.234100+00:00",
       "trigger": "evening",
@@ -3396,6 +3362,40 @@
           "status": "online",
           "items": 20,
           "latency": 0.192926
+        }
+      },
+      "duration_seconds": 45.3
+    },
+    {
+      "run_id": "20261207-090621",
+      "timestamp": "2026-12-07T09:06:21.350349+00:00",
+      "trigger": "morning",
+      "total_items": 70,
+      "platforms": {
+        "hackernews": {
+          "status": "online",
+          "items": 10,
+          "latency": 8.693561
+        },
+        "qbitai": {
+          "status": "online",
+          "items": 10,
+          "latency": 26.551706
+        },
+        "radarai": {
+          "status": "online",
+          "items": 10,
+          "latency": 1.494816
+        },
+        "bestblogs": {
+          "status": "online",
+          "items": 20,
+          "latency": 8.473039
+        },
+        "huggingface": {
+          "status": "online",
+          "items": 20,
+          "latency": 0.092903
         }
       },
       "duration_seconds": 45.3
