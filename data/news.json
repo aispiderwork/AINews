@@ -1,18 +1,54 @@
 {
-  "update_time": "2026-12-13T13:57:20.214494+00:00",
+  "update_time": "2026-12-14T03:33:41.895046+00:00",
   "platform_unavailable": [],
   "news": {
     "hackernews": [
+      {
+        "title": "Young viewers are losing interest in AI-made content",
+        "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+        "platform_url": "https://news.ycombinator.com/item?id=50883914",
+        "discussion_url": "https://news.ycombinator.com/item?id=50883914",
+        "score": 86,
+        "comments_count": 99,
+        "publish_time": "2026-12-14T01:37:28+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 89.89999999999999,
+        "id": "945cb0d66c44"
+      },
+      {
+        "title": "AI is writing the equivalent of the public internet every 15 days",
+        "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+        "platform_url": "https://news.ycombinator.com/item?id=50879862",
+        "discussion_url": "https://news.ycombinator.com/item?id=50879862",
+        "score": 365,
+        "comments_count": 245,
+        "publish_time": "2026-12-13T19:06:06+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 329.0,
+        "id": "d9e9b9dbbc12"
+      },
+      {
+        "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+        "url": "https://www.air.security/blog-posts/ai-hulud",
+        "platform_url": "https://news.ycombinator.com/item?id=50879674",
+        "discussion_url": "https://news.ycombinator.com/item?id=50879674",
+        "score": 92,
+        "comments_count": 58,
+        "publish_time": "2026-12-13T18:47:49+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 81.79999999999998,
+        "id": "639517916a7c"
+      },
       {
         "title": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
         "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
         "platform_url": "https://news.ycombinator.com/item?id=50871734",
         "discussion_url": "https://news.ycombinator.com/item?id=50871734",
-        "score": 225,
-        "comments_count": 162,
+        "score": 273,
+        "comments_count": 213,
         "publish_time": "2026-12-13T01:05:38+00:00",
         "platform": "hackernews",
-        "hn_hot_score": 206.1,
+        "hn_hot_score": 255.0,
         "id": "a6d8e0b2c56b"
       },
       {
@@ -28,6 +64,18 @@
         "id": "8f2b87dc99f4"
       },
       {
+        "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+        "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+        "platform_url": "https://news.ycombinator.com/item?id=50869724",
+        "discussion_url": "https://news.ycombinator.com/item?id=50869724",
+        "score": 464,
+        "comments_count": 163,
+        "publish_time": "2026-12-12T21:18:38+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 373.69999999999993,
+        "id": "e90e5ccd7c08"
+      },
+      {
         "title": "OpenAI reportedly sees major revenue slowdown",
         "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
         "platform_url": "https://news.ycombinator.com/item?id=50869544",
@@ -40,15 +88,27 @@
         "id": "0cca030dfc37"
       },
       {
+        "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+        "url": "https://github.com/tuct/alpstuga-esphome",
+        "platform_url": "https://news.ycombinator.com/item?id=50868134",
+        "discussion_url": "https://news.ycombinator.com/item?id=50868134",
+        "score": 125,
+        "comments_count": 48,
+        "publish_time": "2026-12-12T18:35:46+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 101.9,
+        "id": "3f7631c989de"
+      },
+      {
         "title": "Search smuggling: AI rigs its research to prove its point",
         "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
         "platform_url": "https://news.ycombinator.com/item?id=50863065",
         "discussion_url": "https://news.ycombinator.com/item?id=50863065",
-        "score": 736,
-        "comments_count": 205,
+        "score": 768,
+        "comments_count": 216,
         "publish_time": "2026-12-12T06:09:21+00:00",
         "platform": "hackernews",
-        "hn_hot_score": 576.6999999999999,
+        "hn_hot_score": 602.3999999999999,
         "id": "c9ee04e9a910"
       },
       {
@@ -62,411 +122,368 @@
         "platform": "hackernews",
         "hn_hot_score": 111.49999999999999,
         "id": "62d2c29aed7c"
-      },
-      {
-        "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-        "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-        "platform_url": "https://news.ycombinator.com/item?id=50859326",
-        "discussion_url": "https://news.ycombinator.com/item?id=50859326",
-        "score": 513,
-        "comments_count": 236,
-        "publish_time": "2026-12-11T21:12:51+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 429.9,
-        "id": "115fa7244c21"
-      },
-      {
-        "title": "GPT-6.3 Astra",
-        "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-        "platform_url": "https://news.ycombinator.com/item?id=50857431",
-        "discussion_url": "https://news.ycombinator.com/item?id=50857431",
-        "score": 1732,
-        "comments_count": 984,
-        "publish_time": "2026-12-11T18:57:48+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 1507.6,
-        "id": "caffa5816324"
-      },
-      {
-        "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-        "url": "https://arxiv.org/abs/2509.24372",
-        "platform_url": "https://news.ycombinator.com/item?id=50855968",
-        "discussion_url": "https://news.ycombinator.com/item?id=50855968",
-        "score": 224,
-        "comments_count": 42,
-        "publish_time": "2026-12-11T17:12:56+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 169.39999999999998,
-        "id": "36b682a38733"
-      },
-      {
-        "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-        "url": "https://twitter.com/jcenters/status/2131159012800626885",
-        "platform_url": "https://news.ycombinator.com/item?id=50855390",
-        "discussion_url": "https://news.ycombinator.com/item?id=50855390",
-        "score": 520,
-        "comments_count": 357,
-        "publish_time": "2026-12-11T16:36:22+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 471.1,
-        "id": "69baca5b847d"
-      },
-      {
-        "title": "Ask HN: Technical books for learning AI?",
-        "url": "https://news.ycombinator.com/item?id=50854831",
-        "platform_url": "https://news.ycombinator.com/item?id=50854831",
-        "discussion_url": "https://news.ycombinator.com/item?id=50854831",
-        "score": 355,
-        "comments_count": 143,
-        "publish_time": "2026-12-11T15:57:15+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 291.4,
-        "id": "57f7e2a86cfb"
       }
     ],
     "bestblogs": [
       {
-        "title": "Persona Vector 如何解释并缓解模型偏见",
-        "url": "https://www.bestblogs.dev/article/RAW_8d9a9f90c5",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_8d9a9f90c5",
+        "title": "GitHub - zach0028/oxil：面向 Apple Silicon 的底层 Rust 与定制 Metal LLM/VLM 推理引擎。",
+        "url": "https://www.bestblogs.dev/article/RAW_e5b772556f",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_e5b772556f",
         "original_url": "",
-        "resource_id": "RAW_8d9a9f90c5",
+        "resource_id": "RAW_e5b772556f",
         "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956795+00:00",
+        "publish_time": "2026-12-14T03:33:33.648695+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 88,
+        "source_name": "Hacker News - Newest: \"LLM\"",
+        "id": "7dc2648e88c1"
+      },
+      {
+        "title": "Cloudsmith 推出 AI 技能注册表，治理智能体技能",
+        "url": "https://www.bestblogs.dev/article/RAW_38535e54a8",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_38535e54a8",
+        "original_url": "",
+        "resource_id": "RAW_38535e54a8",
+        "cover_url": null,
+        "publish_time": "2026-12-14T03:33:33.648693+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 85,
+        "source_name": "InfoQ",
+        "id": "0b99174d3c8b"
+      },
+      {
+        "title": "速度、成功率双超 GPT-6 Astra！北大 DAGroup 提出具身新范式",
+        "url": "https://www.bestblogs.dev/article/RAW_c0b91f8639",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_c0b91f8639",
+        "original_url": "",
+        "resource_id": "RAW_c0b91f8639",
+        "cover_url": null,
+        "publish_time": "2026-12-14T03:33:33.648691+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 88,
+        "source_name": "机器之心",
+        "id": "edd83ba32bb4"
+      },
+      {
+        "title": "专题·原创 | 健全我国人工智能安全事件报告制度研究",
+        "url": "https://www.bestblogs.dev/article/RAW_7888459df4",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_7888459df4",
+        "original_url": "",
+        "resource_id": "RAW_7888459df4",
+        "cover_url": null,
+        "publish_time": "2026-12-14T03:33:33.648689+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 90,
-        "source_name": "小红书技术REDtech",
-        "id": "dccb7434571d"
+        "source_name": "中国信息安全",
+        "id": "d6de70cca864"
       },
       {
-        "title": "Expedia Group 借助 LangSmith 评估智能体产品",
-        "url": "https://www.bestblogs.dev/article/RAW_22f125ebd8",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_22f125ebd8",
+        "title": "GitHub - UTA-33/compaction-checkpoint：本地优先的认知账本与确定性检查点渲染器（IIPS + Mind-Map MCP App），适用于兼容 MCP 的客户端和 CLI 智能体",
+        "url": "https://www.bestblogs.dev/article/RAW_49a7a0eec1",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_49a7a0eec1",
         "original_url": "",
-        "resource_id": "RAW_22f125ebd8",
+        "resource_id": "RAW_49a7a0eec1",
         "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956793+00:00",
+        "publish_time": "2026-12-14T03:33:33.648688+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 88,
+        "source_name": "Hacker News - Newest: \"LLM\"",
+        "id": "1b8db0a752a8"
+      },
+      {
+        "title": "实测：AI Agent 从零开发完整后台系统",
+        "url": "https://www.bestblogs.dev/article/RAW_c80180ba13",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_c80180ba13",
+        "original_url": "",
+        "resource_id": "RAW_c80180ba13",
+        "cover_url": null,
+        "publish_time": "2026-12-14T03:33:33.648685+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 90,
+        "source_name": "技术派罗恩",
+        "id": "03bcd07d3139"
+      },
+      {
+        "title": "权重空间编程解析",
+        "url": "https://www.bestblogs.dev/article/RAW_93a01c10a3",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_93a01c10a3",
+        "original_url": "",
+        "resource_id": "RAW_93a01c10a3",
+        "cover_url": null,
+        "publish_time": "2026-12-14T03:33:33.648683+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 88,
+        "source_name": "freeCodeCamp",
+        "id": "370039476b91"
+      },
+      {
+        "title": "MiniMax Code负责人：Agent Harness是实验科学，同模型下少用57% Token",
+        "url": "https://www.bestblogs.dev/article/RAW_2131912536966709526",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_2131912536966709526",
+        "original_url": "",
+        "resource_id": "RAW_2131912536966709526",
+        "cover_url": null,
+        "publish_time": "2026-12-14T03:33:33.648681+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 89,
+        "source_name": "meng shao(@shao__meng)",
+        "id": "a7dc6db5f904"
+      },
+      {
+        "title": "BigQuery 弹性扩缩容",
+        "url": "https://www.bestblogs.dev/article/RAW_6ca4411a0c",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_6ca4411a0c",
+        "original_url": "",
+        "resource_id": "RAW_6ca4411a0c",
+        "cover_url": null,
+        "publish_time": "2026-12-14T03:33:33.648679+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 88,
+        "source_name": "Google Cloud Blog",
+        "id": "88ce15541925"
+      },
+      {
+        "title": "GPT-6.3 Astra 在视频创作和 3D 建模方面表现强悍",
+        "url": "https://www.bestblogs.dev/article/RAW_ace4d118c3",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_ace4d118c3",
+        "original_url": "",
+        "resource_id": "RAW_ace4d118c3",
+        "cover_url": null,
+        "publish_time": "2026-12-14T03:33:33.648677+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 92,
-        "source_name": "LangChain Blog",
-        "id": "1c4a9985a666"
+        "source_name": "Simon Willison's Weblog",
+        "id": "7a5781464986"
       },
       {
-        "title": "AI 能帮我们发现什么？从一个生物学候选发现说起",
-        "url": "https://www.bestblogs.dev/article/RAW_bea1ce0fd",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_bea1ce0fd",
+        "title": "保留熟悉的编程工具，把推理掌握在自己手里｜Baseten 的 Francisco Arceo",
+        "url": "https://www.bestblogs.dev/article/RAW_7ee0088b0",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_7ee0088b0",
         "original_url": "",
-        "resource_id": "RAW_bea1ce0fd",
+        "resource_id": "RAW_7ee0088b0",
         "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956791+00:00",
+        "publish_time": "2026-12-14T03:33:33.648675+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 87,
-        "source_name": "Anthropic",
-        "id": "ad95b91337bd"
+        "source_name": "AI Engineer",
+        "id": "8ace663fd3ad"
       },
       {
-        "title": "Phonon TTS 现已支持 15 种语言",
-        "url": "https://www.bestblogs.dev/article/RAW_4aa5b52fa4",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_4aa5b52fa4",
+        "title": "Databricks 如何用 Omnigent 让两个智能体交叉评审代码",
+        "url": "https://www.bestblogs.dev/article/RAW_6f4426914",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_6f4426914",
         "original_url": "",
-        "resource_id": "RAW_4aa5b52fa4",
+        "resource_id": "RAW_6f4426914",
         "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956788+00:00",
+        "publish_time": "2026-12-14T03:33:33.648673+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 87,
+        "source_name": "AI Engineer",
+        "id": "32338971ea00"
+      },
+      {
+        "title": "商汤开源实时交互数字人模型 SenseNova Realita，公布超 24 小时连续生成测试",
+        "url": "https://www.bestblogs.dev/article/RAW_b1f03edd53",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_b1f03edd53",
+        "original_url": "",
+        "resource_id": "RAW_b1f03edd53",
+        "cover_url": null,
+        "publish_time": "2026-12-14T03:33:33.648669+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 88,
-        "source_name": "Hugging Face - Blog",
-        "id": "7942c9cbc1fe"
+        "source_name": "量子位",
+        "id": "40fa828279fa"
       },
       {
-        "title": "我让 AI 智能体创建广告活动：最可怕的 Bug 是缺少状态字段",
-        "url": "https://www.bestblogs.dev/article/RAW_f0c1d69df7",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_f0c1d69df7",
+        "title": "为什么对 AI 保持乐观？DHH 与 Tobi Lütke 回看 Web 2.0",
+        "url": "https://www.bestblogs.dev/article/RAW_02adb9d30",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_02adb9d30",
         "original_url": "",
-        "resource_id": "RAW_f0c1d69df7",
+        "resource_id": "RAW_02adb9d30",
         "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956787+00:00",
+        "publish_time": "2026-12-14T03:33:33.648663+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 90,
-        "source_name": "HackerNoon",
-        "id": "91b87e393043"
+        "source_name": "David Senra",
+        "id": "4f9762ff7cc6"
       },
       {
-        "title": "SGLang 中的生成式检索：面向生产规模的约束束搜索",
-        "url": "https://www.bestblogs.dev/article/RAW_6390312ce7",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_6390312ce7",
+        "title": "从告警到调查档案：Paul Stack 谈 AI 智能体如何辅助值班",
+        "url": "https://www.bestblogs.dev/article/RAW_06d65fe87",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_06d65fe87",
         "original_url": "",
-        "resource_id": "RAW_6390312ce7",
+        "resource_id": "RAW_06d65fe87",
         "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956785+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 92,
-        "source_name": "LMSYS Blog",
-        "id": "9474ccf2f3dc"
-      },
-      {
-        "title": "用一个智能体处理各类工作流程，Stripe 的 Kai 如何设计",
-        "url": "https://www.bestblogs.dev/article/RAW_7dc195869",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_7dc195869",
-        "original_url": "",
-        "resource_id": "RAW_7dc195869",
-        "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956783+00:00",
+        "publish_time": "2026-12-14T03:33:33.648661+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 90,
-        "source_name": "Stripe Developers",
-        "id": "bfcf8717edc0"
+        "source_name": "AI Native Dev",
+        "id": "67cd64b6677b"
       },
       {
-        "title": "我测试了 40 款翻译系统：本地 LLM 在应对难题前都能跟上",
-        "url": "https://www.bestblogs.dev/article/RAW_ed85e9db37",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_ed85e9db37",
+        "title": "五道口基模组的年轻人",
+        "url": "https://www.bestblogs.dev/article/RAW_f71e30cecc",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_f71e30cecc",
         "original_url": "",
-        "resource_id": "RAW_ed85e9db37",
+        "resource_id": "RAW_f71e30cecc",
         "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956781+00:00",
+        "publish_time": "2026-12-14T03:33:33.648658+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 90,
-        "source_name": "Towards Data Science",
-        "id": "1d54c0bb8b78"
+        "source_name": "硅星人Pro",
+        "id": "3d4c6b09942a"
       },
       {
-        "title": "Claude Code Review 如何工作",
-        "url": "https://www.bestblogs.dev/article/RAW_fc3a9395f",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_fc3a9395f",
+        "title": "Google Cloud 实时多模态智能体架构，用户打断对话后如何处理未完成的操作",
+        "url": "https://www.bestblogs.dev/article/RAW_d01b10e8ad",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_d01b10e8ad",
         "original_url": "",
-        "resource_id": "RAW_fc3a9395f",
+        "resource_id": "RAW_d01b10e8ad",
         "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956779+00:00",
+        "publish_time": "2026-12-14T03:33:33.648655+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 88,
-        "source_name": "Claude",
-        "id": "2c43410fbf40"
-      },
-      {
-        "title": "Excel Copilot 尚未达到人类基准，微软为什么仍决定发布？",
-        "url": "https://www.bestblogs.dev/article/RAW_85638d6bf",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_85638d6bf",
-        "original_url": "",
-        "resource_id": "RAW_85638d6bf",
-        "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956776+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 89,
-        "source_name": "Aakash Gupta",
-        "id": "2ccc463bc18e"
-      },
-      {
-        "title": "AI 上手很快，为什么真正用起来却这么慢？",
-        "url": "https://www.bestblogs.dev/article/RAW_7bd166f9d",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_7bd166f9d",
-        "original_url": "",
-        "resource_id": "RAW_7bd166f9d",
-        "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956774+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 89,
-        "source_name": "a16z",
-        "id": "b81503d7442d"
-      },
-      {
-        "title": "设计更好的闭环：如何为多智能体编程构建可靠的护栏",
-        "url": "https://www.bestblogs.dev/article/RAW_24ffc4207b",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_24ffc4207b",
-        "original_url": "",
-        "resource_id": "RAW_24ffc4207b",
-        "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956771+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 91,
         "source_name": "Google Cloud Blog",
-        "id": "f8522d257844"
+        "id": "47c217485f89"
       },
       {
-        "title": "在 Pinterest 构建内部数据科学智能体",
-        "url": "https://www.bestblogs.dev/article/RAW_75b13cb31a",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_75b13cb31a",
+        "title": "优克拉如何用 AI 对照搜索趋势与备货周期，判断新品还值不值得做",
+        "url": "https://www.bestblogs.dev/article/RAW_48138360ab",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_48138360ab",
         "original_url": "",
-        "resource_id": "RAW_75b13cb31a",
+        "resource_id": "RAW_48138360ab",
         "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956767+00:00",
+        "publish_time": "2026-12-14T03:33:33.648653+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 91,
-        "source_name": "Pinterest Engineering Blog",
-        "id": "482f4dd43162"
+        "source_name": "见实",
+        "id": "277a33bfbbd9"
       },
       {
-        "title": "从 Missions 到 Workstreams，Factory 如何逐步放开编码智能体的自主权",
-        "url": "https://www.bestblogs.dev/article/RAW_dd1b1fe69",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_dd1b1fe69",
+        "title": "为什么 AI 让我们更快地做蠢事｜Jeff Patton 谈用户故事地图",
+        "url": "https://www.bestblogs.dev/article/RAW_059774a82",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_059774a82",
         "original_url": "",
-        "resource_id": "RAW_dd1b1fe69",
+        "resource_id": "RAW_059774a82",
         "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956760+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 90,
-        "source_name": "AI Engineer",
-        "id": "6de08cb66d7f"
-      },
-      {
-        "title": "一家公司如何用智能体集群运转｜Composio 联合创始人 Karan Vaidya",
-        "url": "https://www.bestblogs.dev/article/RAW_36863d6ba",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_36863d6ba",
-        "original_url": "",
-        "resource_id": "RAW_36863d6ba",
-        "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956758+00:00",
+        "publish_time": "2026-12-14T03:33:33.648650+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 91,
-        "source_name": "AI Engineer",
-        "id": "bc925ab09019"
+        "source_name": "Lenny's Podcast",
+        "id": "885d7d60d891"
       },
       {
-        "title": "Cognition CEO Scott Wu 谈用上 Devin 后，哪些外包工作值得收回自做",
-        "url": "https://www.bestblogs.dev/article/RAW_289a641a7",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_289a641a7",
+        "title": "GPT-6.3 Astra 进步明显，为什么 Every 还不打算换模型？",
+        "url": "https://www.bestblogs.dev/article/RAW_e0ee0f354",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_e0ee0f354",
         "original_url": "",
-        "resource_id": "RAW_289a641a7",
+        "resource_id": "RAW_e0ee0f354",
         "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956755+00:00",
+        "publish_time": "2026-12-14T03:33:33.648642+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
-        "score": 86,
-        "source_name": "No Priors",
-        "id": "01c652f11ac6"
-      },
-      {
-        "title": "大淘宝技术如何用真实请求改写 Skill 描述，减少路由错误",
-        "url": "https://www.bestblogs.dev/article/RAW_6868dec02a",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_6868dec02a",
-        "original_url": "",
-        "resource_id": "RAW_6868dec02a",
-        "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956752+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 90,
-        "source_name": "大淘宝技术",
-        "id": "dd016cab8f16"
-      },
-      {
-        "title": "微信业务是如何训练大模型的？一文读懂 GCore 训练框架",
-        "url": "https://www.bestblogs.dev/article/RAW_5bd9b93217",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_5bd9b93217",
-        "original_url": "",
-        "resource_id": "RAW_5bd9b93217",
-        "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956749+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 92,
-        "source_name": "腾讯技术工程",
-        "id": "1e907cd47607"
-      },
-      {
-        "title": "LangChain 如何让 Robin 每次对话的平均成本降低 42%",
-        "url": "https://www.bestblogs.dev/article/RAW_652ef47eee",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_652ef47eee",
-        "original_url": "",
-        "resource_id": "RAW_652ef47eee",
-        "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956746+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 91,
-        "source_name": "LangChain Blog",
-        "id": "b284a2ee83e5"
-      },
-      {
-        "title": "Anthropic 将自动化 AI 研发风险从「低」改为「不确定」",
-        "url": "https://www.bestblogs.dev/article/RAW_f071e30a9d",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_f071e30a9d",
-        "original_url": "",
-        "resource_id": "RAW_f071e30a9d",
-        "cover_url": null,
-        "publish_time": "2026-12-13T13:57:11.956732+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 90,
-        "source_name": "Anthropic",
-        "id": "db9e86822856"
+        "score": 89,
+        "source_name": "Every",
+        "id": "91c42cad909c"
       }
     ],
     "huggingface": [
+      {
+        "title": "[模型] ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+        "url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+        "platform_url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+        "cover_url": null,
+        "publish_time": "2026-12-10T10:40:20.000Z",
+        "tags": [
+          "模型",
+          "text-generation"
+        ],
+        "summary": "TrendingScore 131 · 下载 25,707",
+        "platform": "huggingface",
+        "score": 165,
+        "trending_score": 131,
+        "downloads": 25707,
+        "id": "d75c704fbe15"
+      },
       {
         "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
         "url": "https://huggingface.co/papers/2612.17172",
@@ -478,7 +495,7 @@
         ],
         "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the ex",
         "platform": "huggingface",
-        "score": 93,
+        "score": 98,
         "comments_count": 3,
         "id": "c881caacdaeb"
       },
@@ -493,7 +510,7 @@
         ],
         "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We a",
         "platform": "huggingface",
-        "score": 37,
+        "score": 40,
         "comments_count": 3,
         "id": "ce7f44470b57"
       },
@@ -523,7 +540,7 @@
         ],
         "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulatio",
         "platform": "huggingface",
-        "score": 133,
+        "score": 138,
         "comments_count": 3,
         "id": "1b33534ec392"
       },
@@ -538,7 +555,7 @@
         ],
         "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to d",
         "platform": "huggingface",
-        "score": 89,
+        "score": 90,
         "comments_count": 2,
         "id": "3e5c38bfcd32"
       },
@@ -553,7 +570,7 @@
         ],
         "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) sc",
         "platform": "huggingface",
-        "score": 37,
+        "score": 38,
         "comments_count": 2,
         "id": "00450772a321"
       },
@@ -583,8 +600,8 @@
         ],
         "summary": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation benefits from semantic guidance that is not readily available for newly generated geometry. We introduce Planopolis, a framework that generates detailed semantic urban meshes directly from semantic and height maps. Building upon a pretrained 3D generative model, we propo",
         "platform": "huggingface",
-        "score": 28,
-        "comments_count": 1,
+        "score": 33,
+        "comments_count": 2,
         "id": "648720df2b51"
       },
       {
@@ -673,7 +690,7 @@
         ],
         "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for r",
         "platform": "huggingface",
-        "score": 93,
+        "score": 95,
         "comments_count": 2,
         "id": "8c4fa9128f7c"
       },
@@ -703,7 +720,7 @@
         ],
         "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its eleme",
         "platform": "huggingface",
-        "score": 66,
+        "score": 71,
         "comments_count": 5,
         "id": "fee88fa41795"
       },
@@ -748,27 +765,34 @@
         ],
         "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure attribution, and long, noisy execution trajectories make edit effects difficult to",
         "platform": "huggingface",
-        "score": 35,
+        "score": 37,
         "comments_count": 2,
         "id": "9b2b05cefea0"
-      },
-      {
-        "title": "StruC: Structured SVG Generation via Contour Latent Flow",
-        "url": "https://huggingface.co/papers/2612.15910",
-        "platform_url": "https://huggingface.co/papers/2612.15910",
-        "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15910.png",
-        "publish_time": "2026-12-08T19:00:00.000Z",
-        "tags": [
-          "论文"
-        ],
-        "summary": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spatially structured contour representation. An SVG is represented by coarse contour occupancy across ordered layers, together with local contour fragments carrying geometry and appearance attributes. We represent contour g",
-        "platform": "huggingface",
-        "score": 41,
-        "comments_count": 3,
-        "id": "a5a129946b1d"
       }
     ],
     "radarai": [
+      {
+        "title": "Meta与微软研究揭智能体短板：长会话省token却难过规则关 · 1214-911期",
+        "url": "https://radarai.top/updates/brief-20261214-0800",
+        "platform_url": "https://radarai.top/updates/brief-20261214-0800",
+        "cover_url": null,
+        "publish_time": "2026-12-14T00:00:00+00:00",
+        "tags": [],
+        "summary": "",
+        "platform": "radarai",
+        "id": "7c3a4c986be0"
+      },
+      {
+        "title": "GPT-6.3 Astra 进化成能操作实体设备的执行体 · 1214-910期",
+        "url": "https://radarai.top/updates/brief-20261214-0000",
+        "platform_url": "https://radarai.top/updates/brief-20261214-0000",
+        "cover_url": null,
+        "publish_time": "2026-12-13T16:00:00+00:00",
+        "tags": [],
+        "summary": "",
+        "platform": "radarai",
+        "id": "e546f0dd6019"
+      },
       {
         "title": "GPT-6.3 Astra登顶开发者主力却算力告急 · 1213-909期",
         "url": "https://radarai.top/updates/brief-20261213-1600",
@@ -856,31 +880,57 @@
         "summary": "",
         "platform": "radarai",
         "id": "63181ecdbad1"
-      },
-      {
-        "title": "OpenAI GPT-6.2 Astra 数小时破解蛋白结构 · 1211-902期",
-        "url": "https://radarai.top/updates/brief-20261211-0800",
-        "platform_url": "https://radarai.top/updates/brief-20261211-0800",
-        "cover_url": null,
-        "publish_time": "2026-12-11T00:00:00+00:00",
-        "tags": [],
-        "summary": "",
-        "platform": "radarai",
-        "id": "58c78e8da2af"
-      },
-      {
-        "title": "DeepMind开放1.5亿蛋白结构，Anthropic基建遇阻 · 1211-901期",
-        "url": "https://radarai.top/updates/brief-20261211-0000",
-        "platform_url": "https://radarai.top/updates/brief-20261211-0000",
-        "cover_url": null,
-        "publish_time": "2026-12-10T16:00:00+00:00",
-        "tags": [],
-        "summary": "",
-        "platform": "radarai",
-        "id": "b1ec7bb74a0c"
       }
     ],
     "qbitai": [
+      {
+        "title": "OpenAI好大的瓜，奥特曼又要失位CEO了…",
+        "url": "https://www.qbitai.com/2026/12/516972.html",
+        "platform_url": "https://www.qbitai.com/2026/12/516972.html",
+        "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-3.gif",
+        "publish_time": "2026-12-14T01:08:21+00:00",
+        "tags": [],
+        "platform": "qbitai",
+        "id": "7a4b664b9ee2"
+      },
+      {
+        "title": "百度集团副总裁王颖：从个人到组织，迈向超级智能｜MEET2027",
+        "url": "https://www.qbitai.com/2026/12/516965.html",
+        "platform_url": "https://www.qbitai.com/2026/12/516965.html",
+        "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-10.png",
+        "publish_time": "2026-12-14T00:50:12+00:00",
+        "tags": [
+          "百度"
+        ],
+        "platform": "qbitai",
+        "id": "885fde408810"
+      },
+      {
+        "title": "2026年度AI十大趋势发布｜量子位智库",
+        "url": "https://www.qbitai.com/2026/12/516918.html",
+        "platform_url": "https://www.qbitai.com/2026/12/516918.html",
+        "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/2db1e6a58ad5c854e7f8cedca6a451f5.jpeg",
+        "publish_time": "2026-12-13T14:40:54+00:00",
+        "tags": [
+          "Agent",
+          "AI",
+          "国产算力"
+        ],
+        "platform": "qbitai",
+        "id": "00f8147c83e4"
+      },
+      {
+        "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+        "url": "https://www.qbitai.com/2026/12/516805.html",
+        "platform_url": "https://www.qbitai.com/2026/12/516805.html",
+        "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/6d6eeecea7e61e6a8101c4a06d110e58.webp",
+        "publish_time": "2026-12-13T14:35:32+00:00",
+        "tags": [
+          "量子计算"
+        ],
+        "platform": "qbitai",
+        "id": "26d1fff57ec7"
+      },
       {
         "title": "采用异构混推方案，性价比最高能达到海外主流算力方案的3倍｜商汤大装置宣善明@MEET2027",
         "url": "https://www.qbitai.com/2026/12/516849.html",
@@ -952,403 +1002,455 @@
         ],
         "platform": "qbitai",
         "id": "201d8bff49cd"
-      },
-      {
-        "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-        "url": "https://www.qbitai.com/2026/12/516571.html",
-        "platform_url": "https://www.qbitai.com/2026/12/516571.html",
-        "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/封面大图-1.png",
-        "publish_time": "2026-12-11T13:53:48+00:00",
-        "tags": [
-          "AI视频生成",
-          "SenseNova Realita",
-          "商汤科技",
-          "直播"
-        ],
-        "platform": "qbitai",
-        "id": "aef3fc9f2d69"
-      },
-      {
-        "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-        "url": "https://www.qbitai.com/2026/12/516558.html",
-        "platform_url": "https://www.qbitai.com/2026/12/516558.html",
-        "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-10-11.png",
-        "publish_time": "2026-12-11T10:59:39+00:00",
-        "tags": [
-          "MIM",
-          "MiniMax",
-          "前沿模型"
-        ],
-        "platform": "qbitai",
-        "id": "4397aacc43a4"
-      },
-      {
-        "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-        "url": "https://www.qbitai.com/2026/12/516554.html",
-        "platform_url": "https://www.qbitai.com/2026/12/516554.html",
-        "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/74142bcaeb60688eb55351287b22db59.png",
-        "publish_time": "2026-12-11T08:36:54+00:00",
-        "tags": [
-          "网易有道"
-        ],
-        "platform": "qbitai",
-        "id": "7dbcf552e6a9"
-      },
-      {
-        "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-        "url": "https://www.qbitai.com/2026/12/516549.html",
-        "platform_url": "https://www.qbitai.com/2026/12/516549.html",
-        "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/d69c309a01fb9fff000b743f273ba346.png",
-        "publish_time": "2026-12-11T08:31:46+00:00",
-        "tags": [
-          "AIPC",
-          "无问芯穹"
-        ],
-        "platform": "qbitai",
-        "id": "7a933b28e020"
       }
     ]
   },
   "sorted_all": [
     {
-      "title": "Persona Vector 如何解释并缓解模型偏见",
-      "url": "https://www.bestblogs.dev/article/RAW_8d9a9f90c5",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_8d9a9f90c5",
+      "title": "GitHub - zach0028/oxil：面向 Apple Silicon 的底层 Rust 与定制 Metal LLM/VLM 推理引擎。",
+      "url": "https://www.bestblogs.dev/article/RAW_e5b772556f",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_e5b772556f",
       "original_url": "",
-      "resource_id": "RAW_8d9a9f90c5",
+      "resource_id": "RAW_e5b772556f",
       "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956795+00:00",
+      "publish_time": "2026-12-14T03:33:33.648695+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 88,
+      "source_name": "Hacker News - Newest: \"LLM\"",
+      "id": "7dc2648e88c1"
+    },
+    {
+      "title": "Cloudsmith 推出 AI 技能注册表，治理智能体技能",
+      "url": "https://www.bestblogs.dev/article/RAW_38535e54a8",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_38535e54a8",
+      "original_url": "",
+      "resource_id": "RAW_38535e54a8",
+      "cover_url": null,
+      "publish_time": "2026-12-14T03:33:33.648693+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 85,
+      "source_name": "InfoQ",
+      "id": "0b99174d3c8b"
+    },
+    {
+      "title": "速度、成功率双超 GPT-6 Astra！北大 DAGroup 提出具身新范式",
+      "url": "https://www.bestblogs.dev/article/RAW_c0b91f8639",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_c0b91f8639",
+      "original_url": "",
+      "resource_id": "RAW_c0b91f8639",
+      "cover_url": null,
+      "publish_time": "2026-12-14T03:33:33.648691+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 88,
+      "source_name": "机器之心",
+      "id": "edd83ba32bb4"
+    },
+    {
+      "title": "专题·原创 | 健全我国人工智能安全事件报告制度研究",
+      "url": "https://www.bestblogs.dev/article/RAW_7888459df4",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_7888459df4",
+      "original_url": "",
+      "resource_id": "RAW_7888459df4",
+      "cover_url": null,
+      "publish_time": "2026-12-14T03:33:33.648689+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
       "score": 90,
-      "source_name": "小红书技术REDtech",
-      "id": "dccb7434571d"
+      "source_name": "中国信息安全",
+      "id": "d6de70cca864"
     },
     {
-      "title": "Expedia Group 借助 LangSmith 评估智能体产品",
-      "url": "https://www.bestblogs.dev/article/RAW_22f125ebd8",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_22f125ebd8",
+      "title": "GitHub - UTA-33/compaction-checkpoint：本地优先的认知账本与确定性检查点渲染器（IIPS + Mind-Map MCP App），适用于兼容 MCP 的客户端和 CLI 智能体",
+      "url": "https://www.bestblogs.dev/article/RAW_49a7a0eec1",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_49a7a0eec1",
       "original_url": "",
-      "resource_id": "RAW_22f125ebd8",
+      "resource_id": "RAW_49a7a0eec1",
       "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956793+00:00",
+      "publish_time": "2026-12-14T03:33:33.648688+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 88,
+      "source_name": "Hacker News - Newest: \"LLM\"",
+      "id": "1b8db0a752a8"
+    },
+    {
+      "title": "实测：AI Agent 从零开发完整后台系统",
+      "url": "https://www.bestblogs.dev/article/RAW_c80180ba13",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_c80180ba13",
+      "original_url": "",
+      "resource_id": "RAW_c80180ba13",
+      "cover_url": null,
+      "publish_time": "2026-12-14T03:33:33.648685+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 90,
+      "source_name": "技术派罗恩",
+      "id": "03bcd07d3139"
+    },
+    {
+      "title": "权重空间编程解析",
+      "url": "https://www.bestblogs.dev/article/RAW_93a01c10a3",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_93a01c10a3",
+      "original_url": "",
+      "resource_id": "RAW_93a01c10a3",
+      "cover_url": null,
+      "publish_time": "2026-12-14T03:33:33.648683+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 88,
+      "source_name": "freeCodeCamp",
+      "id": "370039476b91"
+    },
+    {
+      "title": "MiniMax Code负责人：Agent Harness是实验科学，同模型下少用57% Token",
+      "url": "https://www.bestblogs.dev/article/RAW_2131912536966709526",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_2131912536966709526",
+      "original_url": "",
+      "resource_id": "RAW_2131912536966709526",
+      "cover_url": null,
+      "publish_time": "2026-12-14T03:33:33.648681+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 89,
+      "source_name": "meng shao(@shao__meng)",
+      "id": "a7dc6db5f904"
+    },
+    {
+      "title": "BigQuery 弹性扩缩容",
+      "url": "https://www.bestblogs.dev/article/RAW_6ca4411a0c",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_6ca4411a0c",
+      "original_url": "",
+      "resource_id": "RAW_6ca4411a0c",
+      "cover_url": null,
+      "publish_time": "2026-12-14T03:33:33.648679+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 88,
+      "source_name": "Google Cloud Blog",
+      "id": "88ce15541925"
+    },
+    {
+      "title": "GPT-6.3 Astra 在视频创作和 3D 建模方面表现强悍",
+      "url": "https://www.bestblogs.dev/article/RAW_ace4d118c3",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_ace4d118c3",
+      "original_url": "",
+      "resource_id": "RAW_ace4d118c3",
+      "cover_url": null,
+      "publish_time": "2026-12-14T03:33:33.648677+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
       "score": 92,
-      "source_name": "LangChain Blog",
-      "id": "1c4a9985a666"
+      "source_name": "Simon Willison's Weblog",
+      "id": "7a5781464986"
     },
     {
-      "title": "AI 能帮我们发现什么？从一个生物学候选发现说起",
-      "url": "https://www.bestblogs.dev/article/RAW_bea1ce0fd",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_bea1ce0fd",
+      "title": "保留熟悉的编程工具，把推理掌握在自己手里｜Baseten 的 Francisco Arceo",
+      "url": "https://www.bestblogs.dev/article/RAW_7ee0088b0",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_7ee0088b0",
       "original_url": "",
-      "resource_id": "RAW_bea1ce0fd",
+      "resource_id": "RAW_7ee0088b0",
       "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956791+00:00",
+      "publish_time": "2026-12-14T03:33:33.648675+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
       "score": 87,
-      "source_name": "Anthropic",
-      "id": "ad95b91337bd"
+      "source_name": "AI Engineer",
+      "id": "8ace663fd3ad"
     },
     {
-      "title": "Phonon TTS 现已支持 15 种语言",
-      "url": "https://www.bestblogs.dev/article/RAW_4aa5b52fa4",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_4aa5b52fa4",
+      "title": "Databricks 如何用 Omnigent 让两个智能体交叉评审代码",
+      "url": "https://www.bestblogs.dev/article/RAW_6f4426914",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_6f4426914",
       "original_url": "",
-      "resource_id": "RAW_4aa5b52fa4",
+      "resource_id": "RAW_6f4426914",
       "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956788+00:00",
+      "publish_time": "2026-12-14T03:33:33.648673+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 87,
+      "source_name": "AI Engineer",
+      "id": "32338971ea00"
+    },
+    {
+      "title": "商汤开源实时交互数字人模型 SenseNova Realita，公布超 24 小时连续生成测试",
+      "url": "https://www.bestblogs.dev/article/RAW_b1f03edd53",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_b1f03edd53",
+      "original_url": "",
+      "resource_id": "RAW_b1f03edd53",
+      "cover_url": null,
+      "publish_time": "2026-12-14T03:33:33.648669+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
       "score": 88,
-      "source_name": "Hugging Face - Blog",
-      "id": "7942c9cbc1fe"
+      "source_name": "量子位",
+      "id": "40fa828279fa"
     },
     {
-      "title": "我让 AI 智能体创建广告活动：最可怕的 Bug 是缺少状态字段",
-      "url": "https://www.bestblogs.dev/article/RAW_f0c1d69df7",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_f0c1d69df7",
+      "title": "为什么对 AI 保持乐观？DHH 与 Tobi Lütke 回看 Web 2.0",
+      "url": "https://www.bestblogs.dev/article/RAW_02adb9d30",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_02adb9d30",
       "original_url": "",
-      "resource_id": "RAW_f0c1d69df7",
+      "resource_id": "RAW_02adb9d30",
       "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956787+00:00",
+      "publish_time": "2026-12-14T03:33:33.648663+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
       "score": 90,
-      "source_name": "HackerNoon",
-      "id": "91b87e393043"
+      "source_name": "David Senra",
+      "id": "4f9762ff7cc6"
     },
     {
-      "title": "SGLang 中的生成式检索：面向生产规模的约束束搜索",
-      "url": "https://www.bestblogs.dev/article/RAW_6390312ce7",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_6390312ce7",
+      "title": "从告警到调查档案：Paul Stack 谈 AI 智能体如何辅助值班",
+      "url": "https://www.bestblogs.dev/article/RAW_06d65fe87",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_06d65fe87",
       "original_url": "",
-      "resource_id": "RAW_6390312ce7",
+      "resource_id": "RAW_06d65fe87",
       "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956785+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 92,
-      "source_name": "LMSYS Blog",
-      "id": "9474ccf2f3dc"
-    },
-    {
-      "title": "用一个智能体处理各类工作流程，Stripe 的 Kai 如何设计",
-      "url": "https://www.bestblogs.dev/article/RAW_7dc195869",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_7dc195869",
-      "original_url": "",
-      "resource_id": "RAW_7dc195869",
-      "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956783+00:00",
+      "publish_time": "2026-12-14T03:33:33.648661+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
       "score": 90,
-      "source_name": "Stripe Developers",
-      "id": "bfcf8717edc0"
+      "source_name": "AI Native Dev",
+      "id": "67cd64b6677b"
     },
     {
-      "title": "我测试了 40 款翻译系统：本地 LLM 在应对难题前都能跟上",
-      "url": "https://www.bestblogs.dev/article/RAW_ed85e9db37",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_ed85e9db37",
+      "title": "五道口基模组的年轻人",
+      "url": "https://www.bestblogs.dev/article/RAW_f71e30cecc",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_f71e30cecc",
       "original_url": "",
-      "resource_id": "RAW_ed85e9db37",
+      "resource_id": "RAW_f71e30cecc",
       "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956781+00:00",
+      "publish_time": "2026-12-14T03:33:33.648658+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
       "score": 90,
-      "source_name": "Towards Data Science",
-      "id": "1d54c0bb8b78"
+      "source_name": "硅星人Pro",
+      "id": "3d4c6b09942a"
     },
     {
-      "title": "Claude Code Review 如何工作",
-      "url": "https://www.bestblogs.dev/article/RAW_fc3a9395f",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_fc3a9395f",
+      "title": "Google Cloud 实时多模态智能体架构，用户打断对话后如何处理未完成的操作",
+      "url": "https://www.bestblogs.dev/article/RAW_d01b10e8ad",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_d01b10e8ad",
       "original_url": "",
-      "resource_id": "RAW_fc3a9395f",
+      "resource_id": "RAW_d01b10e8ad",
       "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956779+00:00",
+      "publish_time": "2026-12-14T03:33:33.648655+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
       "score": 88,
-      "source_name": "Claude",
-      "id": "2c43410fbf40"
-    },
-    {
-      "title": "Excel Copilot 尚未达到人类基准，微软为什么仍决定发布？",
-      "url": "https://www.bestblogs.dev/article/RAW_85638d6bf",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_85638d6bf",
-      "original_url": "",
-      "resource_id": "RAW_85638d6bf",
-      "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956776+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 89,
-      "source_name": "Aakash Gupta",
-      "id": "2ccc463bc18e"
-    },
-    {
-      "title": "AI 上手很快，为什么真正用起来却这么慢？",
-      "url": "https://www.bestblogs.dev/article/RAW_7bd166f9d",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_7bd166f9d",
-      "original_url": "",
-      "resource_id": "RAW_7bd166f9d",
-      "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956774+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 89,
-      "source_name": "a16z",
-      "id": "b81503d7442d"
-    },
-    {
-      "title": "设计更好的闭环：如何为多智能体编程构建可靠的护栏",
-      "url": "https://www.bestblogs.dev/article/RAW_24ffc4207b",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_24ffc4207b",
-      "original_url": "",
-      "resource_id": "RAW_24ffc4207b",
-      "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956771+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 91,
       "source_name": "Google Cloud Blog",
-      "id": "f8522d257844"
+      "id": "47c217485f89"
     },
     {
-      "title": "在 Pinterest 构建内部数据科学智能体",
-      "url": "https://www.bestblogs.dev/article/RAW_75b13cb31a",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_75b13cb31a",
+      "title": "优克拉如何用 AI 对照搜索趋势与备货周期，判断新品还值不值得做",
+      "url": "https://www.bestblogs.dev/article/RAW_48138360ab",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_48138360ab",
       "original_url": "",
-      "resource_id": "RAW_75b13cb31a",
+      "resource_id": "RAW_48138360ab",
       "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956767+00:00",
+      "publish_time": "2026-12-14T03:33:33.648653+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
       "score": 91,
-      "source_name": "Pinterest Engineering Blog",
-      "id": "482f4dd43162"
+      "source_name": "见实",
+      "id": "277a33bfbbd9"
     },
     {
-      "title": "从 Missions 到 Workstreams，Factory 如何逐步放开编码智能体的自主权",
-      "url": "https://www.bestblogs.dev/article/RAW_dd1b1fe69",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_dd1b1fe69",
+      "title": "为什么 AI 让我们更快地做蠢事｜Jeff Patton 谈用户故事地图",
+      "url": "https://www.bestblogs.dev/article/RAW_059774a82",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_059774a82",
       "original_url": "",
-      "resource_id": "RAW_dd1b1fe69",
+      "resource_id": "RAW_059774a82",
       "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956760+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 90,
-      "source_name": "AI Engineer",
-      "id": "6de08cb66d7f"
-    },
-    {
-      "title": "一家公司如何用智能体集群运转｜Composio 联合创始人 Karan Vaidya",
-      "url": "https://www.bestblogs.dev/article/RAW_36863d6ba",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_36863d6ba",
-      "original_url": "",
-      "resource_id": "RAW_36863d6ba",
-      "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956758+00:00",
+      "publish_time": "2026-12-14T03:33:33.648650+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
       "score": 91,
-      "source_name": "AI Engineer",
-      "id": "bc925ab09019"
+      "source_name": "Lenny's Podcast",
+      "id": "885d7d60d891"
     },
     {
-      "title": "Cognition CEO Scott Wu 谈用上 Devin 后，哪些外包工作值得收回自做",
-      "url": "https://www.bestblogs.dev/article/RAW_289a641a7",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_289a641a7",
+      "title": "GPT-6.3 Astra 进步明显，为什么 Every 还不打算换模型？",
+      "url": "https://www.bestblogs.dev/article/RAW_e0ee0f354",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_e0ee0f354",
       "original_url": "",
-      "resource_id": "RAW_289a641a7",
+      "resource_id": "RAW_e0ee0f354",
       "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956755+00:00",
+      "publish_time": "2026-12-14T03:33:33.648642+00:00",
       "tags": [
         "早报"
       ],
       "summary": "",
       "platform": "bestblogs",
+      "score": 89,
+      "source_name": "Every",
+      "id": "91c42cad909c"
+    },
+    {
+      "title": "Young viewers are losing interest in AI-made content",
+      "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+      "platform_url": "https://news.ycombinator.com/item?id=50883914",
+      "discussion_url": "https://news.ycombinator.com/item?id=50883914",
       "score": 86,
-      "source_name": "No Priors",
-      "id": "01c652f11ac6"
+      "comments_count": 99,
+      "publish_time": "2026-12-14T01:37:28+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 89.89999999999999,
+      "id": "945cb0d66c44"
     },
     {
-      "title": "大淘宝技术如何用真实请求改写 Skill 描述，减少路由错误",
-      "url": "https://www.bestblogs.dev/article/RAW_6868dec02a",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_6868dec02a",
-      "original_url": "",
-      "resource_id": "RAW_6868dec02a",
-      "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956752+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 90,
-      "source_name": "大淘宝技术",
-      "id": "dd016cab8f16"
+      "title": "OpenAI好大的瓜，奥特曼又要失位CEO了…",
+      "url": "https://www.qbitai.com/2026/12/516972.html",
+      "platform_url": "https://www.qbitai.com/2026/12/516972.html",
+      "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-3.gif",
+      "publish_time": "2026-12-14T01:08:21+00:00",
+      "tags": [],
+      "platform": "qbitai",
+      "id": "7a4b664b9ee2"
     },
     {
-      "title": "微信业务是如何训练大模型的？一文读懂 GCore 训练框架",
-      "url": "https://www.bestblogs.dev/article/RAW_5bd9b93217",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_5bd9b93217",
-      "original_url": "",
-      "resource_id": "RAW_5bd9b93217",
-      "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956749+00:00",
+      "title": "百度集团副总裁王颖：从个人到组织，迈向超级智能｜MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516965.html",
+      "platform_url": "https://www.qbitai.com/2026/12/516965.html",
+      "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-1-10.png",
+      "publish_time": "2026-12-14T00:50:12+00:00",
       "tags": [
-        "早报"
+        "百度"
       ],
+      "platform": "qbitai",
+      "id": "885fde408810"
+    },
+    {
+      "title": "Meta与微软研究揭智能体短板：长会话省token却难过规则关 · 1214-911期",
+      "url": "https://radarai.top/updates/brief-20261214-0800",
+      "platform_url": "https://radarai.top/updates/brief-20261214-0800",
+      "cover_url": null,
+      "publish_time": "2026-12-14T00:00:00+00:00",
+      "tags": [],
       "summary": "",
-      "platform": "bestblogs",
+      "platform": "radarai",
+      "id": "7c3a4c986be0"
+    },
+    {
+      "title": "AI is writing the equivalent of the public internet every 15 days",
+      "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+      "platform_url": "https://news.ycombinator.com/item?id=50879862",
+      "discussion_url": "https://news.ycombinator.com/item?id=50879862",
+      "score": 365,
+      "comments_count": 245,
+      "publish_time": "2026-12-13T19:06:06+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 329.0,
+      "id": "d9e9b9dbbc12"
+    },
+    {
+      "title": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "url": "https://www.air.security/blog-posts/ai-hulud",
+      "platform_url": "https://news.ycombinator.com/item?id=50879674",
+      "discussion_url": "https://news.ycombinator.com/item?id=50879674",
       "score": 92,
-      "source_name": "腾讯技术工程",
-      "id": "1e907cd47607"
+      "comments_count": 58,
+      "publish_time": "2026-12-13T18:47:49+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 81.79999999999998,
+      "id": "639517916a7c"
     },
     {
-      "title": "LangChain 如何让 Robin 每次对话的平均成本降低 42%",
-      "url": "https://www.bestblogs.dev/article/RAW_652ef47eee",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_652ef47eee",
-      "original_url": "",
-      "resource_id": "RAW_652ef47eee",
+      "title": "GPT-6.3 Astra 进化成能操作实体设备的执行体 · 1214-910期",
+      "url": "https://radarai.top/updates/brief-20261214-0000",
+      "platform_url": "https://radarai.top/updates/brief-20261214-0000",
       "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956746+00:00",
-      "tags": [
-        "早报"
-      ],
+      "publish_time": "2026-12-13T16:00:00+00:00",
+      "tags": [],
       "summary": "",
-      "platform": "bestblogs",
-      "score": 91,
-      "source_name": "LangChain Blog",
-      "id": "b284a2ee83e5"
+      "platform": "radarai",
+      "id": "e546f0dd6019"
     },
     {
-      "title": "Anthropic 将自动化 AI 研发风险从「低」改为「不确定」",
-      "url": "https://www.bestblogs.dev/article/RAW_f071e30a9d",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_f071e30a9d",
-      "original_url": "",
-      "resource_id": "RAW_f071e30a9d",
-      "cover_url": null,
-      "publish_time": "2026-12-13T13:57:11.956732+00:00",
+      "title": "2026年度AI十大趋势发布｜量子位智库",
+      "url": "https://www.qbitai.com/2026/12/516918.html",
+      "platform_url": "https://www.qbitai.com/2026/12/516918.html",
+      "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/2db1e6a58ad5c854e7f8cedca6a451f5.jpeg",
+      "publish_time": "2026-12-13T14:40:54+00:00",
       "tags": [
-        "早报"
+        "Agent",
+        "AI",
+        "国产算力"
       ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 90,
-      "source_name": "Anthropic",
-      "id": "db9e86822856"
+      "platform": "qbitai",
+      "id": "00f8147c83e4"
+    },
+    {
+      "title": "经典算力撞上“物理墙”，算力的下一场破局必须回到物理底层丨相干科技金贻荣@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/516805.html",
+      "platform_url": "https://www.qbitai.com/2026/12/516805.html",
+      "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/6d6eeecea7e61e6a8101c4a06d110e58.webp",
+      "publish_time": "2026-12-13T14:35:32+00:00",
+      "tags": [
+        "量子计算"
+      ],
+      "platform": "qbitai",
+      "id": "26d1fff57ec7"
     },
     {
       "title": "GPT-6.3 Astra登顶开发者主力却算力告急 · 1213-909期",
@@ -1413,11 +1515,11 @@
       "url": "https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage",
       "platform_url": "https://news.ycombinator.com/item?id=50871734",
       "discussion_url": "https://news.ycombinator.com/item?id=50871734",
-      "score": 225,
-      "comments_count": 162,
+      "score": 273,
+      "comments_count": 213,
       "publish_time": "2026-12-13T01:05:38+00:00",
       "platform": "hackernews",
-      "hn_hot_score": 206.1,
+      "hn_hot_score": 255.0,
       "id": "a6d8e0b2c56b"
     },
     {
@@ -1444,6 +1546,18 @@
       "id": "8f2b87dc99f4"
     },
     {
+      "title": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+      "platform_url": "https://news.ycombinator.com/item?id=50869724",
+      "discussion_url": "https://news.ycombinator.com/item?id=50869724",
+      "score": 464,
+      "comments_count": 163,
+      "publish_time": "2026-12-12T21:18:38+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 373.69999999999993,
+      "id": "e90e5ccd7c08"
+    },
+    {
       "title": "OpenAI reportedly sees major revenue slowdown",
       "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
       "platform_url": "https://news.ycombinator.com/item?id=50869544",
@@ -1454,6 +1568,18 @@
       "platform": "hackernews",
       "hn_hot_score": 176.0,
       "id": "0cca030dfc37"
+    },
+    {
+      "title": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus",
+      "url": "https://github.com/tuct/alpstuga-esphome",
+      "platform_url": "https://news.ycombinator.com/item?id=50868134",
+      "discussion_url": "https://news.ycombinator.com/item?id=50868134",
+      "score": 125,
+      "comments_count": 48,
+      "publish_time": "2026-12-12T18:35:46+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 101.9,
+      "id": "3f7631c989de"
     },
     {
       "title": "OpenAI 11月目标几乎全未达成 · 1213-907期",
@@ -1482,11 +1608,11 @@
       "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
       "platform_url": "https://news.ycombinator.com/item?id=50863065",
       "discussion_url": "https://news.ycombinator.com/item?id=50863065",
-      "score": 736,
-      "comments_count": 205,
+      "score": 768,
+      "comments_count": 216,
       "publish_time": "2026-12-12T06:09:21+00:00",
       "platform": "hackernews",
-      "hn_hot_score": 576.6999999999999,
+      "hn_hot_score": 602.3999999999999,
       "id": "c9ee04e9a910"
     },
     {
@@ -1525,54 +1651,6 @@
       "id": "62d2c29aed7c"
     },
     {
-      "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-      "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-      "platform_url": "https://news.ycombinator.com/item?id=50859326",
-      "discussion_url": "https://news.ycombinator.com/item?id=50859326",
-      "score": 513,
-      "comments_count": 236,
-      "publish_time": "2026-12-11T21:12:51+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 429.9,
-      "id": "115fa7244c21"
-    },
-    {
-      "title": "GPT-6.3 Astra",
-      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
-      "platform_url": "https://news.ycombinator.com/item?id=50857431",
-      "discussion_url": "https://news.ycombinator.com/item?id=50857431",
-      "score": 1732,
-      "comments_count": 984,
-      "publish_time": "2026-12-11T18:57:48+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 1507.6,
-      "id": "caffa5816324"
-    },
-    {
-      "title": "Evolution strategies at scale: LLM fine-tuning beyond reinforcement learning",
-      "url": "https://arxiv.org/abs/2509.24372",
-      "platform_url": "https://news.ycombinator.com/item?id=50855968",
-      "discussion_url": "https://news.ycombinator.com/item?id=50855968",
-      "score": 224,
-      "comments_count": 42,
-      "publish_time": "2026-12-11T17:12:56+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 169.39999999999998,
-      "id": "36b682a38733"
-    },
-    {
-      "title": "Claude suspected I was removing DRM from Kindle books I own and shut itself down",
-      "url": "https://twitter.com/jcenters/status/2131159012800626885",
-      "platform_url": "https://news.ycombinator.com/item?id=50855390",
-      "discussion_url": "https://news.ycombinator.com/item?id=50855390",
-      "score": 520,
-      "comments_count": 357,
-      "publish_time": "2026-12-11T16:36:22+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 471.1,
-      "id": "69baca5b847d"
-    },
-    {
       "title": "a16z数据：Agent已占近80% token消耗，AI正接管电网与机械臂 · 1212-904期",
       "url": "https://radarai.top/updates/brief-20261212-0000",
       "platform_url": "https://radarai.top/updates/brief-20261212-0000",
@@ -1582,18 +1660,6 @@
       "summary": "",
       "platform": "radarai",
       "id": "e3742ced1bf7"
-    },
-    {
-      "title": "Ask HN: Technical books for learning AI?",
-      "url": "https://news.ycombinator.com/item?id=50854831",
-      "platform_url": "https://news.ycombinator.com/item?id=50854831",
-      "discussion_url": "https://news.ycombinator.com/item?id=50854831",
-      "score": 355,
-      "comments_count": 143,
-      "publish_time": "2026-12-11T15:57:15+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 291.4,
-      "id": "57f7e2a86cfb"
     },
     {
       "title": "谷歌新版AlphaFold模型发布，但和DeepMind还是各玩各玩的",
@@ -1607,60 +1673,6 @@
       ],
       "platform": "qbitai",
       "id": "201d8bff49cd"
-    },
-    {
-      "title": "刚刚，国产AI视频模型实现24小时直播！1分钟比离线生成1秒还便宜",
-      "url": "https://www.qbitai.com/2026/12/516571.html",
-      "platform_url": "https://www.qbitai.com/2026/12/516571.html",
-      "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/封面大图-1.png",
-      "publish_time": "2026-12-11T13:53:48+00:00",
-      "tags": [
-        "AI视频生成",
-        "SenseNova Realita",
-        "商汤科技",
-        "直播"
-      ],
-      "platform": "qbitai",
-      "id": "aef3fc9f2d69"
-    },
-    {
-      "title": "MiniMax还有高手！内部模型MIM，今起向科研机构分级开放",
-      "url": "https://www.qbitai.com/2026/12/516558.html",
-      "platform_url": "https://www.qbitai.com/2026/12/516558.html",
-      "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-10-11.png",
-      "publish_time": "2026-12-11T10:59:39+00:00",
-      "tags": [
-        "MIM",
-        "MiniMax",
-        "前沿模型"
-      ],
-      "platform": "qbitai",
-      "id": "4397aacc43a4"
-    },
-    {
-      "title": "网易有道CEO周枫：2026 年终观察——生产力 AI 的起点",
-      "url": "https://www.qbitai.com/2026/12/516554.html",
-      "platform_url": "https://www.qbitai.com/2026/12/516554.html",
-      "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/74142bcaeb60688eb55351287b22db59.png",
-      "publish_time": "2026-12-11T08:36:54+00:00",
-      "tags": [
-        "网易有道"
-      ],
-      "platform": "qbitai",
-      "id": "7dbcf552e6a9"
-    },
-    {
-      "title": "无问芯穹中标广东联通产互AI+PC项目，以端云协同全栈技术加速端侧智能落地",
-      "url": "https://www.qbitai.com/2026/12/516549.html",
-      "platform_url": "https://www.qbitai.com/2026/12/516549.html",
-      "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/d69c309a01fb9fff000b743f273ba346.png",
-      "publish_time": "2026-12-11T08:31:46+00:00",
-      "tags": [
-        "AIPC",
-        "无问芯穹"
-      ],
-      "platform": "qbitai",
-      "id": "7a933b28e020"
     },
     {
       "title": "英伟达改租算力引发亚太AI融资担忧，韩股一度跌超5% · 1211-903期",
@@ -1685,26 +1697,21 @@
       "id": "63181ecdbad1"
     },
     {
-      "title": "OpenAI GPT-6.2 Astra 数小时破解蛋白结构 · 1211-902期",
-      "url": "https://radarai.top/updates/brief-20261211-0800",
-      "platform_url": "https://radarai.top/updates/brief-20261211-0800",
+      "title": "[模型] ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+      "url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
+      "platform_url": "https://huggingface.co/ego-ai/Gemma-4-31B-Persona-Voice-GGUF",
       "cover_url": null,
-      "publish_time": "2026-12-11T00:00:00+00:00",
-      "tags": [],
-      "summary": "",
-      "platform": "radarai",
-      "id": "58c78e8da2af"
-    },
-    {
-      "title": "DeepMind开放1.5亿蛋白结构，Anthropic基建遇阻 · 1211-901期",
-      "url": "https://radarai.top/updates/brief-20261211-0000",
-      "platform_url": "https://radarai.top/updates/brief-20261211-0000",
-      "cover_url": null,
-      "publish_time": "2026-12-10T16:00:00+00:00",
-      "tags": [],
-      "summary": "",
-      "platform": "radarai",
-      "id": "b1ec7bb74a0c"
+      "publish_time": "2026-12-10T10:40:20.000Z",
+      "tags": [
+        "模型",
+        "text-generation"
+      ],
+      "summary": "TrendingScore 131 · 下载 25,707",
+      "platform": "huggingface",
+      "score": 165,
+      "trending_score": 131,
+      "downloads": 25707,
+      "id": "d75c704fbe15"
     },
     {
       "title": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
@@ -1717,7 +1724,7 @@
       ],
       "summary": "Robot-use agents must reconcile two seemingly competing objectives: real-time execution and open-world generalization. We observe that the need for explicit reasoning is intrinsically tied to text-based action representation. Things become different when it comes to code-based action representation. While conventional end-effector (EEF) actions encode isolated motions, executable code inherently captures spatial relationships, temporal dependencies, and compositional logic, making much of the ex",
       "platform": "huggingface",
-      "score": 93,
+      "score": 98,
       "comments_count": 3,
       "id": "c881caacdaeb"
     },
@@ -1732,7 +1739,7 @@
       ],
       "summary": "Traditional computer graphics separates building a scene's layout and geometry from rendering it into pixels. By contrast, diffusion and flow-matching models dominate image generation and editing, yet struggle with text, layout, and structure. Natural language prompts cannot specify exact glyphs, counts, or spatial coordinates. Prior work steers generation in latent space via inversion, velocity editing, or attention manipulation, yet entangled latent representations remain hard to control. We a",
       "platform": "huggingface",
-      "score": 37,
+      "score": 40,
       "comments_count": 3,
       "id": "ce7f44470b57"
     },
@@ -1762,7 +1769,7 @@
       ],
       "summary": "Modern 3D generative models produce realistic meshes, radiance fields, and Gaussian splats, but these outputs lack explicit structure for editing, simulation, and manufacturing. 3D coding instead represents spatial and dynamic content as executable programs that host software turns into geometry, appearance, and behavior. The field is growing quickly yet remains scattered across communities, with no shared formulation or evaluation standard. This paper places 3D coding under a unified formulatio",
       "platform": "huggingface",
-      "score": 133,
+      "score": 138,
       "comments_count": 3,
       "id": "1b33534ec392"
     },
@@ -1777,7 +1784,7 @@
       ],
       "summary": "Large foundation models (LFMs) acquire knowledge that they do not always express or use reliably. For example, rephrasing a question can disrupt factual recall, while a model can answer a visual question correctly without using the image. To study this gap, we define latent knowledge as learned information and regularities whose expression or use is limited under specified task and access conditions. We trace its formation and organization, relate it to parametric and implicit knowledge and to d",
       "platform": "huggingface",
-      "score": 89,
+      "score": 90,
       "comments_count": 2,
       "id": "3e5c38bfcd32"
     },
@@ -1792,7 +1799,7 @@
       ],
       "summary": "Vision-language-action (VLA) models are promising for general-purpose robotic manipulation, but their reliance on large-scale teleoperated trajectories limits scalability. We propose MiDiVLA, a framework for learning latent actions from unlabeled Internet videos through multi-scale decoupled dynamics modeling. The framework is motivated by two empirical observations: (1) action information is distributed across multiple quantization scales rather than confined to any individual scale, and (2) sc",
       "platform": "huggingface",
-      "score": 37,
+      "score": 38,
       "comments_count": 2,
       "id": "00450772a321"
     },
@@ -1822,8 +1829,8 @@
       ],
       "summary": "Generating realistic 3D urban scenes from top-down layouts remains challenging, as existing approaches struggle to produce detailed geometry while faithfully preserving the input layout. Moreover, realistic appearance generation benefits from semantic guidance that is not readily available for newly generated geometry. We introduce Planopolis, a framework that generates detailed semantic urban meshes directly from semantic and height maps. Building upon a pretrained 3D generative model, we propo",
       "platform": "huggingface",
-      "score": 28,
-      "comments_count": 1,
+      "score": 33,
+      "comments_count": 2,
       "id": "648720df2b51"
     },
     {
@@ -1912,7 +1919,7 @@
       ],
       "summary": "Generative rendering transforms coarse 3D renderings into photorealistic videos, combining the precise spatial and motion control of 3D graphics with the realism of video generation model. However, geometric conditioning controls where objects appear but does not explicitly establish correspondence across views and time, leading to inconsistent object appearances under motion and scene revisits. We argue that each object should have a persistent spatial anchor, providing a shared reference for r",
       "platform": "huggingface",
-      "score": 93,
+      "score": 95,
       "comments_count": 2,
       "id": "8c4fa9128f7c"
     },
@@ -1942,7 +1949,7 @@
       ],
       "summary": "Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal models typically compress visual and acoustic signals into latent representations and then learn to align them with language. To bridge this semantic gap in different representations, we propose executable code as a shared representation. Its eleme",
       "platform": "huggingface",
-      "score": 66,
+      "score": 71,
       "comments_count": 5,
       "id": "fee88fa41795"
     },
@@ -1987,32 +1994,17 @@
       ],
       "summary": "A search agent's open-web capabilities depend not only on model weights but also on its harness, motivating test-time Harness Recursive Self-Improvement (Harness RSI). However, applying existing methods to open-web search presents challenges in verification, attribution, and editing: silent retrieval failures and noisy judge scores undermine verification, coupled layers without a causal ordering complicate failure attribution, and long, noisy execution trajectories make edit effects difficult to",
       "platform": "huggingface",
-      "score": 35,
+      "score": 37,
       "comments_count": 2,
       "id": "9b2b05cefea0"
-    },
-    {
-      "title": "StruC: Structured SVG Generation via Contour Latent Flow",
-      "url": "https://huggingface.co/papers/2612.15910",
-      "platform_url": "https://huggingface.co/papers/2612.15910",
-      "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.15910.png",
-      "publish_time": "2026-12-08T19:00:00.000Z",
-      "tags": [
-        "论文"
-      ],
-      "summary": "Recovering editable vector graphics from a raster image requires inferring the shapes, paint assignments, and drawing order underlying its flattened appearance. We present StruC, an image-conditioned SVG generation method that couples the learning of these properties within a spatially structured contour representation. An SVG is represented by coarse contour occupancy across ordered layers, together with local contour fragments carrying geometry and appearance attributes. We represent contour g",
-      "platform": "huggingface",
-      "score": 41,
-      "comments_count": 3,
-      "id": "a5a129946b1d"
     }
   ],
   "monitor": {
     "summary": {
       "total_success_rate": 100.0,
       "total_fail_rate": 0.0,
-      "avg_response_time": 10.7,
-      "cover_success_rate": 42.9
+      "avg_response_time": 10.1,
+      "cover_success_rate": 41.4
     },
     "platforms": [
       {
@@ -2020,73 +2012,73 @@
         "name": "Hacker News",
         "status": "online",
         "item_count": 10,
-        "last_crawl": "2026-12-13T13:56:40.050943+00:00"
+        "last_crawl": "2026-12-14T03:33:00.458054+00:00"
       },
       {
         "platform": "qbitai",
         "name": "量子位",
         "status": "online",
         "item_count": 10,
-        "last_crawl": "2026-12-13T13:57:10.304104+00:00"
+        "last_crawl": "2026-12-14T03:33:31.724040+00:00"
       },
       {
         "platform": "radarai",
         "name": "RadarAI",
         "status": "online",
         "item_count": 10,
-        "last_crawl": "2026-12-13T13:57:11.763318+00:00"
+        "last_crawl": "2026-12-14T03:33:33.258483+00:00"
       },
       {
         "platform": "bestblogs",
         "name": "BestBlogs",
         "status": "online",
         "item_count": 20,
-        "last_crawl": "2026-12-13T13:57:20.019820+00:00"
+        "last_crawl": "2026-12-14T03:33:41.766839+00:00"
       },
       {
         "platform": "huggingface",
         "name": "HuggingFace",
         "status": "online",
         "item_count": 20,
-        "last_crawl": "2026-12-13T13:57:20.176325+00:00"
+        "last_crawl": "2026-12-14T03:33:41.864626+00:00"
       }
     ],
     "failure_reasons": {},
     "recent_executions": [
       {
-        "timestamp": "2026-12-13T13:56:40.050947+00:00",
+        "timestamp": "2026-12-14T03:33:00.458057+00:00",
         "platform": "hackernews",
         "status": "success",
         "items_collected": 10,
-        "latency": 13.3662
+        "latency": 9.093917
       },
       {
-        "timestamp": "2026-12-13T13:57:10.304108+00:00",
+        "timestamp": "2026-12-14T03:33:31.724043+00:00",
         "platform": "qbitai",
         "status": "success",
         "items_collected": 10,
-        "latency": 30.253154
+        "latency": 31.26598
       },
       {
-        "timestamp": "2026-12-13T13:57:11.763321+00:00",
+        "timestamp": "2026-12-14T03:33:33.258486+00:00",
         "platform": "radarai",
         "status": "success",
         "items_collected": 10,
-        "latency": 1.459206
+        "latency": 1.534437
       },
       {
-        "timestamp": "2026-12-13T13:57:20.019834+00:00",
+        "timestamp": "2026-12-14T03:33:41.766851+00:00",
         "platform": "bestblogs",
         "status": "success",
         "items_collected": 20,
-        "latency": 8.256507
+        "latency": 8.508361
       },
       {
-        "timestamp": "2026-12-13T13:57:20.176337+00:00",
+        "timestamp": "2026-12-14T03:33:41.864632+00:00",
         "platform": "huggingface",
         "status": "success",
         "items_collected": 20,
-        "latency": 0.156497
+        "latency": 0.097775
       }
     ]
   }
