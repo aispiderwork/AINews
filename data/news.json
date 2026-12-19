@@ -1,19 +1,79 @@
 {
-  "update_time": "2026-12-18T17:32:51.785848+00:00",
+  "update_time": "2026-12-19T05:48:15.683180+00:00",
   "platform_unavailable": [],
   "news": {
     "hackernews": [
       {
-        "title": "Lies, Damned Lies, and AI Benchmarks",
+        "title": "Expanding our safeguards on AI research",
+        "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+        "platform_url": "https://news.ycombinator.com/item?id=50960304",
+        "discussion_url": "https://news.ycombinator.com/item?id=50960304",
+        "score": 275,
+        "comments_count": 238,
+        "publish_time": "2026-12-19T01:45:19+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 263.9,
+        "id": "c22cc89410df"
+      },
+      {
+        "title": "Three bugs in Anthropic's verified Rattle parser",
+        "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+        "platform_url": "https://news.ycombinator.com/item?id=50958822",
+        "discussion_url": "https://news.ycombinator.com/item?id=50958822",
+        "score": 392,
+        "comments_count": 91,
+        "publish_time": "2026-12-18T23:17:24+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 301.7,
+        "id": "443fc1032677"
+      },
+      {
+        "title": "Gemini Helium",
+        "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+        "platform_url": "https://news.ycombinator.com/item?id=50953587",
+        "discussion_url": "https://news.ycombinator.com/item?id=50953587",
+        "score": 652,
+        "comments_count": 537,
+        "publish_time": "2026-12-18T16:33:12+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 617.5,
+        "id": "75ea622a123c"
+      },
+      {
+        "title": "Anthropic's Rattle Language",
+        "url": "https://github.com/anthropics/rattle",
+        "platform_url": "https://news.ycombinator.com/item?id=50953345",
+        "discussion_url": "https://news.ycombinator.com/item?id=50953345",
+        "score": 619,
+        "comments_count": 371,
+        "publish_time": "2026-12-18T16:15:01+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 544.5999999999999,
+        "id": "5da782ae30bb"
+      },
+      {
+        "title": "GPT‑Live‑1.2 with full-duplex video",
+        "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+        "platform_url": "https://news.ycombinator.com/item?id=50953208",
+        "discussion_url": "https://news.ycombinator.com/item?id=50953208",
+        "score": 424,
+        "comments_count": 192,
+        "publish_time": "2026-12-18T16:04:39+00:00",
+        "platform": "hackernews",
+        "hn_hot_score": 354.4,
+        "id": "473fe1e35a55"
+      },
+      {
+        "title": "Lies, damned lies, and AI benchmarks",
         "url": "https://hamel.dev/blog/posts/benchmarks/",
         "platform_url": "https://news.ycombinator.com/item?id=50948647",
         "discussion_url": "https://news.ycombinator.com/item?id=50948647",
-        "score": 337,
-        "comments_count": 141,
+        "score": 514,
+        "comments_count": 182,
         "publish_time": "2026-12-18T08:44:07+00:00",
         "platform": "hackernews",
-        "hn_hot_score": 278.2,
-        "id": "ef9045279308"
+        "hn_hot_score": 414.4,
+        "id": "18349842f579"
       },
       {
         "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
@@ -32,11 +92,11 @@
         "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
         "platform_url": "https://news.ycombinator.com/item?id=50944080",
         "discussion_url": "https://news.ycombinator.com/item?id=50944080",
-        "score": 294,
-        "comments_count": 237,
+        "score": 314,
+        "comments_count": 251,
         "publish_time": "2026-12-17T22:46:08+00:00",
         "platform": "hackernews",
-        "hn_hot_score": 276.9,
+        "hn_hot_score": 295.09999999999997,
         "id": "2b0785e5e572"
       },
       {
@@ -44,11 +104,11 @@
         "url": "https://mistral.ai/news/mistral-5/",
         "platform_url": "https://news.ycombinator.com/item?id=50940325",
         "discussion_url": "https://news.ycombinator.com/item?id=50940325",
-        "score": 1580,
-        "comments_count": 374,
+        "score": 1649,
+        "comments_count": 391,
         "publish_time": "2026-12-17T18:33:57+00:00",
         "platform": "hackernews",
-        "hn_hot_score": 1218.2,
+        "hn_hot_score": 1271.6,
         "id": "1e53ff87d03a"
       },
       {
@@ -56,414 +116,354 @@
         "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
         "platform_url": "https://news.ycombinator.com/item?id=50939439",
         "discussion_url": "https://news.ycombinator.com/item?id=50939439",
-        "score": 547,
-        "comments_count": 263,
+        "score": 570,
+        "comments_count": 282,
         "publish_time": "2026-12-17T17:43:42+00:00",
         "platform": "hackernews",
-        "hn_hot_score": 461.79999999999995,
+        "hn_hot_score": 483.6,
         "id": "224be9d75b57"
-      },
-      {
-        "title": "Claude Conjectures",
-        "url": "https://www.anthropic.com/conjectures",
-        "platform_url": "https://news.ycombinator.com/item?id=50938868",
-        "discussion_url": "https://news.ycombinator.com/item?id=50938868",
-        "score": 653,
-        "comments_count": 387,
-        "publish_time": "2026-12-17T17:05:34+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 573.1999999999999,
-        "id": "2c7a0bbde004"
-      },
-      {
-        "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-        "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-        "platform_url": "https://news.ycombinator.com/item?id=50938539",
-        "discussion_url": "https://news.ycombinator.com/item?id=50938539",
-        "score": 451,
-        "comments_count": 196,
-        "publish_time": "2026-12-17T16:45:43+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 374.5,
-        "id": "b11e86eba262"
-      },
-      {
-        "title": "Mistral 5 Flash and Nano",
-        "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-        "platform_url": "https://news.ycombinator.com/item?id=50937919",
-        "discussion_url": "https://news.ycombinator.com/item?id=50937919",
-        "score": 210,
-        "comments_count": 55,
-        "publish_time": "2026-12-17T16:05:10+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 163.5,
-        "id": "6566ac2ea275"
-      },
-      {
-        "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-        "url": "https://news.ycombinator.com/item?id=50936177",
-        "platform_url": "https://news.ycombinator.com/item?id=50936177",
-        "discussion_url": "https://news.ycombinator.com/item?id=50936177",
-        "score": 750,
-        "comments_count": 310,
-        "publish_time": "2026-12-17T14:24:41+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 618.0,
-        "id": "f103d9541336"
-      },
-      {
-        "title": "If AI takes all the jobs, what will people do all day?",
-        "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-        "platform_url": "https://news.ycombinator.com/item?id=50935626",
-        "discussion_url": "https://news.ycombinator.com/item?id=50935626",
-        "score": 162,
-        "comments_count": 448,
-        "publish_time": "2026-12-17T13:40:46+00:00",
-        "platform": "hackernews",
-        "hn_hot_score": 247.8,
-        "id": "1dc62b5720bb"
       }
     ],
     "bestblogs": [
       {
-        "title": "在 Gemini 平台上使用 Harbor 评估沙盒智能体",
-        "url": "https://www.bestblogs.dev/article/RAW_143c793157",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_143c793157",
+        "title": "微调 NVIDIA Nemotron 3.5 Decision，实现智能体模型交接",
+        "url": "https://www.bestblogs.dev/article/RAW_479784cd1a",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_479784cd1a",
         "original_url": "",
-        "resource_id": "RAW_143c793157",
+        "resource_id": "RAW_479784cd1a",
         "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329952+00:00",
+        "publish_time": "2026-12-19T05:48:07.378811+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 92,
-        "source_name": "Google Developers Blog",
-        "id": "558ea3aa6fa2"
+        "source_name": "Hugging Face - Blog",
+        "id": "da8190a377c1"
       },
       {
-        "title": "Milvus Import V3 正式开源：大批量导入快八成，IO 次数直降 99%",
-        "url": "https://www.bestblogs.dev/article/RAW_394ba7a830",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_394ba7a830",
+        "title": "System One 决策模型拆解——从“能选对”到“概率敢用”",
+        "url": "https://www.bestblogs.dev/article/RAW_6ba1cbfea2",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_6ba1cbfea2",
         "original_url": "",
-        "resource_id": "RAW_394ba7a830",
+        "resource_id": "RAW_6ba1cbfea2",
         "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329949+00:00",
+        "publish_time": "2026-12-19T05:48:07.378807+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 94,
+        "source_name": "百度Geek说",
+        "id": "3abdd93854a0"
+      },
+      {
+        "title": "少思考，快回答：在 TPU 上使用 Tunix 对 Gemma 4 进行强化学习微调，提升 BigQuery 对话式分析能力",
+        "url": "https://www.bestblogs.dev/article/RAW_67e34afc48",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_67e34afc48",
+        "original_url": "",
+        "resource_id": "RAW_67e34afc48",
+        "cover_url": null,
+        "publish_time": "2026-12-19T05:48:07.378803+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 93,
+        "source_name": "Google Developers Blog",
+        "id": "40c3412ba7ac"
+      },
+      {
+        "title": "借助 Gemini Helium 和 Google Antigravity，拓展机器人领域的智能体应用",
+        "url": "https://www.bestblogs.dev/article/RAW_1b841f6237",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_1b841f6237",
+        "original_url": "",
+        "resource_id": "RAW_1b841f6237",
+        "cover_url": null,
+        "publish_time": "2026-12-19T05:48:07.378799+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 91,
-        "source_name": "Zilliz",
-        "id": "208a853514e1"
+        "source_name": "Google Developers Blog",
+        "id": "c1efda62a76d"
       },
       {
-        "title": "高性能分析：将 CUDA Graph 内核映射到 PyTorch 层的全限定名称",
-        "url": "https://www.bestblogs.dev/article/RAW_093d0ab876",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_093d0ab876",
+        "title": "在 12 GB GPU 上运行 Qwen4-35B-A3B，保持完整编程质量",
+        "url": "https://www.bestblogs.dev/article/RAW_9870503b51",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_9870503b51",
         "original_url": "",
-        "resource_id": "RAW_093d0ab876",
+        "resource_id": "RAW_9870503b51",
         "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329946+00:00",
+        "publish_time": "2026-12-19T05:48:07.378795+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 92,
+        "source_name": "The JetBrains Blog",
+        "id": "d620e720c82e"
+      },
+      {
+        "title": "JEV 决策模型落地 TencentDB Agent 实践：从凌晨三点告警说起",
+        "url": "https://www.bestblogs.dev/article/RAW_ac25ea5b8a",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_ac25ea5b8a",
+        "original_url": "",
+        "resource_id": "RAW_ac25ea5b8a",
+        "cover_url": null,
+        "publish_time": "2026-12-19T05:48:07.378788+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 90,
+        "source_name": "腾讯云开发者",
+        "id": "556876a7587b"
+      },
+      {
+        "title": "PyTorch 和 vLLM 携手 Hugging Face 推出经 Xet 优化的容器镜像",
+        "url": "https://www.bestblogs.dev/article/RAW_2d6a06a418",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_2d6a06a418",
+        "original_url": "",
+        "resource_id": "RAW_2d6a06a418",
+        "cover_url": null,
+        "publish_time": "2026-12-19T05:48:07.378784+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 93,
         "source_name": "PyTorch",
-        "id": "c31c9a97e3ab"
+        "id": "7d0b7baa3bd6"
       },
       {
-        "title": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
-        "url": "https://www.bestblogs.dev/article/RAW_9934c93370",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_9934c93370",
+        "title": "PyTorch 2.16 发布博客",
+        "url": "https://www.bestblogs.dev/article/RAW_abf2b22bb7",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_abf2b22bb7",
         "original_url": "",
-        "resource_id": "RAW_9934c93370",
+        "resource_id": "RAW_abf2b22bb7",
         "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329943+00:00",
+        "publish_time": "2026-12-19T05:48:07.378781+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 91,
-        "source_name": "InfoQ 中文",
-        "id": "e18b16a72019"
+        "source_name": "PyTorch",
+        "id": "5b990c8dce41"
       },
       {
-        "title": "Seed for Seed 背后的 Agent 底座：字节跳动机器学习平台的 Agentic 重构实践",
-        "url": "https://www.bestblogs.dev/article/RAW_a97d52c592",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_a97d52c592",
+        "title": "小红书数据开发 AI 化实践：借助知识工程与本体语义层，让 AI 读懂数据开发",
+        "url": "https://www.bestblogs.dev/article/RAW_ca549059d7",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_ca549059d7",
         "original_url": "",
-        "resource_id": "RAW_a97d52c592",
+        "resource_id": "RAW_ca549059d7",
         "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329941+00:00",
+        "publish_time": "2026-12-19T05:48:07.378777+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
-        "score": 91,
-        "source_name": "字节跳动技术团队",
-        "id": "9a8cd5bb82b4"
-      },
-      {
-        "title": "Granite Switch 4.1.2：通过 Granite Switch 增强前沿模型",
-        "url": "https://www.bestblogs.dev/article/RAW_ca8d2aa83e",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_ca8d2aa83e",
-        "original_url": "",
-        "resource_id": "RAW_ca8d2aa83e",
-        "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329938+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 90,
-        "source_name": "Hugging Face - Blog",
-        "id": "a78c8d0336db"
-      },
-      {
-        "title": "让审核轨迹「赏罚分明」：小红书 AuditAgent 长程推理与跨场景泛化的后训练技术突破",
-        "url": "https://www.bestblogs.dev/article/RAW_90bb111dfe",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_90bb111dfe",
-        "original_url": "",
-        "resource_id": "RAW_90bb111dfe",
-        "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329935+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 94,
+        "score": 92,
         "source_name": "小红书技术REDtech",
-        "id": "8361054ab15c"
+        "id": "faa063f68981"
       },
       {
-        "title": "什么时候该微调自己的模型？Monologue 两人团队的实践",
-        "url": "https://www.bestblogs.dev/article/RAW_5f9d27e43",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_5f9d27e43",
+        "title": "在生产环境中使用 vLLM-GR：TikTok 如何为 OneTrans 提供服务",
+        "url": "https://www.bestblogs.dev/article/RAW_fa2a913e5a",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_fa2a913e5a",
         "original_url": "",
-        "resource_id": "RAW_5f9d27e43",
+        "resource_id": "RAW_fa2a913e5a",
         "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329933+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 91,
-        "source_name": "Every",
-        "id": "065f74aec486"
-      },
-      {
-        "title": "模型够聪明了，Agent 为什么还在答错数？",
-        "url": "https://www.bestblogs.dev/article/RAW_59bc3d6476",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_59bc3d6476",
-        "original_url": "",
-        "resource_id": "RAW_59bc3d6476",
-        "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329930+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 91,
-        "source_name": "腾讯技术工程",
-        "id": "0d75f823a711"
-      },
-      {
-        "title": "技术总结：从 12 秒到 6 秒，用 CRIU 再次压缩一半模型启动时间",
-        "url": "https://www.bestblogs.dev/article/RAW_61c227b90d",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_61c227b90d",
-        "original_url": "",
-        "resource_id": "RAW_61c227b90d",
-        "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329927+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 91,
-        "source_name": "阿里技术",
-        "id": "3b0487096508"
-      },
-      {
-        "title": "绘制 AI 评测生态图谱：专业能力、资源获取与开放性",
-        "url": "https://www.bestblogs.dev/article/RAW_9e07b5135e",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_9e07b5135e",
-        "original_url": "",
-        "resource_id": "RAW_9e07b5135e",
-        "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329924+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 92,
-        "source_name": "Hugging Face - Blog",
-        "id": "129a9fc2bfc2"
-      },
-      {
-        "title": "MiniMax 解释 M4 稀疏注意力训练中如何保留关键线索",
-        "url": "https://www.bestblogs.dev/article/RAW_5c53988f8",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_5c53988f8",
-        "original_url": "",
-        "resource_id": "RAW_5c53988f8",
-        "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329920+00:00",
+        "publish_time": "2026-12-19T05:48:07.378773+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 93,
-        "source_name": "MiniMax_稀宇极智",
-        "id": "76e51693b5ed"
+        "source_name": "vLLM Blog",
+        "id": "26445a7491e3"
       },
       {
-        "title": "LiteRT 新增桌面加速后端，让 Gemma 4 在本地运行更快",
-        "url": "https://www.bestblogs.dev/article/RAW_d0967caf1f",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_d0967caf1f",
+        "title": "MiniMax Benchmark：Finance Last Exam，探索金融智能的真实上限",
+        "url": "https://www.bestblogs.dev/article/RAW_b5eacf896a",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_b5eacf896a",
         "original_url": "",
-        "resource_id": "RAW_d0967caf1f",
+        "resource_id": "RAW_b5eacf896a",
         "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329915+00:00",
+        "publish_time": "2026-12-19T05:48:07.378768+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 91,
-        "source_name": "Google Developers Blog",
-        "id": "095e94a5c036"
+        "source_name": "MiniMax 稀宇科技",
+        "id": "875deed48928"
       },
       {
-        "title": "非结构化数据匿名化框架",
-        "url": "https://www.bestblogs.dev/article/RAW_06796c172a",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_06796c172a",
+        "title": "六支团队如何评估新模型",
+        "url": "https://www.bestblogs.dev/article/RAW_7418f95537",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_7418f95537",
         "original_url": "",
-        "resource_id": "RAW_06796c172a",
+        "resource_id": "RAW_7418f95537",
         "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329907+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 93,
-        "source_name": "Engineering at Meta",
-        "id": "04b789af7225"
-      },
-      {
-        "title": "SmolSwarm：通过自蒸馏学习协作",
-        "url": "https://www.bestblogs.dev/article/RAW_51c028cc01",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_51c028cc01",
-        "original_url": "",
-        "resource_id": "RAW_51c028cc01",
-        "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329904+00:00",
+        "publish_time": "2026-12-19T05:48:07.378763+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 92,
-        "source_name": "Hugging Face - Blog",
-        "id": "c4b5b009529b"
+        "source_name": "Claude articles",
+        "id": "89ffc73ee7b0"
       },
       {
-        "title": "Ramp 联合创始人谈如何用 AI 改进销售与组织试验",
-        "url": "https://www.bestblogs.dev/article/RAW_2789a3ff9",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_2789a3ff9",
+        "title": "FlashProve 进展：新增功能与效率提升",
+        "url": "https://www.bestblogs.dev/article/RAW_62a72e5050",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_62a72e5050",
         "original_url": "",
-        "resource_id": "RAW_2789a3ff9",
+        "resource_id": "RAW_62a72e5050",
         "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329901+00:00",
+        "publish_time": "2026-12-19T05:48:07.378757+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 92,
+        "source_name": "Anthropic Research",
+        "id": "88c51693e429"
+      },
+      {
+        "title": "为编程智能体构建 CLI",
+        "url": "https://www.bestblogs.dev/article/RAW_109d8b97e6",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_109d8b97e6",
+        "original_url": "",
+        "resource_id": "RAW_109d8b97e6",
+        "cover_url": null,
+        "publish_time": "2026-12-19T05:48:07.378748+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 92,
+        "source_name": "LangChain Blog",
+        "id": "e3fb1365f6cf"
+      },
+      {
+        "title": "保持在环：衡量智能体介导的 AI 研究中的人类监督",
+        "url": "https://www.bestblogs.dev/article/RAW_162e8b744e",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_162e8b744e",
+        "original_url": "",
+        "resource_id": "RAW_162e8b744e",
+        "cover_url": null,
+        "publish_time": "2026-12-19T05:48:07.378744+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 92,
+        "source_name": "OpenAI News",
+        "id": "dceecbdd0fdc"
+      },
+      {
+        "title": "我们如何在 ChatGPT 中构建智能 UI",
+        "url": "https://www.bestblogs.dev/article/RAW_0f25f4d297",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_0f25f4d297",
+        "original_url": "",
+        "resource_id": "RAW_0f25f4d297",
+        "cover_url": null,
+        "publish_time": "2026-12-19T05:48:07.378739+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 92,
+        "source_name": "OpenAI News",
+        "id": "dbb6b86e1109"
+      },
+      {
+        "title": "从辅助编码到 Agent 主导交付：“懂淘宝技术”的 AI 原生研发系统实战",
+        "url": "https://www.bestblogs.dev/article/RAW_7ed14b2d54",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_7ed14b2d54",
+        "original_url": "",
+        "resource_id": "RAW_7ed14b2d54",
+        "cover_url": null,
+        "publish_time": "2026-12-19T05:48:07.378734+00:00",
+        "tags": [
+          "早报"
+        ],
+        "summary": "",
+        "platform": "bestblogs",
+        "score": 92,
+        "source_name": "大淘宝技术",
+        "id": "d10623851f0d"
+      },
+      {
+        "title": "Uber 如何应对智能体用量增长与代码交付压力",
+        "url": "https://www.bestblogs.dev/article/RAW_77e8e6a80",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_77e8e6a80",
+        "original_url": "",
+        "resource_id": "RAW_77e8e6a80",
+        "cover_url": null,
+        "publish_time": "2026-12-19T05:48:07.378728+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 91,
-        "source_name": "David Senra",
-        "id": "003f1e513bdb"
+        "source_name": "Claude",
+        "id": "9a8225699af5"
       },
       {
-        "title": "AI 不下班：快手「日不落」多端交付周期缩短 41%",
-        "url": "https://www.bestblogs.dev/article/RAW_d69c587b43",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_d69c587b43",
+        "title": "推出具备全双工视频能力的 GPT-Live-1.2",
+        "url": "https://www.bestblogs.dev/article/RAW_1d042f623a",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_1d042f623a",
         "original_url": "",
-        "resource_id": "RAW_d69c587b43",
+        "resource_id": "RAW_1d042f623a",
         "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329898+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 94,
-        "source_name": "快手技术",
-        "id": "d2aa8099d5e6"
-      },
-      {
-        "title": "Serverless Harness：日 2000 万任务的 Qoder 云端托管智能体架构跃迁",
-        "url": "https://www.bestblogs.dev/article/RAW_8b68c39a23",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_8b68c39a23",
-        "original_url": "",
-        "resource_id": "RAW_8b68c39a23",
-        "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329895+00:00",
+        "publish_time": "2026-12-19T05:48:07.378722+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
         "score": 92,
-        "source_name": "阿里云开发者",
-        "id": "0a1a338c630a"
+        "source_name": "OpenAI News",
+        "id": "1468088ca8ea"
       },
       {
-        "title": "Hy Image3.5 发布：支持 Agentic 创作的专业图像生成模型",
-        "url": "https://www.bestblogs.dev/article/RAW_ab9a4a5453",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_ab9a4a5453",
+        "title": "Gemini Helium 正式发布",
+        "url": "https://www.bestblogs.dev/article/RAW_6d8ac6b557",
+        "platform_url": "https://www.bestblogs.dev/article/RAW_6d8ac6b557",
         "original_url": "",
-        "resource_id": "RAW_ab9a4a5453",
+        "resource_id": "RAW_6d8ac6b557",
         "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329891+00:00",
+        "publish_time": "2026-12-19T05:48:07.378708+00:00",
         "tags": [
           "早报"
         ],
         "summary": "",
         "platform": "bestblogs",
-        "score": 90,
-        "source_name": "腾讯混元",
-        "id": "c2becadf892e"
-      },
-      {
-        "title": "Gemini Decision 2：前沿决策模型",
-        "url": "https://www.bestblogs.dev/article/RAW_28cae98118",
-        "platform_url": "https://www.bestblogs.dev/article/RAW_28cae98118",
-        "original_url": "",
-        "resource_id": "RAW_28cae98118",
-        "cover_url": null,
-        "publish_time": "2026-12-18T05:59:19.329875+00:00",
-        "tags": [
-          "早报"
-        ],
-        "summary": "",
-        "platform": "bestblogs",
-        "score": 88,
-        "source_name": "Google DeepMind News",
-        "id": "66992a2ddb25"
+        "score": 92,
+        "source_name": "Google",
+        "id": "beb07066eff0"
       }
     ],
     "huggingface": [
@@ -478,7 +478,7 @@
         ],
         "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate ",
         "platform": "huggingface",
-        "score": 36,
+        "score": 39,
         "comments_count": 2,
         "id": "d52da675e047"
       },
@@ -508,7 +508,7 @@
         ],
         "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization o",
         "platform": "huggingface",
-        "score": 58,
+        "score": 63,
         "comments_count": 1,
         "id": "2ba1575b991d"
       },
@@ -523,7 +523,7 @@
         ],
         "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designi",
         "platform": "huggingface",
-        "score": 44,
+        "score": 47,
         "comments_count": 1,
         "id": "e891d3053356"
       },
@@ -538,7 +538,7 @@
         ],
         "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabil",
         "platform": "huggingface",
-        "score": 39,
+        "score": 40,
         "comments_count": 2,
         "id": "561649a15119"
       },
@@ -553,9 +553,26 @@
         ],
         "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engine for dyadic",
         "platform": "huggingface",
-        "score": 37,
+        "score": 41,
         "comments_count": 1,
         "id": "a3900fc96df8"
+      },
+      {
+        "title": "[模型] GeneralReasoning/Relic-Y2K-20B-Chat",
+        "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+        "platform_url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+        "cover_url": null,
+        "publish_time": "2026-12-17T10:34:34.000Z",
+        "tags": [
+          "模型",
+          "text-generation"
+        ],
+        "summary": "TrendingScore 146 · 下载 437",
+        "platform": "huggingface",
+        "score": 184,
+        "trending_score": 146,
+        "downloads": 437,
+        "id": "fc3b1a1536af"
       },
       {
         "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
@@ -568,7 +585,7 @@
         ],
         "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High",
         "platform": "huggingface",
-        "score": 43,
+        "score": 73,
         "comments_count": 1,
         "id": "d216baed3863"
       },
@@ -612,10 +629,10 @@
           "模型",
           "text-generation"
         ],
-        "summary": "TrendingScore 364 · 下载 147,378",
+        "summary": "TrendingScore 386 · 下载 147,378",
         "platform": "huggingface",
-        "score": 465,
-        "trending_score": 364,
+        "score": 509,
+        "trending_score": 386,
         "downloads": 147378,
         "id": "77fa9756477a"
       },
@@ -704,10 +721,10 @@
           "模型",
           "text-generation"
         ],
-        "summary": "TrendingScore 140 · 下载 6,679",
+        "summary": "TrendingScore 147 · 下载 6,679",
         "platform": "huggingface",
-        "score": 223,
-        "trending_score": 140,
+        "score": 260,
+        "trending_score": 147,
         "downloads": 6679,
         "id": "208b7b73c0ae"
       },
@@ -755,24 +772,20 @@
         "score": 22,
         "comments_count": 2,
         "id": "c461046dea9d"
-      },
-      {
-        "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
-        "url": "https://huggingface.co/papers/2612.21769",
-        "platform_url": "https://huggingface.co/papers/2612.21769",
-        "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21769.png",
-        "publish_time": "2026-12-14T19:00:00.000Z",
-        "tags": [
-          "论文"
-        ],
-        "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses that pull codes and encoder features toward each other. However, these losses minimize a distance in the encoder space, not the reconstruction loss. We find that the codebook loss gradient is poorly aligned with its reconstruction gradient, ",
-        "platform": "huggingface",
-        "score": 40,
-        "comments_count": 2,
-        "id": "5024b83cdf89"
       }
     ],
     "radarai": [
+      {
+        "title": "数百个编码智能体3周挖出990个漏洞，Anthropic市值首破2万亿美元 · 1219-926期",
+        "url": "https://radarai.top/updates/brief-20261219-0800",
+        "platform_url": "https://radarai.top/updates/brief-20261219-0800",
+        "cover_url": null,
+        "publish_time": "2026-12-19T00:00:00+00:00",
+        "tags": [],
+        "summary": "",
+        "platform": "radarai",
+        "id": "ab2795ebd0aa"
+      },
       {
         "title": "6.1%美国家庭为AI付费，Seedance 2.6一天登陆多平台 · 1219-925期",
         "url": "https://radarai.top/updates/brief-20261219-0000",
@@ -871,20 +884,41 @@
         "summary": "",
         "platform": "radarai",
         "id": "d8f25b7a6d37"
-      },
-      {
-        "title": "英伟达157亿美元绑定甲骨文AI基建 · 1216-917期",
-        "url": "https://radarai.top/updates/brief-20261216-0800",
-        "platform_url": "https://radarai.top/updates/brief-20261216-0800",
-        "cover_url": null,
-        "publish_time": "2026-12-16T00:00:00+00:00",
-        "tags": [],
-        "summary": "",
-        "platform": "radarai",
-        "id": "7ee1609ee1d5"
       }
     ],
     "qbitai": [
+      {
+        "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+        "url": "https://www.qbitai.com/2026/12/517993.html",
+        "platform_url": "https://www.qbitai.com/2026/12/517993.html",
+        "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-8-20.png",
+        "publish_time": "2026-12-19T00:48:24+00:00",
+        "tags": [
+          "分子之心"
+        ],
+        "platform": "qbitai",
+        "id": "5a5108535329"
+      },
+      {
+        "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+        "url": "https://www.qbitai.com/2026/12/517995.html",
+        "platform_url": "https://www.qbitai.com/2026/12/517995.html",
+        "cover_url": null,
+        "publish_time": "2026-12-19T00:44:48+00:00",
+        "tags": [],
+        "platform": "qbitai",
+        "id": "0ee458d37252"
+      },
+      {
+        "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+        "url": "https://www.qbitai.com/2026/12/517989.html",
+        "platform_url": "https://www.qbitai.com/2026/12/517989.html",
+        "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-2-6.jpg",
+        "publish_time": "2026-12-19T00:38:55+00:00",
+        "tags": [],
+        "platform": "qbitai",
+        "id": "35f3a2f36392"
+      },
       {
         "title": "创造奇迹！腾势Z量产电车纽北圈速第一",
         "url": "https://www.qbitai.com/2026/12/517984.html",
@@ -967,45 +1001,450 @@
         ],
         "platform": "qbitai",
         "id": "1403bd65ca83"
-      },
-      {
-        "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-        "url": "https://www.qbitai.com/2026/12/517786.html",
-        "platform_url": "https://www.qbitai.com/2026/12/517786.html",
-        "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/c4d4557954914b95140777b8f567b05e.jpeg",
-        "publish_time": "2026-12-17T10:00:11+00:00",
-        "tags": [
-          "威云创达",
-          "算力协同"
-        ],
-        "platform": "qbitai",
-        "id": "44bf13e5ea12"
-      },
-      {
-        "title": "AIROB消费级四足机器人Brio首次公开亮相",
-        "url": "https://www.qbitai.com/2026/12/517780.html",
-        "platform_url": "https://www.qbitai.com/2026/12/517780.html",
-        "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/f8bd0c494e2c3b9c5e1ecd82acd620d5.png",
-        "publish_time": "2026-12-17T09:49:46+00:00",
-        "tags": [
-          "赛力斯机器人"
-        ],
-        "platform": "qbitai",
-        "id": "2d3d232c085d"
-      },
-      {
-        "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-        "url": "https://www.qbitai.com/2026/12/517765.html",
-        "platform_url": "https://www.qbitai.com/2026/12/517765.html",
-        "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/ed809be0d391c2d194364596f486d645.webp",
-        "publish_time": "2026-12-17T09:34:39+00:00",
-        "tags": [],
-        "platform": "qbitai",
-        "id": "7764c58b1528"
       }
     ]
   },
   "sorted_all": [
+    {
+      "title": "Gemini Helium 正式发布",
+      "url": "https://www.bestblogs.dev/article/RAW_6d8ac6b557",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_6d8ac6b557",
+      "original_url": "",
+      "resource_id": "RAW_6d8ac6b557",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378708+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 92,
+      "source_name": "Google",
+      "id": "beb07066eff0",
+      "source_count": 2,
+      "also_covered_by": [
+        {
+          "platform": "hackernews",
+          "title": "Gemini Helium",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "platform_url": "https://news.ycombinator.com/item?id=50953587"
+        }
+      ]
+    },
+    {
+      "title": "微调 NVIDIA Nemotron 3.5 Decision，实现智能体模型交接",
+      "url": "https://www.bestblogs.dev/article/RAW_479784cd1a",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_479784cd1a",
+      "original_url": "",
+      "resource_id": "RAW_479784cd1a",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378811+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 92,
+      "source_name": "Hugging Face - Blog",
+      "id": "da8190a377c1"
+    },
+    {
+      "title": "System One 决策模型拆解——从“能选对”到“概率敢用”",
+      "url": "https://www.bestblogs.dev/article/RAW_6ba1cbfea2",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_6ba1cbfea2",
+      "original_url": "",
+      "resource_id": "RAW_6ba1cbfea2",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378807+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 94,
+      "source_name": "百度Geek说",
+      "id": "3abdd93854a0"
+    },
+    {
+      "title": "少思考，快回答：在 TPU 上使用 Tunix 对 Gemma 4 进行强化学习微调，提升 BigQuery 对话式分析能力",
+      "url": "https://www.bestblogs.dev/article/RAW_67e34afc48",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_67e34afc48",
+      "original_url": "",
+      "resource_id": "RAW_67e34afc48",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378803+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 93,
+      "source_name": "Google Developers Blog",
+      "id": "40c3412ba7ac"
+    },
+    {
+      "title": "借助 Gemini Helium 和 Google Antigravity，拓展机器人领域的智能体应用",
+      "url": "https://www.bestblogs.dev/article/RAW_1b841f6237",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_1b841f6237",
+      "original_url": "",
+      "resource_id": "RAW_1b841f6237",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378799+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 91,
+      "source_name": "Google Developers Blog",
+      "id": "c1efda62a76d"
+    },
+    {
+      "title": "在 12 GB GPU 上运行 Qwen4-35B-A3B，保持完整编程质量",
+      "url": "https://www.bestblogs.dev/article/RAW_9870503b51",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_9870503b51",
+      "original_url": "",
+      "resource_id": "RAW_9870503b51",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378795+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 92,
+      "source_name": "The JetBrains Blog",
+      "id": "d620e720c82e"
+    },
+    {
+      "title": "JEV 决策模型落地 TencentDB Agent 实践：从凌晨三点告警说起",
+      "url": "https://www.bestblogs.dev/article/RAW_ac25ea5b8a",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_ac25ea5b8a",
+      "original_url": "",
+      "resource_id": "RAW_ac25ea5b8a",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378788+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 90,
+      "source_name": "腾讯云开发者",
+      "id": "556876a7587b"
+    },
+    {
+      "title": "PyTorch 和 vLLM 携手 Hugging Face 推出经 Xet 优化的容器镜像",
+      "url": "https://www.bestblogs.dev/article/RAW_2d6a06a418",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_2d6a06a418",
+      "original_url": "",
+      "resource_id": "RAW_2d6a06a418",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378784+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 93,
+      "source_name": "PyTorch",
+      "id": "7d0b7baa3bd6"
+    },
+    {
+      "title": "PyTorch 2.16 发布博客",
+      "url": "https://www.bestblogs.dev/article/RAW_abf2b22bb7",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_abf2b22bb7",
+      "original_url": "",
+      "resource_id": "RAW_abf2b22bb7",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378781+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 91,
+      "source_name": "PyTorch",
+      "id": "5b990c8dce41"
+    },
+    {
+      "title": "小红书数据开发 AI 化实践：借助知识工程与本体语义层，让 AI 读懂数据开发",
+      "url": "https://www.bestblogs.dev/article/RAW_ca549059d7",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_ca549059d7",
+      "original_url": "",
+      "resource_id": "RAW_ca549059d7",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378777+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 92,
+      "source_name": "小红书技术REDtech",
+      "id": "faa063f68981"
+    },
+    {
+      "title": "在生产环境中使用 vLLM-GR：TikTok 如何为 OneTrans 提供服务",
+      "url": "https://www.bestblogs.dev/article/RAW_fa2a913e5a",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_fa2a913e5a",
+      "original_url": "",
+      "resource_id": "RAW_fa2a913e5a",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378773+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 93,
+      "source_name": "vLLM Blog",
+      "id": "26445a7491e3"
+    },
+    {
+      "title": "MiniMax Benchmark：Finance Last Exam，探索金融智能的真实上限",
+      "url": "https://www.bestblogs.dev/article/RAW_b5eacf896a",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_b5eacf896a",
+      "original_url": "",
+      "resource_id": "RAW_b5eacf896a",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378768+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 91,
+      "source_name": "MiniMax 稀宇科技",
+      "id": "875deed48928"
+    },
+    {
+      "title": "六支团队如何评估新模型",
+      "url": "https://www.bestblogs.dev/article/RAW_7418f95537",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_7418f95537",
+      "original_url": "",
+      "resource_id": "RAW_7418f95537",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378763+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 92,
+      "source_name": "Claude articles",
+      "id": "89ffc73ee7b0"
+    },
+    {
+      "title": "FlashProve 进展：新增功能与效率提升",
+      "url": "https://www.bestblogs.dev/article/RAW_62a72e5050",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_62a72e5050",
+      "original_url": "",
+      "resource_id": "RAW_62a72e5050",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378757+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 92,
+      "source_name": "Anthropic Research",
+      "id": "88c51693e429"
+    },
+    {
+      "title": "为编程智能体构建 CLI",
+      "url": "https://www.bestblogs.dev/article/RAW_109d8b97e6",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_109d8b97e6",
+      "original_url": "",
+      "resource_id": "RAW_109d8b97e6",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378748+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 92,
+      "source_name": "LangChain Blog",
+      "id": "e3fb1365f6cf"
+    },
+    {
+      "title": "保持在环：衡量智能体介导的 AI 研究中的人类监督",
+      "url": "https://www.bestblogs.dev/article/RAW_162e8b744e",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_162e8b744e",
+      "original_url": "",
+      "resource_id": "RAW_162e8b744e",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378744+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 92,
+      "source_name": "OpenAI News",
+      "id": "dceecbdd0fdc"
+    },
+    {
+      "title": "我们如何在 ChatGPT 中构建智能 UI",
+      "url": "https://www.bestblogs.dev/article/RAW_0f25f4d297",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_0f25f4d297",
+      "original_url": "",
+      "resource_id": "RAW_0f25f4d297",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378739+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 92,
+      "source_name": "OpenAI News",
+      "id": "dbb6b86e1109"
+    },
+    {
+      "title": "从辅助编码到 Agent 主导交付：“懂淘宝技术”的 AI 原生研发系统实战",
+      "url": "https://www.bestblogs.dev/article/RAW_7ed14b2d54",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_7ed14b2d54",
+      "original_url": "",
+      "resource_id": "RAW_7ed14b2d54",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378734+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 92,
+      "source_name": "大淘宝技术",
+      "id": "d10623851f0d"
+    },
+    {
+      "title": "Uber 如何应对智能体用量增长与代码交付压力",
+      "url": "https://www.bestblogs.dev/article/RAW_77e8e6a80",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_77e8e6a80",
+      "original_url": "",
+      "resource_id": "RAW_77e8e6a80",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378728+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 91,
+      "source_name": "Claude",
+      "id": "9a8225699af5"
+    },
+    {
+      "title": "推出具备全双工视频能力的 GPT-Live-1.2",
+      "url": "https://www.bestblogs.dev/article/RAW_1d042f623a",
+      "platform_url": "https://www.bestblogs.dev/article/RAW_1d042f623a",
+      "original_url": "",
+      "resource_id": "RAW_1d042f623a",
+      "cover_url": null,
+      "publish_time": "2026-12-19T05:48:07.378722+00:00",
+      "tags": [
+        "早报"
+      ],
+      "summary": "",
+      "platform": "bestblogs",
+      "score": 92,
+      "source_name": "OpenAI News",
+      "id": "1468088ca8ea"
+    },
+    {
+      "title": "Expanding our safeguards on AI research",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+      "platform_url": "https://news.ycombinator.com/item?id=50960304",
+      "discussion_url": "https://news.ycombinator.com/item?id=50960304",
+      "score": 275,
+      "comments_count": 238,
+      "publish_time": "2026-12-19T01:45:19+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 263.9,
+      "id": "c22cc89410df"
+    },
+    {
+      "title": "AI正在推动生物工程走向可编程时代 | 分子之心张德强@MEET2027",
+      "url": "https://www.qbitai.com/2026/12/517993.html",
+      "platform_url": "https://www.qbitai.com/2026/12/517993.html",
+      "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-8-20.png",
+      "publish_time": "2026-12-19T00:48:24+00:00",
+      "tags": [
+        "分子之心"
+      ],
+      "platform": "qbitai",
+      "id": "5a5108535329"
+    },
+    {
+      "title": "菲尔兹奖得主上车AI一天连发3篇论文！陶哲轩用35页解释AI五页证明",
+      "url": "https://www.qbitai.com/2026/12/517995.html",
+      "platform_url": "https://www.qbitai.com/2026/12/517995.html",
+      "cover_url": null,
+      "publish_time": "2026-12-19T00:44:48+00:00",
+      "tags": [],
+      "platform": "qbitai",
+      "id": "0ee458d37252"
+    },
+    {
+      "title": "刚刚，谷歌发布新一代Gemini：为并行开发而生",
+      "url": "https://www.qbitai.com/2026/12/517989.html",
+      "platform_url": "https://www.qbitai.com/2026/12/517989.html",
+      "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/article-image-2-6.jpg",
+      "publish_time": "2026-12-19T00:38:55+00:00",
+      "tags": [],
+      "platform": "qbitai",
+      "id": "35f3a2f36392"
+    },
+    {
+      "title": "数百个编码智能体3周挖出990个漏洞，Anthropic市值首破2万亿美元 · 1219-926期",
+      "url": "https://radarai.top/updates/brief-20261219-0800",
+      "platform_url": "https://radarai.top/updates/brief-20261219-0800",
+      "cover_url": null,
+      "publish_time": "2026-12-19T00:00:00+00:00",
+      "tags": [],
+      "summary": "",
+      "platform": "radarai",
+      "id": "ab2795ebd0aa"
+    },
+    {
+      "title": "Three bugs in Anthropic's verified Rattle parser",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+      "platform_url": "https://news.ycombinator.com/item?id=50958822",
+      "discussion_url": "https://news.ycombinator.com/item?id=50958822",
+      "score": 392,
+      "comments_count": 91,
+      "publish_time": "2026-12-18T23:17:24+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 301.7,
+      "id": "443fc1032677"
+    },
+    {
+      "title": "Anthropic's Rattle Language",
+      "url": "https://github.com/anthropics/rattle",
+      "platform_url": "https://news.ycombinator.com/item?id=50953345",
+      "discussion_url": "https://news.ycombinator.com/item?id=50953345",
+      "score": 619,
+      "comments_count": 371,
+      "publish_time": "2026-12-18T16:15:01+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 544.5999999999999,
+      "id": "5da782ae30bb"
+    },
+    {
+      "title": "GPT‑Live‑1.2 with full-duplex video",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "platform_url": "https://news.ycombinator.com/item?id=50953208",
+      "discussion_url": "https://news.ycombinator.com/item?id=50953208",
+      "score": 424,
+      "comments_count": 192,
+      "publish_time": "2026-12-18T16:04:39+00:00",
+      "platform": "hackernews",
+      "hn_hot_score": 354.4,
+      "id": "473fe1e35a55"
+    },
     {
       "title": "6.1%美国家庭为AI付费，Seedance 2.6一天登陆多平台 · 1219-925期",
       "url": "https://radarai.top/updates/brief-20261219-0000",
@@ -1050,16 +1489,16 @@
       "id": "97501f0cf426"
     },
     {
-      "title": "Lies, Damned Lies, and AI Benchmarks",
+      "title": "Lies, damned lies, and AI benchmarks",
       "url": "https://hamel.dev/blog/posts/benchmarks/",
       "platform_url": "https://news.ycombinator.com/item?id=50948647",
       "discussion_url": "https://news.ycombinator.com/item?id=50948647",
-      "score": 337,
-      "comments_count": 141,
+      "score": 514,
+      "comments_count": 182,
       "publish_time": "2026-12-18T08:44:07+00:00",
       "platform": "hackernews",
-      "hn_hot_score": 278.2,
-      "id": "ef9045279308"
+      "hn_hot_score": 414.4,
+      "id": "18349842f579"
     },
     {
       "title": "MiniMax M4登顶Fireworks开源榜，成本仅0.47倍实现65%胜率 · 1218-924期",
@@ -1071,346 +1510,6 @@
       "summary": "",
       "platform": "radarai",
       "id": "f384d820f6d7"
-    },
-    {
-      "title": "在 Gemini 平台上使用 Harbor 评估沙盒智能体",
-      "url": "https://www.bestblogs.dev/article/RAW_143c793157",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_143c793157",
-      "original_url": "",
-      "resource_id": "RAW_143c793157",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329952+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 92,
-      "source_name": "Google Developers Blog",
-      "id": "558ea3aa6fa2"
-    },
-    {
-      "title": "Milvus Import V3 正式开源：大批量导入快八成，IO 次数直降 99%",
-      "url": "https://www.bestblogs.dev/article/RAW_394ba7a830",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_394ba7a830",
-      "original_url": "",
-      "resource_id": "RAW_394ba7a830",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329949+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 91,
-      "source_name": "Zilliz",
-      "id": "208a853514e1"
-    },
-    {
-      "title": "高性能分析：将 CUDA Graph 内核映射到 PyTorch 层的全限定名称",
-      "url": "https://www.bestblogs.dev/article/RAW_093d0ab876",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_093d0ab876",
-      "original_url": "",
-      "resource_id": "RAW_093d0ab876",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329946+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 92,
-      "source_name": "PyTorch",
-      "id": "c31c9a97e3ab"
-    },
-    {
-      "title": "从 Harness 到 Loop：阿福 Agent 小队如何处理持续涌入的线上 Badcase",
-      "url": "https://www.bestblogs.dev/article/RAW_9934c93370",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_9934c93370",
-      "original_url": "",
-      "resource_id": "RAW_9934c93370",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329943+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 91,
-      "source_name": "InfoQ 中文",
-      "id": "e18b16a72019"
-    },
-    {
-      "title": "Seed for Seed 背后的 Agent 底座：字节跳动机器学习平台的 Agentic 重构实践",
-      "url": "https://www.bestblogs.dev/article/RAW_a97d52c592",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_a97d52c592",
-      "original_url": "",
-      "resource_id": "RAW_a97d52c592",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329941+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 91,
-      "source_name": "字节跳动技术团队",
-      "id": "9a8cd5bb82b4"
-    },
-    {
-      "title": "Granite Switch 4.1.2：通过 Granite Switch 增强前沿模型",
-      "url": "https://www.bestblogs.dev/article/RAW_ca8d2aa83e",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_ca8d2aa83e",
-      "original_url": "",
-      "resource_id": "RAW_ca8d2aa83e",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329938+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 90,
-      "source_name": "Hugging Face - Blog",
-      "id": "a78c8d0336db"
-    },
-    {
-      "title": "让审核轨迹「赏罚分明」：小红书 AuditAgent 长程推理与跨场景泛化的后训练技术突破",
-      "url": "https://www.bestblogs.dev/article/RAW_90bb111dfe",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_90bb111dfe",
-      "original_url": "",
-      "resource_id": "RAW_90bb111dfe",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329935+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 94,
-      "source_name": "小红书技术REDtech",
-      "id": "8361054ab15c"
-    },
-    {
-      "title": "什么时候该微调自己的模型？Monologue 两人团队的实践",
-      "url": "https://www.bestblogs.dev/article/RAW_5f9d27e43",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_5f9d27e43",
-      "original_url": "",
-      "resource_id": "RAW_5f9d27e43",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329933+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 91,
-      "source_name": "Every",
-      "id": "065f74aec486"
-    },
-    {
-      "title": "模型够聪明了，Agent 为什么还在答错数？",
-      "url": "https://www.bestblogs.dev/article/RAW_59bc3d6476",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_59bc3d6476",
-      "original_url": "",
-      "resource_id": "RAW_59bc3d6476",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329930+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 91,
-      "source_name": "腾讯技术工程",
-      "id": "0d75f823a711"
-    },
-    {
-      "title": "技术总结：从 12 秒到 6 秒，用 CRIU 再次压缩一半模型启动时间",
-      "url": "https://www.bestblogs.dev/article/RAW_61c227b90d",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_61c227b90d",
-      "original_url": "",
-      "resource_id": "RAW_61c227b90d",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329927+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 91,
-      "source_name": "阿里技术",
-      "id": "3b0487096508"
-    },
-    {
-      "title": "绘制 AI 评测生态图谱：专业能力、资源获取与开放性",
-      "url": "https://www.bestblogs.dev/article/RAW_9e07b5135e",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_9e07b5135e",
-      "original_url": "",
-      "resource_id": "RAW_9e07b5135e",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329924+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 92,
-      "source_name": "Hugging Face - Blog",
-      "id": "129a9fc2bfc2"
-    },
-    {
-      "title": "MiniMax 解释 M4 稀疏注意力训练中如何保留关键线索",
-      "url": "https://www.bestblogs.dev/article/RAW_5c53988f8",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_5c53988f8",
-      "original_url": "",
-      "resource_id": "RAW_5c53988f8",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329920+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 93,
-      "source_name": "MiniMax_稀宇极智",
-      "id": "76e51693b5ed"
-    },
-    {
-      "title": "LiteRT 新增桌面加速后端，让 Gemma 4 在本地运行更快",
-      "url": "https://www.bestblogs.dev/article/RAW_d0967caf1f",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_d0967caf1f",
-      "original_url": "",
-      "resource_id": "RAW_d0967caf1f",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329915+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 91,
-      "source_name": "Google Developers Blog",
-      "id": "095e94a5c036"
-    },
-    {
-      "title": "非结构化数据匿名化框架",
-      "url": "https://www.bestblogs.dev/article/RAW_06796c172a",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_06796c172a",
-      "original_url": "",
-      "resource_id": "RAW_06796c172a",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329907+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 93,
-      "source_name": "Engineering at Meta",
-      "id": "04b789af7225"
-    },
-    {
-      "title": "SmolSwarm：通过自蒸馏学习协作",
-      "url": "https://www.bestblogs.dev/article/RAW_51c028cc01",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_51c028cc01",
-      "original_url": "",
-      "resource_id": "RAW_51c028cc01",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329904+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 92,
-      "source_name": "Hugging Face - Blog",
-      "id": "c4b5b009529b"
-    },
-    {
-      "title": "Ramp 联合创始人谈如何用 AI 改进销售与组织试验",
-      "url": "https://www.bestblogs.dev/article/RAW_2789a3ff9",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_2789a3ff9",
-      "original_url": "",
-      "resource_id": "RAW_2789a3ff9",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329901+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 91,
-      "source_name": "David Senra",
-      "id": "003f1e513bdb"
-    },
-    {
-      "title": "AI 不下班：快手「日不落」多端交付周期缩短 41%",
-      "url": "https://www.bestblogs.dev/article/RAW_d69c587b43",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_d69c587b43",
-      "original_url": "",
-      "resource_id": "RAW_d69c587b43",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329898+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 94,
-      "source_name": "快手技术",
-      "id": "d2aa8099d5e6"
-    },
-    {
-      "title": "Serverless Harness：日 2000 万任务的 Qoder 云端托管智能体架构跃迁",
-      "url": "https://www.bestblogs.dev/article/RAW_8b68c39a23",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_8b68c39a23",
-      "original_url": "",
-      "resource_id": "RAW_8b68c39a23",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329895+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 92,
-      "source_name": "阿里云开发者",
-      "id": "0a1a338c630a"
-    },
-    {
-      "title": "Hy Image3.5 发布：支持 Agentic 创作的专业图像生成模型",
-      "url": "https://www.bestblogs.dev/article/RAW_ab9a4a5453",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_ab9a4a5453",
-      "original_url": "",
-      "resource_id": "RAW_ab9a4a5453",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329891+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 90,
-      "source_name": "腾讯混元",
-      "id": "c2becadf892e"
-    },
-    {
-      "title": "Gemini Decision 2：前沿决策模型",
-      "url": "https://www.bestblogs.dev/article/RAW_28cae98118",
-      "platform_url": "https://www.bestblogs.dev/article/RAW_28cae98118",
-      "original_url": "",
-      "resource_id": "RAW_28cae98118",
-      "cover_url": null,
-      "publish_time": "2026-12-18T05:59:19.329875+00:00",
-      "tags": [
-        "早报"
-      ],
-      "summary": "",
-      "platform": "bestblogs",
-      "score": 88,
-      "source_name": "Google DeepMind News",
-      "id": "66992a2ddb25"
     },
     {
       "title": "Open-source ~30 MB Go alternative to OpenAI Skydive",
@@ -1463,11 +1562,11 @@
       "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
       "platform_url": "https://news.ycombinator.com/item?id=50944080",
       "discussion_url": "https://news.ycombinator.com/item?id=50944080",
-      "score": 294,
-      "comments_count": 237,
+      "score": 314,
+      "comments_count": 251,
       "publish_time": "2026-12-17T22:46:08+00:00",
       "platform": "hackernews",
-      "hn_hot_score": 276.9,
+      "hn_hot_score": 295.09999999999997,
       "id": "2b0785e5e572"
     },
     {
@@ -1475,11 +1574,11 @@
       "url": "https://mistral.ai/news/mistral-5/",
       "platform_url": "https://news.ycombinator.com/item?id=50940325",
       "discussion_url": "https://news.ycombinator.com/item?id=50940325",
-      "score": 1580,
-      "comments_count": 374,
+      "score": 1649,
+      "comments_count": 391,
       "publish_time": "2026-12-17T18:33:57+00:00",
       "platform": "hackernews",
-      "hn_hot_score": 1218.2,
+      "hn_hot_score": 1271.6,
       "id": "1e53ff87d03a"
     },
     {
@@ -1487,48 +1586,12 @@
       "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
       "platform_url": "https://news.ycombinator.com/item?id=50939439",
       "discussion_url": "https://news.ycombinator.com/item?id=50939439",
-      "score": 547,
-      "comments_count": 263,
+      "score": 570,
+      "comments_count": 282,
       "publish_time": "2026-12-17T17:43:42+00:00",
       "platform": "hackernews",
-      "hn_hot_score": 461.79999999999995,
+      "hn_hot_score": 483.6,
       "id": "224be9d75b57"
-    },
-    {
-      "title": "Claude Conjectures",
-      "url": "https://www.anthropic.com/conjectures",
-      "platform_url": "https://news.ycombinator.com/item?id=50938868",
-      "discussion_url": "https://news.ycombinator.com/item?id=50938868",
-      "score": 653,
-      "comments_count": 387,
-      "publish_time": "2026-12-17T17:05:34+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 573.1999999999999,
-      "id": "2c7a0bbde004"
-    },
-    {
-      "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
-      "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
-      "platform_url": "https://news.ycombinator.com/item?id=50938539",
-      "discussion_url": "https://news.ycombinator.com/item?id=50938539",
-      "score": 451,
-      "comments_count": 196,
-      "publish_time": "2026-12-17T16:45:43+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 374.5,
-      "id": "b11e86eba262"
-    },
-    {
-      "title": "Mistral 5 Flash and Nano",
-      "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-      "platform_url": "https://news.ycombinator.com/item?id=50937919",
-      "discussion_url": "https://news.ycombinator.com/item?id=50937919",
-      "score": 210,
-      "comments_count": 55,
-      "publish_time": "2026-12-17T16:05:10+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 163.5,
-      "id": "6566ac2ea275"
     },
     {
       "title": "摩根大通1.1万顾问每人配25个智能体，Perplexity开源321B模型 · 1218-922期",
@@ -1542,18 +1605,6 @@
       "id": "e7fca4406f80"
     },
     {
-      "title": "Ask HN: Google disabled my company's billing mail out of the blue",
-      "url": "https://news.ycombinator.com/item?id=50936177",
-      "platform_url": "https://news.ycombinator.com/item?id=50936177",
-      "discussion_url": "https://news.ycombinator.com/item?id=50936177",
-      "score": 750,
-      "comments_count": 310,
-      "publish_time": "2026-12-17T14:24:41+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 618.0,
-      "id": "f103d9541336"
-    },
-    {
       "title": "AutoCV-Bench: Can Frontier Models Autonomously Solve Computer Vision Problems?",
       "url": "https://huggingface.co/papers/2612.29408",
       "platform_url": "https://huggingface.co/papers/2612.29408",
@@ -1564,21 +1615,9 @@
       ],
       "summary": "Frontier models show strong semantic understanding, yet direct visual inference remains unreliable on precision-demanding tasks and costly at scale. Instead of using them as predictors, we study autonomous computer vision engineering, where frontier models build deployable vision systems. We introduce AutoCV-Bench , 46 application-level computer vision problems across six domains, diverse visual inputs, and practical challenges, each with a human expert reference and compute budget. We evaluate ",
       "platform": "huggingface",
-      "score": 36,
+      "score": 39,
       "comments_count": 2,
       "id": "d52da675e047"
-    },
-    {
-      "title": "If AI takes all the jobs, what will people do all day?",
-      "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-      "platform_url": "https://news.ycombinator.com/item?id=50935626",
-      "discussion_url": "https://news.ycombinator.com/item?id=50935626",
-      "score": 162,
-      "comments_count": 448,
-      "publish_time": "2026-12-17T13:40:46+00:00",
-      "platform": "hackernews",
-      "hn_hot_score": 247.8,
-      "id": "1dc62b5720bb"
     },
     {
       "title": "WorldAtlas: A Unified Large-Scale Benchmark for World Generation toward World Intelligence",
@@ -1606,7 +1645,7 @@
       ],
       "summary": "Personal AI assistants boost productivity, but cloud inference raises privacy concerns. Running frontier models locally on consumer laptops and phones remains challenging. Our key insight is that the effective inference capacity of local devices can be substantially enhanced by chunking input tokens and distributing model weights across the entire memory hierarchy, rather than relying solely on memory resources conventionally allocated for large-model inference. With systematic co-optimization o",
       "platform": "huggingface",
-      "score": 58,
+      "score": 63,
       "comments_count": 1,
       "id": "2ba1575b991d"
     },
@@ -1621,7 +1660,7 @@
       ],
       "summary": "Recursive self-improvement (RSI) promises AI systems that strengthen not only their task performance, but also the mechanism that produces subsequent improvements. In practice, however, this recursive effect is rarely explicit: task gains alone cannot distinguish a better system from a better improver, gains are hard to attribute when system states, tasks, and budgets vary, and feedback consumed during optimization can mask poor generalization. We introduce Recurva, an infrastructure for designi",
       "platform": "huggingface",
-      "score": 44,
+      "score": 47,
       "comments_count": 1,
       "id": "e891d3053356"
     },
@@ -1663,7 +1702,7 @@
       ],
       "summary": "Robot-use agents (RUAs) control robots with general-purpose reasoning models. Reinforcement learning with a binary success reward trains them well but at a high cost. We trace this cost to two limitations of the binary reward. It cannot separate failures that nearly succeed from those that make no progress. Nor can it separate successes with brief reasoning from those with long reasoning. To address both limitations, we propose PEAR-Go, an efficient post-training method that improves RUA capabil",
       "platform": "huggingface",
-      "score": 39,
+      "score": 40,
       "comments_count": 2,
       "id": "561649a15119"
     },
@@ -1678,7 +1717,7 @@
       ],
       "summary": "In face-to-face conversation, unspoken meaning often surfaces through fleeting nonverbal shifts: brief visual or vocal departures from personal baselines in dyadic context. Prior paradigms treat behavior as fixed-label clip classification or generic video QA, missing dyadic interaction. We introduce Agentic Behavioral Perception, framing behavioral observation as active, context-grounded investigation over full dyadic streams. We build DyadKit, a multimodal extraction and query engine for dyadic",
       "platform": "huggingface",
-      "score": 37,
+      "score": 41,
       "comments_count": 1,
       "id": "a3900fc96df8"
     },
@@ -1695,29 +1734,21 @@
       "id": "1403bd65ca83"
     },
     {
-      "title": "迈向物理 AI 时代：威云创达探索空间智能与算力协同新路径",
-      "url": "https://www.qbitai.com/2026/12/517786.html",
-      "platform_url": "https://www.qbitai.com/2026/12/517786.html",
-      "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/c4d4557954914b95140777b8f567b05e.jpeg",
-      "publish_time": "2026-12-17T10:00:11+00:00",
+      "title": "[模型] GeneralReasoning/Relic-Y2K-20B-Chat",
+      "url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+      "platform_url": "https://huggingface.co/GeneralReasoning/Relic-Y2K-20B-Chat",
+      "cover_url": null,
+      "publish_time": "2026-12-17T10:34:34.000Z",
       "tags": [
-        "威云创达",
-        "算力协同"
+        "模型",
+        "text-generation"
       ],
-      "platform": "qbitai",
-      "id": "44bf13e5ea12"
-    },
-    {
-      "title": "AIROB消费级四足机器人Brio首次公开亮相",
-      "url": "https://www.qbitai.com/2026/12/517780.html",
-      "platform_url": "https://www.qbitai.com/2026/12/517780.html",
-      "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/f8bd0c494e2c3b9c5e1ecd82acd620d5.png",
-      "publish_time": "2026-12-17T09:49:46+00:00",
-      "tags": [
-        "赛力斯机器人"
-      ],
-      "platform": "qbitai",
-      "id": "2d3d232c085d"
+      "summary": "TrendingScore 146 · 下载 437",
+      "platform": "huggingface",
+      "score": 184,
+      "trending_score": 146,
+      "downloads": 437,
+      "id": "fc3b1a1536af"
     },
     {
       "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
@@ -1730,19 +1761,9 @@
       ],
       "summary": "How well can agents execute tasks from abstract goals through visual interaction in 3D environments? We introduce ARC-AGI-3D, a physics-based benchmark spanning 12 scenes, five domains, and 48 tasks (L1-L4) along two complementary axes: two levels of instruction abstraction and two levels of robot control. Each task pairs a standard and an abstract prompt under matched starts and predicates (96 variants), probing rule discovery, planning, memory, and emergencies. Along the control axis, the High",
       "platform": "huggingface",
-      "score": 43,
+      "score": 73,
       "comments_count": 1,
       "id": "d216baed3863"
-    },
-    {
-      "title": "OpenAI Skydive一夜创飞具身智能，宇树才是“大睡理论”面壁人",
-      "url": "https://www.qbitai.com/2026/12/517765.html",
-      "platform_url": "https://www.qbitai.com/2026/12/517765.html",
-      "cover_url": "https://i.qbitai.com/wp-content/uploads/2026/12/ed809be0d391c2d194364596f486d645.webp",
-      "publish_time": "2026-12-17T09:34:39+00:00",
-      "tags": [],
-      "platform": "qbitai",
-      "id": "7764c58b1528"
     },
     {
       "title": "RoboForcing: Streaming Action-Conditioned World Models across Embodiments",
@@ -1828,23 +1849,12 @@
         "模型",
         "text-generation"
       ],
-      "summary": "TrendingScore 364 · 下载 147,378",
+      "summary": "TrendingScore 386 · 下载 147,378",
       "platform": "huggingface",
-      "score": 465,
-      "trending_score": 364,
+      "score": 509,
+      "trending_score": 386,
       "downloads": 147378,
       "id": "77fa9756477a"
-    },
-    {
-      "title": "英伟达157亿美元绑定甲骨文AI基建 · 1216-917期",
-      "url": "https://radarai.top/updates/brief-20261216-0800",
-      "platform_url": "https://radarai.top/updates/brief-20261216-0800",
-      "cover_url": null,
-      "publish_time": "2026-12-16T00:00:00+00:00",
-      "tags": [],
-      "summary": "",
-      "platform": "radarai",
-      "id": "7ee1609ee1d5"
     },
     {
       "title": "Beyond Trial and Error: A Paradigm Shift toward Reliable Omni-Modal Video Generation",
@@ -1931,10 +1941,10 @@
         "模型",
         "text-generation"
       ],
-      "summary": "TrendingScore 140 · 下载 6,679",
+      "summary": "TrendingScore 147 · 下载 6,679",
       "platform": "huggingface",
-      "score": 223,
-      "trending_score": 140,
+      "score": 260,
+      "trending_score": 147,
       "downloads": 6679,
       "id": "208b7b73c0ae"
     },
@@ -1982,29 +1992,14 @@
       "score": 22,
       "comments_count": 2,
       "id": "c461046dea9d"
-    },
-    {
-      "title": "Pull-Push Vector Quantization: Learning Every Code without Auxiliary Losses",
-      "url": "https://huggingface.co/papers/2612.21769",
-      "platform_url": "https://huggingface.co/papers/2612.21769",
-      "cover_url": "https://cdn-thumbnails.huggingface.co/social-thumbnails/papers/2612.21769.png",
-      "publish_time": "2026-12-14T19:00:00.000Z",
-      "tags": [
-        "论文"
-      ],
-      "summary": "Autoregressive (AR) image generators represent images as sequences of discrete tokens produced by a vector-quantized (VQ) tokenizer. Its nearest-code assignment passes no gradient to the codebook, so training requires auxiliary codebook and commitment losses that pull codes and encoder features toward each other. However, these losses minimize a distance in the encoder space, not the reconstruction loss. We find that the codebook loss gradient is poorly aligned with its reconstruction gradient, ",
-      "platform": "huggingface",
-      "score": 40,
-      "comments_count": 2,
-      "id": "5024b83cdf89"
     }
   ],
   "monitor": {
     "summary": {
       "total_success_rate": 100.0,
       "total_fail_rate": 0.0,
-      "avg_response_time": 8.9,
-      "cover_success_rate": 38.6
+      "avg_response_time": 9.6,
+      "cover_success_rate": 35.7
     },
     "platforms": [
       {
@@ -2012,73 +2007,73 @@
         "name": "Hacker News",
         "status": "online",
         "item_count": 10,
-        "last_crawl": "2026-12-18T17:32:18.075912+00:00"
+        "last_crawl": "2026-12-19T05:47:37.159467+00:00"
       },
       {
         "platform": "qbitai",
         "name": "量子位",
         "status": "online",
         "item_count": 10,
-        "last_crawl": "2026-12-18T17:32:45.172708+00:00"
+        "last_crawl": "2026-12-19T05:48:05.803613+00:00"
       },
       {
         "platform": "radarai",
         "name": "RadarAI",
         "status": "online",
         "item_count": 10,
-        "last_crawl": "2026-12-18T17:32:46.376493+00:00"
+        "last_crawl": "2026-12-19T05:48:07.133014+00:00"
       },
       {
         "platform": "bestblogs",
         "name": "BestBlogs",
         "status": "online",
-        "item_count": 0,
-        "last_crawl": "2026-12-18T17:32:51.613928+00:00"
+        "item_count": 20,
+        "last_crawl": "2026-12-19T05:48:15.441541+00:00"
       },
       {
         "platform": "huggingface",
         "name": "HuggingFace",
         "status": "online",
         "item_count": 20,
-        "last_crawl": "2026-12-18T17:32:51.756811+00:00"
+        "last_crawl": "2026-12-19T05:48:15.633299+00:00"
       }
     ],
     "failure_reasons": {},
     "recent_executions": [
       {
-        "timestamp": "2026-12-18T17:32:18.075915+00:00",
+        "timestamp": "2026-12-19T05:47:37.159473+00:00",
         "platform": "hackernews",
         "status": "success",
         "items_collected": 10,
-        "latency": 10.588348
+        "latency": 9.716832
       },
       {
-        "timestamp": "2026-12-18T17:32:45.172712+00:00",
+        "timestamp": "2026-12-19T05:48:05.803618+00:00",
         "platform": "qbitai",
         "status": "success",
         "items_collected": 10,
-        "latency": 27.096791
+        "latency": 28.644138
       },
       {
-        "timestamp": "2026-12-18T17:32:46.376495+00:00",
+        "timestamp": "2026-12-19T05:48:07.133018+00:00",
         "platform": "radarai",
         "status": "success",
         "items_collected": 10,
-        "latency": 1.203775
+        "latency": 1.329393
       },
       {
-        "timestamp": "2026-12-18T17:32:51.613940+00:00",
+        "timestamp": "2026-12-19T05:48:15.441552+00:00",
         "platform": "bestblogs",
         "status": "success",
-        "items_collected": 0,
-        "latency": 5.23744
+        "items_collected": 20,
+        "latency": 8.308528
       },
       {
-        "timestamp": "2026-12-18T17:32:51.756818+00:00",
+        "timestamp": "2026-12-19T05:48:15.633310+00:00",
         "platform": "huggingface",
         "status": "success",
         "items_collected": 20,
-        "latency": 0.142871
+        "latency": 0.191751
       }
     ]
   }
